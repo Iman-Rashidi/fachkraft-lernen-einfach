@@ -12,13 +12,15 @@ main{max-width:760px;margin:auto;padding:14px;padding-bottom:70px}
 .de{direction:ltr;text-align:left;font-size:18px;line-height:1.55}.fa{font-size:17px;line-height:1.9;color:#ffe9a8}
 .small{font-size:13px;opacity:.85}.small.de{font-size:14px}
 textarea{width:100%;min-height:130px;font-size:17px;border-radius:10px;padding:10px;direction:ltr;text-align:left}
+textarea.exam-sheet{min-height:300px;font-size:18px;line-height:32px;padding:6px 12px;color:#111;background-color:#fffdf4;background-image:repeating-linear-gradient(transparent,transparent 31px,#c9a22788 32px);border:2px solid #c9a227}
+.plan{background:#241f10;border:2px solid #c9a227;border-radius:12px;padding:12px 14px;margin:12px 0}.plan ol{margin:8px 0;padding-inline-start:26px}.plan li{margin:12px 0;line-height:1.8}.plan .code{direction:ltr;text-align:left;font-weight:800;color:#e8c766;unicode-bidi:isolate}.timer{font-size:28px;font-weight:800;direction:ltr;text-align:center;color:#e8c766}.count{font-size:14px;opacity:.9}.keyok{color:#7ee787}.keybad{color:#ff9c9c}
 input{width:100%;padding:12px;font-size:17px;border-radius:10px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .ok{color:#7ee787}.bad{color:#ff9c9c}.hide{display:none}progress{width:100%;height:18px}
 .opt{display:block;width:100%;text-align:right;margin:8px 0}.opt .de{font-size:17px}.opt.right{border-color:#7ee787;background:#17351d}.opt.wrong{border-color:#ff9c9c;background:#3a1a1a}
 .flash{min-height:250px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer}
 .flash .de{text-align:center;font-size:28px;font-weight:700}.flash .fa{font-size:24px}
 .method li{margin:8px 0;line-height:1.9}
-.pair{display:grid;grid-template-columns:1fr;gap:3px;margin:10px 0;padding:10px 12px;background:#202020;border:1px solid #3a3a3a;border-inline-start:4px solid #c9a227;border-radius:10px}
+.pair{display:grid;grid-template-columns:1fr;gap:0;margin:18px 0;padding:0;background:#202020;border:2px solid #c9a227;border-radius:12px;overflow:hidden}.pair .de{margin:0;padding:12px 14px;background:#161616}.pair .fa{margin:0;padding:12px 14px;background:#3a2f0d;border-top:2px dashed #c9a227}.pair .tag{display:block;font-size:12px;opacity:.85;margin-bottom:4px}
 .pair p{margin:0}.pair .tag{font-size:11px;opacity:.75;letter-spacing:.04em}
 /* Persian directly underneath every German sentence, also on wide screens */
 .teach{background:#241f10;border:1px solid #c9a227;border-radius:12px;padding:12px 14px;margin:10px 0}
@@ -32,7 +34,7 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.taskgrid button{text-align:left;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 9</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 11 · تمرین نوشتن امتحانی</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
@@ -54,16 +56,16 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 <script>
 const K='ihk-test-fachkraft-security-v2',K1='fachkraft-einfach-v1';
 let S;try{S=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
-if(!S){let old={};try{old=JSON.parse(localStorage.getItem(K1)||'{}')}catch(e){}S={done:old.done||{},mcq:{},flash:{},write:{},exam:{konzept:{},wiso:{},kunde:{}},crime:{lessons:{},mcq:{},cases:{}},method:{steps:{},examples:{}}}}
-S.done=S.done||{};S.mcq=S.mcq||{};S.flash=S.flash||{};S.write=S.write||{};S.exam=S.exam||{};S.exam.konzept=S.exam.konzept||{};S.exam.wiso=S.exam.wiso||{};S.exam.kunde=S.exam.kunde||{};S.crime=S.crime||{};S.crime.lessons=S.crime.lessons||{};S.crime.mcq=S.crime.mcq||{};S.crime.cases=S.crime.cases||{};S.method=S.method||{};S.method.steps=S.method.steps||{};S.method.examples=S.method.examples||{};
+if(!S){let old={};try{old=JSON.parse(localStorage.getItem(K1)||'{}')}catch(e){}S={done:old.done||{},mcq:{},flash:{},write:{},drafts:{},mistakes:{},exam:{konzept:{},wiso:{},kunde:{}},crime:{lessons:{},mcq:{},cases:{}},method:{steps:{},examples:{}}}}
+S.done=S.done||{};S.mcq=S.mcq||{};S.flash=S.flash||{};S.write=S.write||{};S.drafts=S.drafts||{};S.mistakes=S.mistakes||{};S.exam=S.exam||{};S.exam.konzept=S.exam.konzept||{};S.exam.wiso=S.exam.wiso||{};S.exam.kunde=S.exam.kunde||{};S.crime=S.crime||{};S.crime.lessons=S.crime.lessons||{};S.crime.mcq=S.crime.mcq||{};S.crime.cases=S.crime.cases||{};S.method=S.method||{};S.method.steps=S.method.steps||{};S.method.examples=S.method.examples||{};
 let CASES=[],TERMS=[],MCQ=[],WRITE=[],CRIME={lessons:[],offenses:[],mcq:[],cases:[]},METHOD={steps:[],operators:[],pointsGuide:[],structures:[],examples:[],traps:[]},EXAM={modules:[]},TOPICS={topics:[]},curExam=null,curExamModule=null,FA={examFa:{},topicFa:{},termFa:{}},cur=null,curWrite=null,curCrime=null,mcqI=0,mcqOrder=[],crimeMcqI=0,crimeMcqOrder=[],flashI=0,flashOrder=[],flashFlip=false,flashUnknown=false;
 const MODULES=[['home','🏠 شروع'],['exam-verhalten','1 رفتار'],['exam-recht','2 حقوق'],['exam-konzept','3 کانسپت'],['exam-wiso','4 WiSo'],['exam-kunde','5 گفت‌وگوی مشتری'],['method','🧭 روش جواب'],['crime','⚖️ جرم و محکومیت'],['mcq','✅ چندگزینه‌ای'],['flash','🃏 فلش‌کارت'],['writing','✍️ نوشتاری مشابه'],['vocab','🔤 کلمات'],['prog','⭐ پیشرفت و PDF']];
 const save=()=>localStorage.setItem(K,JSON.stringify(S)),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lat=s=>String(s||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
 const norm=s=>String(s||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
 const splitDe=s=>String(s||'').trim().split(/(?<=[.!?])(?<!Abs\.)(?<!Nr\.)\s+(?=[A-ZÄÖÜ§0-9])/).filter(Boolean);
-const pair=(de,fa,bold)=>`<div class="pair"><p class="de">${bold?'<b>':''}${esc(de)}${bold?'</b>':''}</p><p class="fa">${bold?'<b>':''}${esc(fa)}${bold?'</b>':''}</p></div>`;
-const pairs=(de,faArr)=>{const ds=splitDe(de);return ds.map((d,i)=>pair(d,(faArr||[])[i]||'')).join('')};
+const pair=(de,fa,bold,num)=>`<div class="pair"><p class="de"><span class="tag">${num?num+'. ':''}Deutsch · آلمانی</span>${bold?'<b>':''}${esc(de)}${bold?'</b>':''}</p><p class="fa"><span class="tag">${num?num+'. ':''}ترجمه فارسی همان جمله بالا</span>${bold?'<b>':''}${esc(fa)}${bold?'</b>':''}</p></div>`;
+const pairs=(de,faArr)=>{const ds=splitDe(de);return ds.map((d,i)=>pair(d,(faArr||[])[i]||'',false,i+1)).join('')};
 const termFa=t=>(FA.termFa||{})[t]||'';
 nav.innerHTML=MODULES.map(m=>`<button id="b-${m[0]}" onclick="show('${m[0]}')">${m[1]}</button>`).join('');
 function show(id){MODULES.forEach(m=>{document.getElementById(m[0]).classList.toggle('hide',m[0]!==id);document.getElementById('b-'+m[0]).classList.toggle('on',m[0]===id)});if(id==='prog')renderProg();const b=document.getElementById('b-'+id);if(b)b.scrollIntoView({inline:'center',block:'nearest'});window.scrollTo({top:0})}
@@ -86,6 +88,8 @@ function renderHome(){const c=counts();home.innerHTML=`<div class="card">
 ${pair('Jeder Prüfungsbereich ist ein eigenes Modul.','هر بخش امتحان یک ماژول جداست.')}
 ${pair('Ich lerne heute nur ein Modul.','امروز فقط یک ماژول یاد می‌گیرم.')}
 ${pair('Ich schreibe zuerst selbst und prüfe danach die Musterantwort.','اول خودم می‌نویسم و بعد جواب نمونه را بررسی می‌کنم.')}</div>
+<div class="teach"><p class="fa"><b>متریال خریداری‌شده وارد برنامه شده است:</b> نمونه‌سؤال‌های بخش 1 از Winter 2023/24 تا Sommer 2026، کاتالوگ 101 حوزه موضوعی، پاسخ‌نامه Sommer 2026 با بازنویسی آموزشی، و فقط حساب Konzept از کتاب فرمول. فلش‌کارت‌های WiSo خریده شده‌اند ولی عکسشان فرستاده نشده است؛ ساخته نشده‌اند. پرونده بیمارستان پرونده 2 حقوق Winter 2025/26 است و حقوق Winter 2025/26 با شهربازی و بیمارستان کامل است. پرونده پارک، دوچرخه و کارآموز پرونده 2 حقوق Sommer 2025 است. جلد و هر دو پرونده حقوق Sommer 2024 کم است؛ جمعاً 100 امتیاز.</p>
+${pair('Ich schreibe zuerst selbst. Danach prüfe ich die wichtigen Punkte.','اول خودم می‌نویسم. بعد نکته‌های مهم را بررسی می‌کنم.')}</div>
 <p class="fa"><b>پنج ماژول امتحان:</b></p>
 <div class="examgrid">${EXAM.modules.map(m=>{const x=c.exam[m.id]||{done:0,total:0};return `<div class="examcard">${pair(m.number+'. '+m.titleDe,m.number+'. '+m.titleFa,true)}<p class="fa">${esc(m.partFa)} · ${m.minutes} دقیقه · ${m.weight}% نمره<br>${esc(m.sourceFa)}<br>نمونه‌سؤال و جواب: ${x.done}/${x.total}</p><button onclick="show('exam-${m.id}')">${m.icon} باز کردن ماژول ${m.number}: ${esc(m.shortFa)}</button></div>`}).join('')}</div>
 <div class="teach"><p class="fa"><b>دقیقاً 40 داستان و سؤال مشابه متفاوت</b> با جواب نوشته‌شده: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری. این‌ها تمرینی‌اند، نه سؤال رسمی IHK.</p>
@@ -114,7 +118,7 @@ function findExamTask(moduleId,taskId){const m=examModule(moduleId);if(!m)return
 function openExamTask(moduleId,taskId){const found=findExamTask(moduleId,taskId);if(!found)return;curExam=found.task;curExamModule=moduleId;cur=null;curWrite=null;EXAM.modules.forEach(m=>{if(m.id!==moduleId)document.getElementById('examTask-'+m.id).innerHTML=''});writeBox.innerHTML='';
 const rec=moduleId==='verhalten'||moduleId==='recht'?S.done[taskId]:(S.exam[moduleId]||{})[taskId];
 const title=found.caseData?lat(found.caseData.titleFa)+' · سؤال '+found.task.label:found.module.shortFa+' · '+found.task.label;
-document.getElementById('examTask-'+moduleId).innerHTML=taskHtml(found.task,title,rec,'exam-'+moduleId);document.getElementById('tb-exam-'+moduleId).scrollIntoView({behavior:'smooth'})}
+document.getElementById('examTask-'+moduleId).innerHTML=taskHtml(found.task,title,rec,'exam-'+moduleId);countText('exam-'+moduleId);document.getElementById('tb-exam-'+moduleId).scrollIntoView({behavior:'smooth'})}
 function renderTopics(){if(!TOPICS.topics.length)return'';const cat=TOPICS.catalogue?`<details open><summary>🗂️ ${esc(TOPICS.catalogue.titleFa)}</summary>${pair(TOPICS.catalogue.titleDe,TOPICS.catalogue.titleFa,true)}<p class="fa">${esc(TOPICS.catalogue.sourceFa)}</p>${TOPICS.catalogue.validityFa?`<p class="fa"><b>${esc(TOPICS.catalogue.validityFa)}</b></p>`:''}${TOPICS.catalogue.updates?`<details open><summary>قانون و فناوری به‌روز</summary>${pairRows(TOPICS.catalogue.updates)}</details>`:''}${TOPICS.catalogue.modules.map(m=>`<details><summary>${esc(m.titleFa)} · ${m.minutes} دقیقه</summary>${pair(m.titleDe,m.titleFa,true)}${pair(m.formDe,m.formFa)}${m.areas.map(a=>pair(a[0],a[1])).join('')}</details>`).join('')}</details>`:'';return `<div class="card"><p class="fa"><b>📊 موضوع‌های مهم و پرتکرار در سال‌ها</b></p><p class="fa">${esc(TOPICS.basisFa)}</p>${cat}
 ${TOPICS.topics.map((t,i)=>`<details ${i<4?'open':''}><summary>${i+1}. ${esc(t.titleFa)} · ${esc(t.priorityFa)} · ${t.tasks} سؤال · ${t.points} امتیاز تمرینی</summary>${pair(t.titleDe,t.titleFa,true)}<p class="fa"><b>سال‌ها:</b> ${esc(t.years.join(' · '))}<br><b>ماژول:</b> ${esc(t.modules.join(' · '))}<br><b>چطور تمرین کنم؟</b> ${esc(t.adviceFa)}</p><div class="row"><button onclick="practiceExample('${t.taskIds[0]}')">✍️ تمرین یک سؤال این موضوع</button></div></details>`).join('')}</div>`}
 function renderMethod(){if(!METHOD.steps.length)return;const c=counts();
@@ -138,8 +142,8 @@ ${pair(cs.title,lat(cs.titleFa),true)}${pair(cs.exam,(FA.examFa||{})[cs.id]||'')
 <p class="fa"><b>واقعیت‌هایی که زیرخط می‌کشم:</b></p>${e.facts.map(f=>`<div class="termrow"><span class="de">${esc(f[0])}</span><span class="fa">${esc(f[1])}</span></div>`).join('')}
 <p class="fa"><b>کلمه دستوری:</b> ${esc(e.operatorFa)}</p><p class="fa"><b>تقسیم امتیاز:</b> ${esc(e.pointMathFa)}</p>
 <p class="fa"><b>برنامه نکته‌ها پیش از نوشتن:</b></p><ol class="checklist fa">${e.planFa.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
-<p class="fa"><b>جواب ساده</b> — هر جمله آلمانی با ترجمه فارسی کنارش:</p>${pairs(t.simple,t.simpleFa)}
-<p class="fa"><b>جواب حرفه‌ای</b> — همان نکته‌ها کامل‌تر:</p>${pairs(t.pro,t.proFa)}
+<p class="fa"><b>جواب ساده</b> — هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر:</p>${pairs(t.simple,t.simpleFa)}
+<p class="fa"><b>جواب حرفه‌ای</b> — همان نکته‌ها کامل‌تر؛ هر کادر آلمانی بالا، فارسی همان جمله زیرش:</p>${pairs(t.pro,t.proFa)}
 <p class="fa"><b>دام امتحانی:</b></p>${pairs(t.trap,t.trapFa)}
 <p class="fa"><b>بررسی نهایی:</b></p><ul class="checklist fa">${e.checkFa.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 <div class="row"><button onclick="practiceExample('${t.id}')">✍️ همین سؤال را تمرین کن</button><button onclick="markMethodExample('${e.id}')">${S.method.examples[e.id]?'✅ مثال را یاد گرفتم':'✔ مثال را یاد گرفتم'}</button></div></details>`}).join('')}</div>
@@ -147,7 +151,25 @@ ${pair(cs.title,lat(cs.titleFa),true)}${pair(cs.exam,(FA.examFa||{})[cs.id]||'')
 ${METHOD.readySentences?`<div class="card"><p class="fa"><b>⭐ جمله‌های آماده و مهم امتحان</b></p><p class="fa">هر جمله آلمانی با ترجمه فارسی دقیقاً زیر آن است. حفظ کن و با خطر و شخص پرونده عوض کن؛ عیناً کپی نکن.</p>${pairRows(METHOD.readySentences)}</div>`:''}`}
 function markMethodStep(id){S.method.steps[id]=true;save();renderMethod();renderHome()}
 function markMethodExample(id){S.method.examples[id]=true;save();renderMethod();renderHome()}
-const pairRows=rows=>(rows||[]).map(r=>pair(r[0],r[1])).join('');
+const pairRows=rows=>(rows||[]).map((r,i)=>pair(r[0],r[1],false,i+1)).join('');
+let timers={};
+const rateFor=ctx=>ctx==='exam-recht'?0.9:ctx==='exam-konzept'?0.9:ctx==='exam-wiso'?0.6:ctx==='exam-kunde'?0.3:0.6;
+const examMinutes=(t,ctx)=>Math.max(2,Math.round(t.points*rateFor(ctx)));
+function fmtTime(s){s=Math.max(0,s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function startTimer(ctx){stopTimer(ctx);const el=document.getElementById('timer-'+ctx);if(!el)return;let left=+el.dataset.seconds;el.textContent=fmtTime(left);
+timers[ctx]=setInterval(()=>{left--;el.textContent=fmtTime(left);if(left<=0){stopTimer(ctx);el.textContent='00:00 ⏰'}},1000)}
+function stopTimer(ctx){if(timers[ctx]){clearInterval(timers[ctx]);delete timers[ctx]}}
+function resetTimer(ctx){stopTimer(ctx);const el=document.getElementById('timer-'+ctx);if(el)el.textContent=fmtTime(+el.dataset.seconds)}
+function countText(ctx){const a=document.getElementById('ans-'+ctx),el=document.getElementById('count-'+ctx);if(!a||!el)return;
+const words=(a.value.trim().match(/\S+/g)||[]).length,sentences=(a.value.match(/[.!?]+/g)||[]).length;
+el.textContent=words+' Wörter · '+words+' کلمه · '+sentences+' Sätze · '+sentences+' جمله'}
+function saveDraft(ctx,taskId){const a=document.getElementById('ans-'+ctx);if(!a)return;S.drafts[taskId]={text:a.value,at:Date.now()};save();countText(ctx)}
+function keyLabel(g){return g.split('|')[0]}
+function rewriteTask(ctx){const t=ctx==='writing'?curWrite:curExam;if(!t)return;const a=document.getElementById('ans-'+ctx),res=document.getElementById('res-'+ctx);
+const prev=S.mistakes[t.id]||{};S.mistakes[t.id]={...prev,attempts:(prev.attempts||1)+1,at:Date.now()};S.drafts[t.id]={text:'',at:Date.now()};save();
+a.value='';res.innerHTML='<p class="fa"><b>تلاش دوم:</b> بدون نگاه‌کردن به جواب، دوباره بنویس. فقط نکته‌های جاافتاده را اضافه کن.</p>';countText(ctx);resetTimer(ctx);a.focus();a.scrollIntoView({behavior:'smooth'})}
+function mistakesHtml(){const rows=Object.entries(S.mistakes);if(!rows.length)return '<div class="card"><p class="fa"><b>مرور غلط‌ها:</b> هنوز غلطی ذخیره نشده است. اول یک جواب بنویس و بررسی کن.</p></div>';
+return `<div class="card"><p class="fa"><b>🔁 مرور غلط‌ها (${rows.length})</b> — نکته‌های جاافتاده ذخیره شده‌اند؛ همان سؤال را دوباره بنویس.</p>${rows.map(([id,m])=>`<p class="fa"><b>${esc(id)}</b> · تلاش ${m.attempts||1} · جاافتاده: ${esc((m.missing||[]).join('، ')||'—')}</p>`).join('')}</div>`}
 function renderCrime(){if(!CRIME.lessons.length)return;const c=counts(),q=CRIME.mcq[crimeMcqOrder[crimeMcqI]],prev=q?S.crime.mcq[q.id]:null;
 crimeBox.innerHTML=`<div class="card"><p class="fa"><b>⚖️ جرم، عناصر جرم و محکومیت</b></p>${pair(CRIME.titleDe,CRIME.titleFa,true)}<p class="fa">${esc(CRIME.introFa)}</p>
 <div class="formula"><span>1. Tatbestand · عناصر جرم</span><b>←</b><span>2. Rechtswidrigkeit · غیرقانونی‌بودن</span><b>←</b><span>3. Schuld · مسئولیت کیفری</span><b>←</b><span>Urteil · حکم دادگاه</span></div>
@@ -168,36 +190,136 @@ crimeTaskBox.innerHTML=`<div class="card" id="ctb"><div class="fa small">پرو�
 <p class="fa"><b>قدم 1:</b> اتفاق را به فارسی بفهم. <b>قدم 2:</b> جمله آلمانی را با ترجمه کنارش بخوان.</p>${pair(curCrime.sd,curCrime.sf)}
 <p class="fa"><b>قدم 3:</b> دقیقاً چه کاری از تو خواسته‌اند؟</p>${pair(curCrime.td,curCrime.tf)}
 <p class="fa"><b>قدم 4:</b> خودت به آلمانی بنویس: قانون، عناصر جرم، غیرقانونی‌بودن، مسئولیت و اقدام امن.</p>
-<textarea id="crimeAns" placeholder="Antwort auf Deutsch schreiben… / جواب را به آلمانی بنویس…">${esc(saved.text||'')}</textarea>
+${writingPlanHtml(curCrime,'crime')}
+<textarea class="exam-sheet" id="crimeAns" placeholder="Antwort auf Deutsch schreiben… / جواب را به آلمانی بنویس…">${esc(saved.text||'')}</textarea>
 <div class="row"><button onclick="checkCrimeCase()">✔ بررسی جواب</button><button onclick="revealCrimeCase()">👁 جواب نمونه با ترجمه فارسی</button></div><div id="crimeRes"></div></div>`;
 document.getElementById('ctb').scrollIntoView({behavior:'smooth'})}
 function checkCrimeCase(){const t=curCrime,a=norm(crimeAns.value),hits=t.c.map(g=>g.split('|').some(w=>a.includes(norm(w)))),n=hits.filter(Boolean).length;
 S.crime.cases[t.id]={text:crimeAns.value,score:n,of:t.c.length,at:Date.now()};save();renderCrime();renderHome();
 crimeRes.innerHTML=`<p class="${n>=t.c.length*.6?'ok':'bad'} fa">نکته‌های مهم: ${n} از ${t.c.length} ${n>=t.c.length*.6?'✅ آفرین':'— جواب نمونه را ببین و دوباره بنویس'}</p>`;revealCrimeCase(true)}
-function revealCrimeCase(keep){const t=curCrime,h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر جمله آلمانی با ترجمه فارسی کنارش:</p>${pairRows(t.simplePairs)}
-<p class="fa"><b>جواب حرفه‌ای</b> — بررسی حقوقی کامل‌تر:</p>${pairRows(t.proPairs)}
+function revealCrimeCase(keep){const t=curCrime,h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر:</p>${pairRows(t.simplePairs)}
+<p class="fa"><b>جواب حرفه‌ای</b> — بررسی حقوقی کامل‌تر؛ هر کادر آلمانی بالا، فارسی همان جمله زیرش:</p>${pairRows(t.proPairs)}
 <p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(t.mf)}</p><p class="fa"><b>دام امتحانی:</b></p>${pairRows(t.trapPairs)}</div>`;
 if(keep)crimeRes.innerHTML+=h;else crimeRes.innerHTML=h}
-function taskHtml(t,title,saved,ctx){return `<div class="card" id="tb-${ctx}"><div class="fa small">${esc(title)} · ${t.points} امتیاز</div>
-<p class="fa"><b>قدم 1:</b> اتفاق را به فارسی بفهم. <b>قدم 2:</b> جمله آلمانی را با ترجمه کنارش بخوان.</p>
+
+function planKind(t,ctx){
+ const text=((t.td||'')+' '+(t.sd||'')+' '+(t.simple||'')).toLowerCase();
+ if(ctx==='crime')return'crime';
+ if(/englisch|english|übersetz|translate/.test(text))return'englisch';
+ if(ctx==='exam-konzept'&&/kosten|angebot|rechnung|stundensatz|netto|brutto|mehrwertsteuer/.test(text))return'konzept-kosten';
+ if(ctx==='exam-konzept')return'konzept';
+ if(ctx==='exam-wiso')return'wiso';
+ if(ctx==='exam-kunde')return'kunde';
+ if(ctx==='exam-recht'||/§|stgb|stpo|bgb|gewo|bewachv|straftat|hausrecht|notwehr/.test(text))return'recht';
+ return'verhalten';
+}
+function writingPlan(t,ctx){
+ const kind=planKind(t,ctx);
+ const plans={
+ verhalten:{code:'GEFAHR → ABSTAND/EIGENSCHUTZ → RUHIG SPRECHEN → HILFE → DOKUMENTATION',codeFa:'خطر ← فاصله و حفاظت از خود ← صحبت آرام ← کمک ← ثبت',steps:[
+  ['Gefahr und Tatsache nennen','خطر و واقعیت پرونده را نام ببر','Die Gefahr ist [Gefahr]. Betroffen ist [Person/Ort].','خطر [خطر] است. شخص یا مکان درگیر [شخص/مکان] است.'],
+  ['Abstand und Eigenschutz sichern','فاصله و حفاظت از خود را بنویس','Ich halte Abstand und beachte den Eigenschutz.','فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم.'],
+  ['Ruhig ansprechen und deeskalieren','صحبت آرام و کم‌کردن تنش را بنویس','Ich spreche ruhig, erkläre die Gefahr und deeskaliere.','آرام صحبت می‌کنم، خطر را توضیح می‌دهم و تنش را کم می‌کنم.'],
+  ['Hilfe holen und Maßnahme ausführen','کمک و اقدام عملی را بنویس','Ich hole Kollegen, den Einsatzleiter oder die Polizei und sichere den Bereich.','همکاران، رئیس عملیات یا پلیس را خبر می‌کنم و محل را امن می‌کنم.'],
+  ['Dokumentieren und übergeben','ثبت و تحویل را بنویس','Ich dokumentiere Zeit, Ort, Personen und Zeugen und übergebe den Vorfall.','زمان، مکان، اشخاص و شاهدان را ثبت می‌کنم و اتفاق را تحویل می‌دهم.'],
+  ['Ergebnis kontrollieren','نتیجه و بررسی پایانی را بنویس','Am Ende prüfe ich, ob die Gefahr beendet und die Person sicher ist.','در پایان بررسی می‌کنم خطر تمام شده و شخص امن است.'],
+  ['Nachbereiten','پیگیری بعد از اتفاق را بنویس','Ich melde den Vorfall weiter und bespreche Verbesserungen mit dem Team.','اتفاق را گزارش می‌کنم و بهبود کار را با تیم بررسی می‌کنم.']]},
+ recht:{code:'SACHVERHALT → RECHTSGRUNDLAGE → VORAUSSETZUNGEN → SUBSUMTION → ERGEBNIS',codeFa:'واقعیت پرونده ← قانون ← شرط‌ها ← تطبیق با پرونده ← نتیجه',steps:[
+  ['Sachverhalt kurz nennen','واقعیت مهم پرونده را کوتاه بنویس','Im Fall geschieht Folgendes: [Tat/Verhalten].','در پرونده این اتفاق افتاده است: [عمل یا رفتار].'],
+  ['Rechtsgrundlage nennen','قانون و ماده دقیق را بنویس','Rechtsgrundlage ist [§ ... StGB/StPO/BGB/GewO].','مبنای قانونی [ماده ...] است.'],
+  ['Voraussetzungen prüfen','شرط‌ها و عناصر قانون را بنویس','Voraussetzung ist, dass [Element 1] und [Element 2] vorliegen.','شرط این است که [عنصر 1] و [عنصر 2] وجود داشته باشند.'],
+  ['Auf den Fall anwenden','شرط‌ها را با واقعیت پرونده تطبیق بده','Hier liegt [Element] vor, weil [konkrete Tatsache].','اینجا [عنصر] وجود دارد، چون [واقعیت مشخص پرونده].'],
+  ['Ergebnis und Maßnahme schreiben','نتیجه و اقدام مجاز را بنویس','Deshalb ist [Ergebnis] erfüllt; ich [erlaubte Maßnahme] und rufe bei Bedarf die Polizei.','پس [نتیجه] محقق است؛ [اقدام مجاز] را انجام می‌دهم و در صورت نیاز پلیس را خبر می‌کنم.'],
+  ['Grenze und Verhältnismäßigkeit nennen','حد و تناسب اقدام را بنویس','Die Maßnahme muss erforderlich und verhältnismäßig bleiben.','اقدام باید لازم و متناسب بماند.'],
+  ['Beweise und Dokumentation sichern','دلیل‌ها و ثبت را بنویس','Ich sichere Beweise und dokumentiere Zeit, Personen und Zeugen.','دلیل‌ها را حفظ می‌کنم و زمان، اشخاص و شاهدان را ثبت می‌کنم.']]},
+ crime:{code:'TAT → TATBESTAND → RECHTSWIDRIGKEIT → SCHULD → ERGEBNIS',codeFa:'عمل ← عناصر جرم ← غیرقانونی‌بودن ← مسئولیت کیفری ← نتیجه',steps:[
+  ['Tat und Person nennen','عمل و شخص را بنویس','Die Person hat [Tat] begangen.','شخص [عمل] را انجام داده است.'],
+  ['Tatbestand prüfen','عناصر جرم را با ماده قانون بنویس','Der Tatbestand nach [§ ... StGB] ist erfüllt, weil [Elemente].','عناصر جرم طبق [ماده ...] محقق است، چون [عنصرها].'],
+  ['Rechtswidrigkeit prüfen','دلیل موجه مثل دفاع مشروع را بررسی کن','Ein Rechtfertigungsgrund liegt nicht vor / liegt vor, weil [Grund].','دلیل موجه وجود ندارد / وجود دارد، چون [دلیل].'],
+  ['Schuld prüfen','عمد، بی‌احتیاطی، سن و مسئولیت را بنویس','Die Person handelte vorsätzlich/fahrlässig und ist schuldfähig.','شخص عمداً یا از روی بی‌احتیاطی عمل کرده و مسئولیت کیفری دارد.'],
+  ['Ergebnis und sichere Maßnahme','نتیجه و اقدام امن را بنویس','Deshalb liegt [Straftat] vor; ich sichere die Lage, rufe die Polizei und dokumentiere.','پس [جرم] وجود دارد؛ محل را امن می‌کنم، پلیس را خبر می‌کنم و ثبت می‌کنم.']]},
+ konzept:{code:'INFORMATIONEN → RISIKOANALYSE → SCHUTZZIEL → MASSNAHMEN → KOSTEN → EMPFEHLUNG',codeFa:'اطلاعات ← تحلیل ریسک ← هدف حفاظت ← اقدام‌ها ← هزینه ← توصیه',steps:[
+  ['Informationen sammeln','اطلاعات محل، شخص و خطر را بنویس','Zuerst sammle ich Informationen über Objekt, Personen, Zeiten und Schwachstellen.','اول اطلاعات محل، اشخاص، زمان‌ها و نقطه‌های ضعف را جمع می‌کنم.'],
+  ['Risikoanalyse schreiben','خطر، احتمال و پیامد را بنویس','Das Hauptrisiko ist [Gefahr]; die Folgen wären [Schaden].','خطر اصلی [خطر] است؛ پیامد آن [خسارت] خواهد بود.'],
+  ['Schutzziele festlegen','هدف حفاظت را روشن بنویس','Schutzziele sind der Schutz von Personen, Eigentum und Betrieb.','هدف‌ها حفاظت از اشخاص، اموال و ادامه کار است.'],
+  ['Technische Maßnahmen nennen','اقدام فنی بنویس','Technisch empfehle ich [Zutrittskontrolle/Video/Alarm/Beleuchtung].','از نظر فنی [کنترل ورود، دوربین، آلارم یا نور] را پیشنهاد می‌کنم.'],
+  ['Organisatorische und personelle Maßnahmen nennen','اقدام سازمانی و نیروی انسانی بنویس','Organisatorisch und personell empfehle ich [Regeln, Kontrollen, geschultes Personal].','از نظر سازمانی و نیروی انسانی [قانون، کنترل و نیروی آموزش‌دیده] را پیشنهاد می‌کنم.'],
+  ['Kosten berechnen','هزینه را با فرمول حساب کن','Die Kosten berechne ich aus Stunden mal Stundensatz plus Material, netto plus 19 Prozent Mehrwertsteuer, brutto.','هزینه را از ساعت ضرب‌در نرخ، به‌علاوه مواد، خالص به‌علاوه 19٪ مالیات و ناخالص حساب می‌کنم.'],
+  ['Empfehlung begründen','توصیه نهایی و دلیل را بنویس','Ich empfehle diese Lösung, weil sie wirksam, verhältnismäßig und bezahlbar ist.','این راه‌حل را پیشنهاد می‌کنم، چون مؤثر، متناسب و قابل پرداخت است.']]},
+ 'konzept-kosten':{code:'PERSONEN × STUNDEN × STUNDENSATZ + MATERIAL = NETTO; NETTO × 1,19 = BRUTTO',codeFa:'نیرو × ساعت × نرخ + مواد = خالص؛ خالص × 1.19 = ناخالص',steps:[
+  ['Personen und Stunden einsetzen','تعداد نیرو و ساعت را بنویس','Ich rechne [Personen] mal [Stunden] gleich [Gesamtstunden].','حساب می‌کنم [نیرو] ضرب‌در [ساعت] برابر [ساعت کل].'],
+  ['Personalkosten berechnen','هزینه نیرو را حساب کن','Die Personalkosten sind [Gesamtstunden] mal [Stundensatz] gleich [Betrag].','هزینه نیرو [ساعت کل] ضرب‌در [نرخ] برابر [مبلغ] است.'],
+  ['Material und Zuschläge addieren','مواد و اضافه‌های داده‌شده را اضافه کن','Dazu kommen Material und Zuschläge von [Betrag].','مواد و اضافه‌ها به مبلغ [مبلغ] اضافه می‌شود.'],
+  ['Nettobetrag nennen','مبلغ خالص را بنویس','Der Nettobetrag ist [Betrag] Euro.','مبلغ خالص [مبلغ] یورو است.'],
+  ['Mehrwertsteuer berechnen','مالیات 19٪ را حساب کن','Die Mehrwertsteuer beträgt 19 Prozent, also [Betrag] Euro.','مالیات 19٪ است، یعنی [مبلغ] یورو.'],
+  ['Bruttobetrag und Empfehlung schreiben','مبلغ ناخالص و توصیه را بنویس','Der Bruttobetrag ist [Betrag] Euro; ich empfehle das Angebot, weil [Grund].','مبلغ ناخالص [مبلغ] یورو است؛ پیشنهاد را توصیه می‌کنم، چون [دلیل].']]},
+ wiso:{code:'BEGRIFF → REGEL/GESETZ → BEISPIEL → ERGEBNIS',codeFa:'تعریف ← قانون یا قاعده ← مثال ← نتیجه',steps:[
+  ['Begriff kurz erklären','اصطلاح را کوتاه تعریف کن','[Begriff] bedeutet [kurze Erklärung].','[اصطلاح] یعنی [توضیح کوتاه].'],
+  ['Regel oder Gesetz nennen','قانون یا قاعده را بنویس','Die Regel ist: [Gesetz/Regel].','قاعده این است: [قانون یا قاعده].'],
+  ['Beispiel aus der Aufgabe anwenden','مثال همان سؤال را بیاور','Im Beispiel bedeutet das [Anwendung].','در مثال یعنی [کاربرد].'],
+  ['Ergebnis klar schreiben','نتیجه را روشن بنویس','Deshalb ist die Antwort: [Ergebnis].','پس جواب این است: [نتیجه].'],
+  ['Ausnahme oder Grenze nennen','استثنا یا حد را اگر هست بنویس','Eine Ausnahme ist [Ausnahme].','یک استثنا [استثنا] است.']]},
+ kunde:{code:'BEGRÜSSUNG → BEDARF → KONZEPT → NUTZEN → EINWAND → ABSCHLUSS',codeFa:'سلام و معرفی ← نیاز مشتری ← کانسپت ← فایده ← اعتراض ← پایان و توافق',steps:[
+  ['Begrüßen und vorstellen','سلام و معرفی کوتاه بنویس','Guten Tag, mein Name ist [Name]. Ich stelle Ihnen unser Sicherheitskonzept vor.','سلام، نام من [نام] است. کانسپت امنیتی ما را معرفی می‌کنم.'],
+  ['Bedarf und Risiko ansprechen','نیاز و خطر مشتری را بگو','Ihr wichtigstes Risiko ist [Gefahr]; Sie brauchen [Schutz].','خطر مهم شما [خطر] است؛ به [حفاظت] نیاز دارید.'],
+  ['Konzept einfach erklären','کانسپت را ساده توضیح بده','Unser Konzept besteht aus [technisch], [organisatorisch] und [personell].','کانسپت ما از [فنی]، [سازمانی] و [نیروی انسانی] تشکیل شده است.'],
+  ['Nutzen nennen','فایده برای مشتری را بگو','Der Nutzen für Sie ist mehr Sicherheit, weniger Schaden und klare Kontrolle.','فایده برای شما امنیت بیشتر، خسارت کمتر و کنترل روشن است.'],
+  ['Einwand ruhig beantworten','اعتراض را آرام جواب بده','Ich verstehe Ihre Sorge; deshalb ist die Lösung verhältnismäßig und bezahlbar.','نگرانی شما را می‌فهمم؛ برای همین راه‌حل متناسب و قابل پرداخت است.'],
+  ['Abschluss und nächsten Schritt vereinbaren','پایان و قدم بعدی را توافق کن','Als nächsten Schritt vereinbaren wir [Termin/Probe/Angebot].','به‌عنوان قدم بعدی [قرار، دوره آزمایشی یا پیشنهاد] را توافق می‌کنیم.']]},
+ englisch:{code:'SITUATION → GEFAHR → ANWEISUNG → HILFE → SICHERHEIT',codeFa:'موقعیت ← خطر ← دستور روشن ← کمک ← امنیت',steps:[
+  ['Situation und Gefahr nennen','موقعیت و خطر را به انگلیسی یا آلمانی خواسته‌شده بنویس','Please stay calm. There is a danger here.','لطفاً آرام بمانید. اینجا خطر وجود دارد.'],
+  ['Klare Anweisung geben','دستور روشن و کوتاه بده','Please leave this area and follow me.','لطفاً این محل را ترک کنید و دنبال من بیایید.'],
+  ['Hilfe erklären','کمک را توضیح بده','I will call my colleague and the police.','همکارم و پلیس را خبر می‌کنم.'],
+  ['Sicherheit und Ergebnis nennen','امنیت و نتیجه را بگو','You are safe here. I will stay with you.','اینجا امن هستید. کنار شما می‌مانم.'],
+  ['Dokumentation ergänzen','ثبت اتفاق را اضافه کن','Afterwards I document time, place and witnesses.','بعد زمان، مکان و شاهدان را ثبت می‌کنم.']]}
+ };
+ const plan=plans[kind]||plans.verhalten;
+ let n=t.points<=4?3:t.points<=6?4:t.points<=10?5:t.points<=15?6:plan.steps.length;
+ n=Math.min(n,plan.steps.length);
+ const steps=plan.steps.slice(0,n);
+ if(n<plan.steps.length&&kind!=='wiso')steps[n-1]=plan.steps[plan.steps.length-1];
+ return{kind,code:plan.code,codeFa:plan.codeFa,steps};
+}
+function writingPlanHtml(t,ctx){
+ const plan=writingPlan(t,ctx),per=Math.max(1,Math.round(t.points/plan.steps.length));
+ return `<div class="plan"><p class="fa"><b>🧭 برنامه نوشتن همین سؤال — دقیقاً با این ترتیب شماره‌دار بنویس:</b></p>
+ <p class="code">${esc(plan.code)}</p><p class="fa">${esc(plan.codeFa)}</p>
+ <p class="fa">این سؤال ${t.points} امتیاز دارد؛ ${plan.steps.length} قدم بنویس، هر قدم حدود ${per} امتیاز. هر شماره = یک یا دو جمله کوتاه آلمانی. اول برنامه را بخوان، بعد در برگه خط‌دار پایین بنویس.</p>
+ ${plan.steps.map((st,i)=>pair(st[0]+'. '+st[2],st[1]+(t.c&&t.c[i]?' · کلمه کلیدی این قدم: '+keyLabel(t.c[i]):'')+'. '+st[3],false,i+1)).join('')}
+ <p class="fa"><b>حالا خودت بنویس:</b> شماره‌ها را در جواب هم بگذار: 1. ... 2. ... 3. ... تا ممتحن نکته‌ها را سریع ببیند.</p></div>`;
+}
+
+function taskHtml(t,title,saved,ctx){const mins=examMinutes(t,ctx),draft=(S.drafts[t.id]||{}).text;return `<div class="card" id="tb-${ctx}"><div class="fa small">${esc(title)} · ${t.points} امتیاز · زمان تمرینی ${mins} دقیقه</div>
+<p class="fa"><b>صورت سؤال:</b> هر کادر شماره‌دار اول جمله آلمانی است و دقیقاً زیر همان جمله، داخل همان کادر، ترجمه فارسی‌اش است. ترجمه جدا نیست.</p>
 ${pairs(t.sd,t.sdFa&&t.sdFa.length?t.sdFa:[t.sf])}
-<p class="fa"><b>قدم 3:</b> دقیقاً چه کاری از تو خواسته‌اند؟</p>
+<p class="fa"><b>دستور سؤال:</b> باز هم هر کادر: آلمانی بالا، فارسی همان جمله دقیقاً زیرش. کلمه دستوری و تعداد نکته را مشخص کن.</p>
 ${pairs(t.td,t.tdFa&&t.tdFa.length?t.tdFa:[t.tf])}
-<p class="fa"><b>قدم 4:</b> حالا خودت به آلمانی بنویس؛ جمله کوتاه و روشن، هر اقدام در یک جمله. کپی نکن.</p>
-<textarea id="ans-${ctx}" placeholder="Antwort auf Deutsch schreiben… / جواب را به آلمانی بنویس…">${esc((saved||{}).text||'')}</textarea>
-<div class="row"><button onclick="checkTask('${ctx}')">✔ بررسی جواب</button><button onclick="revealTask('${ctx}',false)">👁 جواب نمونه با ترجمه فارسی</button></div><div id="res-${ctx}"></div></div>`}
-function renderWriting(){writeList.innerHTML=`<div class="card"><p class="fa"><b>16 داستان نوشتاری عمومی</b> از مجموع دقیقاً 40 داستان و سؤال مشابه متفاوت. 24 تای دیگر در کانسپت، WiSo و گفت‌وگوی مشتری هستند. اول خودت بنویس، بعد جواب ساده و حرفه‌ای را با ترجمه فارسی بخوان.</p>${pair('Selbst erstellte Übungsfragen im Prüfungsstil. Keine offiziellen IHK-Fragen.','سؤال‌های تمرینی ساخته‌شده به سبک امتحان؛ سؤال رسمی IHK نیستند.')}<div class="taskgrid">${WRITE.map((t,i)=>`<button onclick="openWrite(${i})">${S.write[t.id]?'✅':'⬜'} ${esc(t.label)} · مشابه ${i+1}<br><span class="small">${t.points} Punkte · ${t.points} امتیاز</span></button>`).join('')}</div></div>`}
-function openWrite(i){curWrite=WRITE[i];cur=null;curExam=null;EXAM.modules.forEach(m=>document.getElementById('examTask-'+m.id).innerHTML='');writeBox.innerHTML=taskHtml(curWrite,'سؤال مشابه '+(i+1),S.write[curWrite.id],'writing');document.getElementById('tb-writing').scrollIntoView({behavior:'smooth'})}
+${writingPlanHtml(t,ctx)}
+<p class="fa"><b>قدم 4:</b> حالا مثل برگه امتحان خودت به آلمانی بنویس؛ جواب را قبل از نوشتن نبین. جمله کوتاه و روشن، هر نکته در یک جمله. نوشته‌ات خودکار ذخیره می‌شود.</p>
+<div class="timer" id="timer-${ctx}" data-seconds="${mins*60}">${fmtTime(mins*60)}</div>
+<div class="row"><button onclick="startTimer('${ctx}')">▶ شروع زمان</button><button onclick="stopTimer('${ctx}')">⏸ توقف</button><button onclick="resetTimer('${ctx}')">↺ زمان از اول</button></div>
+<textarea class="exam-sheet" id="ans-${ctx}" oninput="saveDraft('${ctx}','${t.id}')" placeholder="Antwort auf Deutsch schreiben… / جواب را به آلمانی بنویس…">${esc(draft!==undefined?draft:((saved||{}).text||''))}</textarea>
+<p class="count fa" id="count-${ctx}"></p>
+<div class="row"><button onclick="checkTask('${ctx}')">✔ بررسی نکته‌ها</button><button onclick="rewriteTask('${ctx}')">✍️ دوباره بنویس</button><button onclick="revealTask('${ctx}',false)">👁 جواب نمونه با ترجمه فارسی</button></div><div id="res-${ctx}"></div></div>`}
+function renderWriting(){writeList.innerHTML=mistakesHtml()+`<div class="card"><p class="fa"><b>16 داستان نوشتاری عمومی</b> از مجموع دقیقاً 40 داستان و سؤال مشابه متفاوت. 24 تای دیگر در کانسپت، WiSo و گفت‌وگوی مشتری هستند. اول خودت بنویس، بعد جواب ساده و حرفه‌ای را با ترجمه فارسی بخوان.</p>${pair('Selbst erstellte Übungsfragen im Prüfungsstil. Keine offiziellen IHK-Fragen.','سؤال‌های تمرینی ساخته‌شده به سبک امتحان؛ سؤال رسمی IHK نیستند.')}<div class="taskgrid">${WRITE.map((t,i)=>`<button onclick="openWrite(${i})">${S.write[t.id]?'✅':'⬜'} ${esc(t.label)} · مشابه ${i+1}<br><span class="small">${t.points} Punkte · ${t.points} امتیاز</span></button>`).join('')}</div></div>`}
+function openWrite(i){curWrite=WRITE[i];cur=null;curExam=null;EXAM.modules.forEach(m=>document.getElementById('examTask-'+m.id).innerHTML='');writeBox.innerHTML=taskHtml(curWrite,'سؤال مشابه '+(i+1),S.write[curWrite.id],'writing');countText('writing');document.getElementById('tb-writing').scrollIntoView({behavior:'smooth'})}
 function checkTask(ctx){const t=ctx==='writing'?curWrite:curExam,ans=document.getElementById('ans-'+ctx),res=document.getElementById('res-'+ctx),a=norm(ans.value),hits=t.c.map(g=>g.split('|').some(w=>a.includes(norm(w)))),n=hits.filter(Boolean).length;
-const rec={text:ans.value,score:n,of:t.c.length,at:Date.now()};
+stopTimer(ctx);
+const present=t.c.filter((g,i)=>hits[i]).map(keyLabel),missing=t.c.filter((g,i)=>!hits[i]).map(keyLabel);
+const rec={text:ans.value,score:n,of:t.c.length,present,missing,at:Date.now()};
+S.drafts[t.id]={text:ans.value,at:Date.now()};
+if(missing.length)S.mistakes[t.id]={missing,attempts:(S.mistakes[t.id]||{}).attempts||1,at:Date.now()};else delete S.mistakes[t.id];
 if(ctx==='writing')S.write[t.id]=rec;else if(curExamModule==='verhalten'||curExamModule==='recht')S.done[t.id]=rec;else S.exam[curExamModule][t.id]=rec;
 save();renderExamModules();renderWriting();renderHome();
-res.innerHTML=`<p class="${n>=t.c.length*.6?'ok':'bad'} fa">نکته‌های مهم: ${n} از ${t.c.length} ${n>=t.c.length*.6?'✅ آفرین':'— جواب نمونه را ببین و دوباره بنویس'}</p>`;revealTask(ctx,true)}
+res.innerHTML=`<p class="${n>=t.c.length*.6?'ok':'bad'} fa">نکته‌های مهم: ${n} از ${t.c.length} ${n>=t.c.length*.6?'✅ آفرین':'— جواب نمونه را ببین و دوباره بنویس'}</p>
+<p class="fa keyok"><b>✅ نکته‌های نوشته‌شده:</b> ${esc(present.join('، ')||'—')}</p>
+<p class="fa keybad"><b>❌ نکته‌های جاافتاده:</b> ${esc(missing.join('، ')||'هیچ‌کدام؛ همه نکته‌ها هستند')}</p>
+<div class="row"><button onclick="rewriteTask('${ctx}')">✍️ دوباره بنویس (تلاش دوم)</button></div>`;revealTask(ctx,true)}
 function revealTask(ctx,keep){const t=ctx==='writing'?curWrite:curExam,res=document.getElementById('res-'+ctx);
 const terms=(t.terms||[]).map(x=>Array.isArray(x)?`<div class="termrow"><span class="de">${esc(x[0])}</span><span class="fa">${esc(x[1])}</span></div>`:`<div class="termrow"><span class="de">${esc(x)}</span><span class="fa">${esc(termFa(x))}</span></div>`).join('');
-const h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر جمله آلمانی با ترجمه فارسی کنارش. اول فارسی را بفهم، بعد آلمانی را بلند بخوان:</p>
+const h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر. اول فارسی را بفهم، بعد آلمانی را بلند بخوان:</p>
 ${pairs(t.simple,t.simpleFa)}
-<p class="fa"><b>جواب حرفه‌ای</b> — همین نکته‌ها، کامل‌تر:</p>
+<p class="fa"><b>جواب حرفه‌ای</b> — همین نکته‌ها کامل‌تر؛ هر کادر آلمانی بالا، فارسی همان جمله زیرش:</p>
 ${pairs(t.pro,t.proFa)}
 <p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(t.mf)}</p>
 <p class="fa"><b>دام امتحانی:</b></p>

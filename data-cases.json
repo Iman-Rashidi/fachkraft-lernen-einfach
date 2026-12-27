@@ -509,7 +509,7 @@
   {
    "id": "hospital",
    "exam": "Winter 2025/26 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 Krankenhaus 50 Punkte",
-   "title": "Krankenhaus: Recht und Sicherheit",
+   "title": "Fall 2: Krankenhaus: Recht und Sicherheit",
    "titleFa": "بیمارستان: قانون و امنیت",
    "img": "assets/reception-forced.webp",
    "tasks": [
@@ -1005,6 +1005,390 @@
      ],
      "trapFa": [
       "هر انتقادی توهین نیست؛ ارزیابیِ آسیب‌زننده به حیثیت مهم است."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s25rechtpark",
+   "exam": "Sommer 2025 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 Park 50 Punkte",
+   "title": "Fall 2: Park, Fahrrad und Praktikant",
+   "titleFa": "پرونده ۲: پارک، دوچرخه و کارآموز",
+   "img": "assets/lost-child.webp",
+   "tasks": [
+    {
+     "id": "wrp21",
+     "label": "1",
+     "points": 8,
+     "sd": "Eine umfriedete Grünanlage ist zu den Öffnungszeiten für jedermann zugänglich. Sicherheitskräfte machen dort mit einem Praktikanten Kontrollgänge.",
+     "sf": "فضای سبز محصور در ساعت‌های باز برای همه قابل ورود است؛ نیروها با کارآموز گشت می‌زنند.",
+     "td": "Erläutern Sie die Voraussetzungen nach §34a GewO und BewachV für diese Tätigkeit.",
+     "tf": "شرایط این کار طبق §34a GewO و آیین‌نامه نگهبانی را توضیح بده.",
+     "c": [
+      "34a|gewo|bewachv",
+      "sachkundepruefung|kontrollgaenge|oeffentlich",
+      "zuverlaessigkeit|18|mindestalter",
+      "dienstausweis|kleidung|keine verwechslung",
+      "unterrichtung|bewachungsgewerbe"
+     ],
+     "simple": "Die Sicherheitskraft muss mindestens 18 Jahre alt und zuverlässig sein. Für Kontrollgänge in einem Bereich mit tatsächlichem öffentlichem Verkehr ist die Sachkundeprüfung nach §34a GewO nötig. Dienstausweis und Dienstkleidung müssen die Sicherheitskraft klar erkennen lassen.",
+     "pro": "Bewachung ist eine gewerbliche Tätigkeit nach §34a GewO und der Bewachungsverordnung. Die eingesetzte Person muss volljährig, zuverlässig und für die Aufgabe geeignet sein. Kontrollgänge im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlichem öffentlichem Verkehr dürfen nur mit erfolgreich abgelegter Sachkundeprüfung durchgeführt werden. Der Arbeitgeber muss die Person ordnungsgemäß melden und einen Dienstausweis ausstellen. Kleidung und Abzeichen dürfen nicht mit Polizei oder anderen Hoheitsträgern verwechselt werden. Ein Praktikant darf nur unter Aufsicht und nicht allein in einer sachkundepflichtigen Tätigkeit eingesetzt werden.",
+     "mf": "۱۸ سال و قابلیت اعتماد؛ برای گشت در محل عمومی آزمون تخصصی §34a؛ کارت خدمت و لباس روشن، کارآموز فقط با نظارت.",
+     "trap": "Unterrichtung allein reicht für diese Kontrollgänge nicht; Sachkundeprüfung ist nötig.",
+     "terms": [
+      [
+       "§34a GewO",
+       "ماده ۳۴a قانون اصناف"
+      ],
+      [
+       "BewachV",
+       "آیین‌نامه نگهبانی"
+      ],
+      [
+       "Sachkundeprüfung",
+       "آزمون تخصصی"
+      ],
+      [
+       "Zuverlässigkeit",
+       "قابلیت اعتماد"
+      ],
+      [
+       "Dienstausweis",
+       "کارت شناسایی خدمت"
+      ]
+     ],
+     "sdFa": [
+      "یک فضای سبز محصور در ساعت‌های بازبودن برای همه قابل ورود است.",
+      "نیروهای امنیتی در آنجا همراه یک کارآموز گشت کنترلی انجام می‌دهند."
+     ],
+     "tdFa": [
+      "شرایط لازم برای این کار طبق §34a GewO و BewachV را توضیح بده."
+     ],
+     "simpleFa": [
+      "نیروی امنیتی باید دست‌کم ۱۸ سال داشته باشد و قابل اعتماد باشد.",
+      "برای گشت کنترلی در محلی که واقعاً رفت‌وآمد عمومی دارد، آزمون تخصصی طبق §34a GewO لازم است.",
+      "کارت خدمت و لباس خدمت باید نیروی امنیتی را به‌روشنی قابل تشخیص کند."
+     ],
+     "proFa": [
+      "نگهبانی یک فعالیت تجاری طبق §34a GewO و آیین‌نامه نگهبانی است.",
+      "شخص به‌کارگرفته‌شده باید بالغ، قابل اعتماد و برای کار مناسب باشد.",
+      "گشت کنترلی در فضای رفت‌وآمد عمومی یا در محدوده حق صاحب محل که واقعاً رفت‌وآمد عمومی دارد، فقط با آزمون تخصصی قبول‌شده انجام می‌شود.",
+      "کارفرما باید شخص را درست ثبت کند و کارت خدمت بدهد.",
+      "لباس و نشان نباید با پلیس یا مأموران دولتی اشتباه گرفته شود.",
+      "کارآموز فقط زیر نظارت و نه به‌تنهایی در کاری که آزمون تخصصی می‌خواهد به کار گرفته می‌شود."
+     ],
+     "trapFa": [
+      "آموزش کوتاه به‌تنهایی برای این گشت‌ها کافی نیست؛ آزمون تخصصی لازم است."
+     ]
+    },
+    {
+     "id": "wrp22",
+     "label": "2",
+     "points": 10,
+     "sd": "Ein Mann durchtrennt unberechtigt das Ringschloss eines hochwertigen Mountainbikes. Er entfernt sich schon einige Meter mit dem Fahrrad.",
+     "sf": "مردی بدون حق قفل حلقه‌ای دوچرخه گران را می‌برد و چند متر با آن دور می‌شود.",
+     "td": "Erläutern Sie die strafrechtliche Bewertung seines Verhaltens.",
+     "tf": "ارزیابی کیفری رفتار او را توضیح بده.",
+     "c": [
+      "diebstahl|242|wegnahme",
+      "fremde bewegliche sache|mountainbike",
+      "zueignungsabsicht|entfernt",
+      "243|sicherung|schloss|gewerbsmaessig",
+      "sachbeschaedigung|303|ringschloss"
+     ],
+     "simple": "Es liegt Diebstahl nach §242 StGB vor. Der Mann nimmt ein fremdes Fahrrad weg und will es für sich behalten. Das Durchtrennen des Schlosses ist außerdem Sachbeschädigung nach §303 StGB.",
+     "pro": "Diebstahl nach §242 StGB verlangt die Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht. Das Mountainbike gehört dem Gastwirt und der Täter bricht den fremden Gewahrsam, indem er das Schloss durchtrennt und mit dem Rad wegfährt. Wegen der Überwindung einer Schutzvorrichtung kommt ein besonders schwerer Fall nach §243 StGB in Betracht. Verkauft er gestohlene Fahrräder regelmäßig weiter, spricht dies zusätzlich für gewerbsmäßiges Handeln. Das zerstörte Ringschloss erfüllt außerdem Sachbeschädigung nach §303 StGB. Rechtswidrigkeit und Schuld sind ohne Rechtfertigungsgrund gegeben.",
+     "mf": "سرقت §242 و احتمال حالت مشدد §243 به‌علت بریدن قفل و فروش تکراری؛ تخریب قفل §303.",
+     "trap": "Nicht nur Schloss beschädigt: Wegnahme und Zueignungsabsicht machen Diebstahl.",
+     "terms": [
+      [
+       "§242 StGB",
+       "سرقت"
+      ],
+      [
+       "§243 StGB",
+       "سرقت در حالت خاص سنگین"
+      ],
+      [
+       "Zueignungsabsicht",
+       "قصد تصاحب"
+      ],
+      [
+       "Schutzvorrichtung",
+       "وسیله حفاظتی"
+      ],
+      [
+       "§303 StGB",
+       "تخریب مال دیگری"
+      ]
+     ],
+     "sdFa": [
+      "مردی بدون حق قفل حلقه‌ای یک دوچرخه کوهستان گران‌قیمت را می‌برد.",
+      "او چند متر با دوچرخه دور شده است."
+     ],
+     "tdFa": [
+      "ارزیابی کیفری رفتار او را توضیح بده."
+     ],
+     "simpleFa": [
+      "سرقت طبق §242 StGB وجود دارد.",
+      "مرد یک دوچرخه متعلق به دیگری را برمی‌دارد و می‌خواهد آن را برای خودش نگه دارد.",
+      "بریدن قفل همچنین تخریب مال دیگری طبق §303 StGB است."
+     ],
+     "proFa": [
+      "سرقت طبق §242 StGB برداشتن مال منقول دیگری با قصد تصاحب را می‌خواهد.",
+      "دوچرخه متعلق به صاحب رستوران است و مرتکب با بریدن قفل و رفتن با دوچرخه، تصرف دیگری را از بین می‌برد.",
+      "به علت از میان برداشتن وسیله حفاظتی، حالت خاص سنگین طبق §243 StGB مطرح است.",
+      "اگر او دوچرخه‌های دزدیده‌شده را مرتب بفروشد، این همچنین نشانه کار حرفه‌ای و تکراری برای درآمد است.",
+      "قفل حلقه‌ای خراب‌شده همچنین تخریب مال دیگری طبق §303 StGB را کامل می‌کند.",
+      "بدون دلیل موجه، غیرقانونی‌بودن و مسئولیت کیفری وجود دارد."
+     ],
+     "trapFa": [
+      "فقط قفل خراب نشده است: برداشتن مال و قصد تصاحب، سرقت را می‌سازد."
+     ]
+    },
+    {
+     "id": "wrp23",
+     "label": "3",
+     "points": 6,
+     "sd": "Die Sicherheitskraft und der Praktikant holen den Fahrraddieb ein. Er zeigt keinen Ausweis und will weggehen, deshalb halten sie ihn fest und rufen sofort die Polizei.",
+     "sf": "نیرو و کارآموز به سارق دوچرخه می‌رسند؛ کارت نشان نمی‌دهد و می‌خواهد برود، پس او را نگه می‌دارند و فوراً پلیس را خبر می‌کنند.",
+     "td": "Erläutern Sie die gesetzliche Bestimmung zur Rechtfertigung.",
+     "tf": "ماده قانونی توجیه این اقدام را توضیح بده.",
+     "c": [
+      "127|stpo|festnahme",
+      "frische tat|verfolgung",
+      "identitaet|fluchtverdacht",
+      "verhaeltnismaessig|festhalten",
+      "polizei|unverzueglich"
+     ],
+     "simple": "Das Festhalten ist nach §127 Abs. 1 StPO gerechtfertigt. Der Täter wurde auf frischer Tat verfolgt, seine Identität ist unbekannt und er will fliehen.",
+     "pro": "Nach §127 Abs. 1 StPO darf jedermann eine Person vorläufig festhalten, die auf frischer Tat betroffen oder verfolgt wird und deren Identität nicht sofort festgestellt werden kann oder bei der Fluchtverdacht besteht. Der Fahrraddieb wurde unmittelbar verfolgt, zeigt keinen Ausweis und will sich entfernen. Das Festhalten muss verhältnismäßig bleiben und darf nur bis zum Eintreffen der Polizei dauern. Durchsuchung, Bestrafung oder längeres Einsperren sind nicht erlaubt.",
+     "mf": "بازداشت موقت §127 StPO: جرم تازه و تعقیب فوری، هویت نامعلوم و خطر فرار، فقط متناسب تا رسیدن پلیس.",
+     "trap": "§127 steht in der StPO, nicht im StGB; kein Festhalten nur bei bloßem Verdacht.",
+     "terms": [
+      [
+       "§127 StPO",
+       "بازداشت موقت توسط هر شخص"
+      ],
+      [
+       "frische Tat",
+       "جرم تازه"
+      ],
+      [
+       "Fluchtverdacht",
+       "ظن فرار"
+      ],
+      [
+       "vorläufige Festnahme",
+       "بازداشت موقت"
+      ]
+     ],
+     "sdFa": [
+      "نیروی امنیتی و کارآموز به سارق دوچرخه می‌رسند.",
+      "او کارت شناسایی نشان نمی‌دهد و می‌خواهد برود، برای همین او را نگه می‌دارند و فوراً پلیس را خبر می‌کنند."
+     ],
+     "tdFa": [
+      "ماده قانونی برای موجه‌بودن این اقدام را توضیح بده."
+     ],
+     "simpleFa": [
+      "نگه‌داشتن او طبق §127 Abs. 1 StPO موجه است.",
+      "مرتکب در جرم تازه تعقیب شده، هویت او معلوم نیست و می‌خواهد فرار کند."
+     ],
+     "proFa": [
+      "طبق §127 Abs. 1 StPO هر کسی می‌تواند فردی را موقت نگه دارد که در جرم تازه دیده یا تعقیب می‌شود و هویتش فوراً معلوم نمی‌شود یا خطر فرار دارد.",
+      "سارق دوچرخه فوراً تعقیب شده، کارت نشان نمی‌دهد و می‌خواهد دور شود.",
+      "نگه‌داشتن باید متناسب بماند و فقط تا رسیدن پلیس طول بکشد.",
+      "بازرسی بدنی، مجازات یا زندانی‌کردن طولانی اجازه ندارد."
+     ],
+     "trapFa": [
+      "§127 در StPO است، نه StGB؛ فقط با شک ساده نمی‌شود کسی را نگه داشت."
+     ]
+    },
+    {
+     "id": "wrp24",
+     "label": "4",
+     "points": 8,
+     "sd": "Der festgehaltene Mann schlägt den Praktikanten mehrmals ins Gesicht und auf den Körper. Die Sicherheitskraft trifft seinen Arm kräftig und wendet einen schmerzhaften Hebelgriff an, bis er aufgibt.",
+     "sf": "مرد نگه‌داشته‌شده چند بار به صورت و بدن کارآموز می‌زند؛ نیرو به بازوی او ضربه می‌زند و فن دردناک می‌گیرد تا تسلیم شود.",
+     "td": "Erläutern Sie, inwiefern das Verhalten der Sicherheitskraft rechtlich zulässig ist.",
+     "tf": "توضیح بده رفتار نیروی امنیتی تا چه حد قانونی است.",
+     "c": [
+      "notwehr|nothilfe|32",
+      "gegenwaertiger rechtswidriger angriff|schlaege",
+      "erforderlich|geeignet|hebelgriff",
+      "verhaeltnismaessig|ende angriff",
+      "227|bgb|koerperverletzung gerechtfertigt"
+     ],
+     "simple": "Es liegt Nothilfe nach §32 StGB vor. Der Mann greift den Praktikanten gegenwärtig und rechtswidrig an. Schlag und Hebelgriff sind zulässig, wenn sie nötig sind und sofort enden, sobald der Angriff vorbei ist.",
+     "pro": "Notwehr nach §32 StGB erlaubt die Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff; Nothilfe schützt eine andere Person. Die Schläge gegen Gesicht und Körper des Praktikanten sind ein solcher Angriff. Ein gezielter Schlag auf den Arm und ein Hebelgriff können geeignet und erforderlich sein, um den Angriff zu beenden. Die Verteidigung muss verhältnismäßig bleiben und darf nicht als Strafe fortgesetzt werden. Sobald der Mann aufgibt, muss die Gewalt enden und Hilfe sowie Polizei sind zu organisieren.",
+     "mf": "کمک دفاعی §32 در برابر حمله فعلی به کارآموز؛ ضربه و فن فقط لازم و متناسب و پایان فوری بعد از تسلیم.",
+     "trap": "Nach Ende des Angriffs ist weitere Gewalt keine Notwehr mehr.",
+     "terms": [
+      [
+       "§32 StGB",
+       "دفاع مشروع"
+      ],
+      [
+       "Nothilfe",
+       "دفاع از دیگری"
+      ],
+      [
+       "gegenwärtiger Angriff",
+       "حمله فعلی"
+      ],
+      [
+       "Erforderlichkeit",
+       "ضرورت"
+      ],
+      [
+       "Hebelgriff",
+       "فن اهرمی"
+      ]
+     ],
+     "sdFa": [
+      "مرد نگه‌داشته‌شده چند بار به صورت و بدن کارآموز ضربه می‌زند.",
+      "نیروی امنیتی محکم به بازوی او ضربه می‌زند و یک فن اهرمی دردناک به کار می‌برد تا او تسلیم شود."
+     ],
+     "tdFa": [
+      "توضیح بده رفتار نیروی امنیتی تا چه حد از نظر قانونی مجاز است."
+     ],
+     "simpleFa": [
+      "دفاع از دیگری طبق §32 StGB وجود دارد.",
+      "مرد در همان لحظه و بدون حق به کارآموز حمله می‌کند.",
+      "ضربه و فن اهرمی وقتی مجاز است که لازم باشد و به محض پایان حمله تمام شود."
+     ],
+     "proFa": [
+      "دفاع مشروع طبق §32 StGB دفاع در برابر حمله فعلی و غیرقانونی را اجازه می‌دهد؛ دفاع از دیگری از شخص دیگری حفاظت می‌کند.",
+      "ضربه‌ها به صورت و بدن کارآموز چنین حمله‌ای است.",
+      "ضربه هدفمند به بازو و فن اهرمی می‌تواند مناسب و لازم باشد تا حمله پایان یابد.",
+      "دفاع باید متناسب بماند و نباید به‌عنوان مجازات ادامه پیدا کند.",
+      "به محض تسلیم‌شدن مرد، خشونت باید تمام شود و کمک و پلیس باید سازماندهی شوند."
+     ],
+     "trapFa": [
+      "بعد از پایان حمله، خشونت بیشتر دیگر دفاع مشروع نیست."
+     ]
+    },
+    {
+     "id": "wrp25",
+     "label": "5",
+     "points": 8,
+     "sd": "Der Fahrraddieb verkauft gestohlene Fahrräder regelmäßig weit unter Wert an einen Bekannten. Der Bekannte weiß, dass es Diebesgut ist.",
+     "sf": "سارق دوچرخه‌های دزدی را مرتب خیلی ارزان به آشنایی می‌فروشد و آشنا می‌داند مال دزدی است.",
+     "td": "Erläutern Sie die strafbare Handlung des Bekannten.",
+     "tf": "عمل مجرمانه آشنا را توضیح بده.",
+     "c": [
+      "hehlerei|259",
+      "diebesgut|vortat",
+      "ankaufen|sich verschaffen",
+      "wissen|unter wert",
+      "gewerbsmaessig|260|regelmaessig"
+     ],
+     "simple": "Der Bekannte begeht Hehlerei nach §259 StGB. Er kauft wissentlich gestohlene Fahrräder und verschafft sich so Diebesgut. Wegen der Regelmäßigkeit kommt gewerbsmäßige Hehlerei nach §260 StGB in Betracht.",
+     "pro": "Hehlerei nach §259 StGB liegt vor, wenn jemand eine Sache, die ein anderer gestohlen oder sonst rechtswidrig erlangt hat, ankauft oder sich sonst verschafft. Der Bekannte weiß, dass die Fahrräder Diebesgut sind, und kauft sie weit unter Wert. Damit handelt er vorsätzlich und unterstützt den Absatz der Beute. Erfolgt dies regelmäßig als Einnahmequelle, ist gewerbsmäßige Hehlerei nach §260 StGB zu prüfen.",
+     "mf": "خرید مال مسروقه با آگاهی §259؛ خرید مرتب و ارزان نشانه مال‌خری حرفه‌ای §260.",
+     "trap": "Der Käufer ist nicht Dieb, aber Hehler; Wissen ist entscheidend.",
+     "terms": [
+      [
+       "§259 StGB",
+       "خرید مال مسروقه"
+      ],
+      [
+       "§260 StGB",
+       "مال‌خری حرفه‌ای"
+      ],
+      [
+       "Diebesgut",
+       "مال دزدیده‌شده"
+      ],
+      [
+       "gewerbsmäßig",
+       "تکراری برای درآمد"
+      ]
+     ],
+     "sdFa": [
+      "سارق دوچرخه، دوچرخه‌های دزدیده‌شده را مرتب خیلی ارزان‌تر از ارزششان به یک آشنا می‌فروشد.",
+      "آشنا می‌داند که این‌ها مال دزدی هستند."
+     ],
+     "tdFa": [
+      "عمل مجرمانهٔ آشنا را توضیح بده."
+     ],
+     "simpleFa": [
+      "آشنا طبق §259 StGB مال مسروقه می‌خرد.",
+      "او با آگاهی دوچرخه‌های دزدیده‌شده را می‌خرد و به این شکل مال دزدی به دست می‌آورد.",
+      "به علت مرتب‌بودن، مال‌خری حرفه‌ای طبق §260 StGB مطرح است."
+     ],
+     "proFa": [
+      "خرید مال مسروقه طبق §259 StGB وقتی است که کسی مالی را که دیگری دزدیده یا به شکل غیرقانونی به دست آورده، بخرد یا به شکل دیگری برای خود تهیه کند.",
+      "آشنا می‌داند دوچرخه‌ها مال دزدی هستند و آن‌ها را خیلی ارزان‌تر از ارزششان می‌خرد.",
+      "پس او عمداً عمل می‌کند و به فروش مال دزدی کمک می‌کند.",
+      "اگر این کار مرتب و به‌عنوان منبع درآمد انجام شود، مال‌خری حرفه‌ای طبق §260 StGB باید بررسی شود."
+     ],
+     "trapFa": [
+      "خریدار دزد نیست، ولی مال‌خر است؛ آگاهی او تعیین‌کننده است."
+     ]
+    },
+    {
+     "id": "wrp26",
+     "label": "6",
+     "points": 10,
+     "sd": "Ein kräftiger Mann droht einer alten Dame aggressiv, sie zu verprügeln, wenn sie kein Geld gibt. Aus Angst händigt sie ihm ihre Brieftasche aus und er läuft weg.",
+     "sf": "مرد قوی پیرزن را تهدید می‌کند اگر پول ندهد کتک می‌خورد؛ زن از ترس کیف پول را می‌دهد و مرد فرار می‌کند.",
+     "td": "Erläutern Sie die Tat aus strafrechtlicher Sicht.",
+     "tf": "این کار را از نظر کیفری توضیح بده.",
+     "c": [
+      "raeuberische erpressung|255",
+      "drohung|verpruegeln|gewalt",
+      "brieftasche|vermoegensverfuegung",
+      "bereicherungsabsicht|rechtswidrig",
+      "253|249|raub abgrenzen"
+     ],
+     "simple": "Es liegt räuberische Erpressung nach §255 StGB vor. Mit der Drohung von Gewalt zwingt der Mann die Dame, ihre Brieftasche herauszugeben. Er will sich rechtswidrig bereichern.",
+     "pro": "Räuberische Erpressung nach §255 StGB ist Erpressung mit Gewalt oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben. Der Mann droht der alten Dame Schläge an, wenn sie kein Geld gibt. Aus Angst händigt sie ihre Brieftasche aus, sodass eine erzwungene Vermögensverfügung vorliegt. Der Täter handelt vorsätzlich und mit Bereicherungsabsicht. Weil die Dame die Sache selbst herausgibt, ist §255 StGB genauer als Raub nach §249 StGB; die Strafe richtet sich nach Raub.",
+     "mf": "اخاذی خشن §255: تهدید کتک، تحویل کیف از ترس و قصد سود؛ چون خودش می‌دهد، دقیق‌تر از سرقت خشن §249 است.",
+     "trap": "Herausgabe durch Drohung ist räuberische Erpressung, nicht einfacher Diebstahl.",
+     "terms": [
+      [
+       "§255 StGB",
+       "اخاذی با خشونت یا تهدید"
+      ],
+      [
+       "§253 StGB",
+       "اخاذی"
+      ],
+      [
+       "Drohung",
+       "تهدید"
+      ],
+      [
+       "Vermögensverfügung",
+       "واگذاری مال"
+      ],
+      [
+       "Bereicherungsabsicht",
+       "قصد سودبردن"
+      ]
+     ],
+     "sdFa": [
+      "مردی قوی با حالت پرخاشگرانه پیرزنی را تهدید می‌کند که اگر پول ندهد او را کتک می‌زند.",
+      "زن از ترس کیف پولش را به او می‌دهد و مرد فرار می‌کند."
+     ],
+     "tdFa": [
+      "این کار را از دید کیفری توضیح بده."
+     ],
+     "simpleFa": [
+      "اخاذی با تهدید خشونت طبق §255 StGB وجود دارد.",
+      "مرد با تهدید خشونت، زن را مجبور می‌کند کیف پولش را تحویل دهد.",
+      "او می‌خواهد به‌صورت غیرقانونی سود ببرد."
+     ],
+     "proFa": [
+      "اخاذی خشن طبق §255 StGB اخاذی با خشونت یا تهدید به خطر فعلی برای جان یا بدن است.",
+      "مرد پیرزن را تهدید می‌کند که اگر پول ندهد او را می‌زند.",
+      "زن از ترس کیف پولش را تحویل می‌دهد، پس واگذاری اجباری مال وجود دارد.",
+      "مرتکب عمداً و با قصد سودبردن عمل می‌کند.",
+      "چون زن خودش مال را تحویل می‌دهد، §255 StGB دقیق‌تر از سرقت خشن طبق §249 StGB است؛ مجازات بر اساس سرقت خشن تعیین می‌شود."
+     ],
+     "trapFa": [
+      "تحویل مال به علت تهدید، اخاذی خشن است، نه سرقت ساده."
      ]
     }
    ]
@@ -2262,276 +2646,6 @@
      ],
      "trapFa": [
       "بطری به‌طور خودکار سلاح نیست، اما بسته به استفاده وسیله خطرناک است."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "s25rechtpark",
-   "exam": "Sommer 2025 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 Park 50 Punkte",
-   "title": "Fall 2: Park und Straftaten",
-   "titleFa": "پرونده ۲: پارک و جرم‌ها",
-   "img": "assets/train-drunk.webp",
-   "tasks": [
-    {
-     "id": "rp1",
-     "label": "1",
-     "points": 8,
-     "sd": "Eine Sicherheitskraft arbeitet im Park und muss Voraussetzungen und Pflichten kennen.",
-     "sf": "نیرو در پارک کار می‌کند و باید شرط‌ها و وظیفه‌ها را بداند.",
-     "td": "Erläutern Sie §34a GewO und BewachV.",
-     "tf": "ماده ۳۴a قانون صنفی و آیین‌نامه نگهبانی را توضیح بده.",
-     "c": [
-      "34a|gewo|erlaubnis|zuverlaessigkeit",
-      "unterrichtung|sachkunde",
-      "bewachv|dienstausweis|kleidung",
-      "pflichten|dokumentation|waffen",
-      "keine hoheitsrechte"
-     ],
-     "simple": "§34a GewO regelt Erlaubnis, Zuverlässigkeit, Unterrichtung oder Sachkunde. Die BewachV regelt Dienstausweis, Kleidung, Pflichten und Dokumentation. Private Sicherheit hat keine Hoheitsrechte.",
-     "pro": "Nach §34a GewO braucht das Bewachungsgewerbe eine Erlaubnis; Unternehmer und Personal müssen zuverlässig sein und je nach Tätigkeit eine Unterrichtung oder Sachkundeprüfung nachweisen. Die Bewachungsverordnung konkretisiert unter anderem Dienstausweis, Dienstkleidung, Buchführung, Aufbewahrung und Umgang mit Waffen. Sicherheitskräfte haben nur Jedermanns- und übertragene Rechte, keine polizeilichen Hoheitsrechte.",
-     "mf": "مجوز و صلاحیت §34a، کارت خدمت و وظیفه‌ها در BewachV؛ نیروی خصوصی اختیار پلیس ندارد.",
-     "trap": "GewO ist Gewerberecht, BewachV konkretisiert Pflichten.",
-     "terms": [
-      "§34a GewO",
-      "BewachV",
-      "Sachkunde"
-     ],
-     "sdFa": [
-      "یک نیروی امنیتی در پارک کار می‌کند و باید شرایط و وظیفه‌هایش را بداند."
-     ],
-     "tdFa": [
-      "§34a GewO (قانون مشاغل، بخش ۳۴a) و BewachV (مقررات نگهبانی) را توضیح بده."
-     ],
-     "simpleFa": [
-      "§34a GewO اجازه، قابل اعتماد بودن، آموزش یا آزمون تخصصی صلاحیت را تنظیم می‌کند.",
-      "BewachV کارت خدمت، لباس، وظایف و ثبت و نگهداری اسناد را تنظیم می‌کند.",
-      "امنیت خصوصی هیچ اختیار حاکمیتی ندارد."
-     ],
-     "proFa": [
-      "طبق §34a GewO، کسب‌وکار نگهبانی به اجازه نیاز دارد؛ کارفرما و نیروها باید قابل اعتماد باشند و بسته به نوع کار، آموزش یا آزمون تخصصی صلاحیت را ثابت کنند.",
-      "آیین‌نامه نگهبانی (BewachV) از جمله کارت خدمت، لباس خدمت، دفترداری، نگهداری اسناد و برخورد با سلاح‌ها را مشخص‌تر می‌کند.",
-      "نیروهای امنیت فقط حقوق همگانی و حقوق واگذارشده را دارند، نه اختیارات حاکمیتی پلیس را."
-     ],
-     "trapFa": [
-      "GewO حقوق کسب‌وکار است و BewachV وظایف را مشخص‌تر می‌کند."
-     ]
-    },
-    {
-     "id": "rp2",
-     "label": "2",
-     "points": 10,
-     "sd": "Ein Täter bricht ein Fahrradschloss auf und nimmt das Fahrrad mit.",
-     "sf": "مرتکب قفل دوچرخه را می‌شکند و دوچرخه را می‌برد.",
-     "td": "Prüfen Sie die Straftat.",
-     "tf": "جرم را بررسی کن.",
-     "c": [
-      "diebstahl|242|fremde sache",
-      "wegnahme|zueignung",
-      "besonders schwer|243|schutzvorrichtung|schloss",
-      "sachbeschaedigung|303|schloss",
-      "vorsatz"
-     ],
-     "simple": "Es liegt Diebstahl nach §242 StGB vor, wegen des aufgebrochenen Schlosses besonders schwerer Diebstahl nach §243 StGB. Das Schloss ist zusätzlich Sachbeschädigung.",
-     "pro": "Diebstahl nach §242 StGB ist die Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht. Das Fahrrad gehört einem anderen und wird nach Aufbrechen des Schlosses mitgenommen. Besonders schwerer Diebstahl nach §243 Abs. 1 Nr. 2 StGB kommt in Betracht, weil eine Schutzvorrichtung gegen Wegnahme überwunden wird. Die Beschädigung des Schlosses erfüllt zusätzlich §303 StGB.",
-     "mf": "سرقت §242 و مشدد §243 به‌علت شکستن قفل حفاظتی؛ تخریب قفل §303.",
-     "trap": "Schloss ist Schutzvorrichtung, nicht nur Sachschaden.",
-     "terms": [
-      "§242 StGB",
-      "§243 StGB",
-      "Schutzvorrichtung"
-     ],
-     "sdFa": [
-      "یک مرتکب قفل یک دوچرخه را می‌شکند و دوچرخه را با خود می‌برد."
-     ],
-     "tdFa": [
-      "جرم را بررسی کن."
-     ],
-     "simpleFa": [
-      "سرقت طبق §242 StGB وجود دارد و به‌علت قفل شکسته‌شده، سرقت با شرایط مشدد ویژه طبق §243 StGB مطرح است.",
-      "قفل علاوه بر آن تخریب مال دیگری است."
-     ],
-     "proFa": [
-      "سرقت طبق §242 StGB برداشتن مال منقول دیگری با قصد تصاحب آن است.",
-      "دوچرخه مال شخص دیگری است و پس از شکستن قفل برده می‌شود.",
-      "سرقت با شرایط مشدد ویژه طبق §243 Abs. 1 Nr. 2 StGB مطرح می‌شود، چون یک وسیله حفاظتی در برابر برداشتن از میان برداشته شده است.",
-      "آسیب‌رساندن به قفل علاوه بر آن §303 StGB را محقق می‌کند."
-     ],
-     "trapFa": [
-      "قفل وسیله حفاظتی است، نه فقط خسارت مالی."
-     ]
-    },
-    {
-     "id": "rp3",
-     "label": "3",
-     "points": 6,
-     "sd": "Ein auf frischer Tat ertappter Täter mit unbekannter Identität will fliehen.",
-     "sf": "مرتکب هنگام جرم تازه با هویت نامعلوم می‌خواهد فرار کند.",
-     "td": "Prüfen Sie die vorläufige Festnahme.",
-     "tf": "بازداشت موقت را بررسی کن.",
-     "c": [
-      "127|stpo|frische tat",
-      "identitaet unbekannt|fluchtverdacht",
-      "verhaeltnismaessig|festhalten",
-      "polizei unverzueglich",
-      "keine durchsuchung"
-     ],
-     "simple": "Festhalten ist nach §127 Abs. 1 StPO zulässig: frische Tat, Identität unbekannt oder Fluchtverdacht. Polizei ist unverzüglich zu rufen.",
-     "pro": "Nach §127 Abs. 1 StPO darf jedermann eine Person vorläufig festhalten, die auf frischer Tat betroffen oder verfolgt wird, wenn ihre Identität nicht sofort festgestellt werden kann oder Fluchtverdacht besteht. Die Maßnahme muss verhältnismäßig sein, eine Durchsuchung ist nicht erlaubt und die Polizei ist unverzüglich zu verständigen.",
-     "mf": "بازداشت §127 با جرم تازه و هویت نامعلوم یا خطر فرار؛ متناسب و پلیس فوری.",
-     "trap": "Alle Voraussetzungen nennen.",
-     "terms": [
-      "§127 StPO",
-      "frische Tat"
-     ],
-     "sdFa": [
-      "مرتکبی که هنگام انجام جرم دستگیر شده و هویتش معلوم نیست، می‌خواهد فرار کند."
-     ],
-     "tdFa": [
-      "بازداشت موقت (vorläufige Festnahme) را بررسی کن."
-     ],
-     "simpleFa": [
-      "نگه‌داشتن طبق §127 Abs. 1 StPO مجاز است: جرم تازه، هویت نامعلوم یا خطر فرار.",
-      "پلیس باید بی‌درنگ خبر شود."
-     ],
-     "proFa": [
-      "طبق §127 Abs. 1 StPO هر کسی می‌تواند فردی را موقتاً نگه دارد که در حال انجام جرم تازه دیده یا تعقیب شده است، اگر هویت او فوراً مشخص نشود یا خطر فرار وجود داشته باشد.",
-      "اقدام باید متناسب باشد، بازرسی بدن مجاز نیست و پلیس باید بی‌درنگ مطلع شود."
-     ],
-     "trapFa": [
-      "همه شرایط را نام ببر."
-     ]
-    },
-    {
-     "id": "rp4",
-     "label": "4",
-     "points": 8,
-     "sd": "Eine Person wird angegriffen. Ein Helfer setzt einen Hebel zur Verteidigung des Opfers ein.",
-     "sf": "به فردی حمله می‌شود؛ کمک‌کننده برای دفاع از قربانی از اهرم استفاده می‌کند.",
-     "td": "Prüfen Sie Nothilfe und Grenzen.",
-     "tf": "کمک دفاعی و مرزهای آن را بررسی کن.",
-     "c": [
-      "nothilfe|32|notwehr",
-      "gegenwaertiger rechtswidriger angriff",
-      "verteidigung|erforderlich|hebel",
-      "verhaeltnismaessig|ende angriff",
-      "polizei|erstehilfe|dokumentieren"
-     ],
-     "simple": "Nothilfe ist Notwehr für einen anderen nach §32 StGB. Sie muss gegen einen gegenwärtigen rechtswidrigen Angriff erforderlich und verhältnismäßig sein.",
-     "pro": "Notwehr nach §32 StGB erlaubt die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff auf sich oder einen anderen; Verteidigung eines Dritten ist Nothilfe. Der Hebel darf nur eingesetzt werden, wenn er geeignet und erforderlich ist und kein milderes Mittel sicher hilft. Die Verteidigung endet mit dem Angriff und darf keine Strafe sein. Danach sind Polizei und Erste Hilfe zu alarmieren und der Vorfall zu dokumentieren.",
-     "mf": "دفاع از دیگری همان دفاع مشروع §32؛ فقط در حمله فعلی، لازم و متناسب و تا پایان حمله.",
-     "trap": "Hebel kann gefährliches Werkzeug sein; Erforderlichkeit begründen.",
-     "terms": [
-      "Nothilfe",
-      "§32 StGB",
-      "Erforderlichkeit"
-     ],
-     "sdFa": [
-      "به یک نفر حمله می‌شود.",
-      "یک کمک‌کننده برای دفاع از قربانی از فن قفل‌کردن دست یا بدن (Hebel) استفاده می‌کند."
-     ],
-     "tdFa": [
-      "کمک اضطراری به دیگری (Nothilfe) و مرزهای آن را بررسی کن."
-     ],
-     "simpleFa": [
-      "کمک دفاعی به دیگری، دفاع مشروع برای شخص دیگری طبق §32 StGB است.",
-      "این دفاع باید در برابر حمله فوری و غیرقانونی لازم و متناسب باشد."
-     ],
-     "proFa": [
-      "دفاع مشروع طبق §32 StGB دفاع لازم در برابر حمله فوری و غیرقانونی به خود یا دیگری را اجازه می‌دهد؛ دفاع از شخص سوم کمک دفاعی به دیگری است.",
-      "اهرم فقط وقتی می‌تواند به کار رود که مناسب و لازم باشد و وسیله ملایم‌تری به‌طور امن کمک نکند.",
-      "دفاع با پایان حمله تمام می‌شود و نباید مجازات باشد.",
-      "پس از آن باید پلیس و کمک اولیه خبر شوند و رویداد ثبت شود."
-     ],
-     "trapFa": [
-      "اهرم می‌تواند وسیله خطرناک باشد؛ لازم‌بودن آن را دلیل بیاور."
-     ]
-    },
-    {
-     "id": "rp5",
-     "label": "5",
-     "points": 8,
-     "sd": "Ein Käufer erwirbt wissentlich ein gestohlenes Fahrrad zu auffällig niedrigem Preis.",
-     "sf": "خریدار آگاهانه دوچرخه دزدی را با قیمت بسیار پایین می‌خرد.",
-     "td": "Prüfen Sie Hehlerei.",
-     "tf": "مال‌خری را بررسی کن.",
-     "c": [
-      "hehlerei|259",
-      "gestohlen|rechtswidrige vortat",
-      "ankaufen|sich verschaffen",
-      "wissen|vorsatz|niedriger preis",
-      "bereicherung|vermoegensvorteil"
-     ],
-     "simple": "Es liegt Hehlerei nach §259 StGB vor. Der Käufer verschafft sich wissentlich eine gestohlene Sache, um einen Vorteil zu erlangen.",
-     "pro": "Hehlerei nach §259 StGB begeht, wer eine Sache, die ein anderer gestohlen oder durch eine gegen fremdes Vermögen gerichtete rechtswidrige Tat erlangt hat, ankauft oder sich sonst verschafft, um sich oder einen Dritten zu bereichern. Der auffällig niedrige Preis und die Umstände sprechen für Wissen oder zumindest bedingten Vorsatz. Der Käufer ist nicht Dieb, sondern Hehler.",
-     "mf": "مال‌خری §259: خرید آگاهانه مال دزدی برای سود؛ خریدار دزد اصلی نیست.",
-     "trap": "Hehler ist nicht Täter des Diebstahls.",
-     "terms": [
-      "§259 StGB",
-      "Hehlerei",
-      "Vortat"
-     ],
-     "sdFa": [
-      "یک خریدار آگاهانه یک دوچرخهٔ دزدی را با قیمتی به‌طرز چشمگیر پایین می‌خرد."
-     ],
-     "tdFa": [
-      "خریدوفروش مال دزدی (Hehlerei) را بررسی کن."
-     ],
-     "simpleFa": [
-      "مال‌خری طبق §259 StGB وجود دارد.",
-      "خریدار آگاهانه یک مال دزدیده‌شده را برای به‌دست‌آوردن منفعت تهیه می‌کند."
-     ],
-     "proFa": [
-      "کسی مال‌خری طبق §259 StGB انجام می‌دهد که مالی را که دیگری دزدیده یا با جرم غیرقانونی علیه مال دیگری به دست آورده است، بخرد یا به شکل دیگری تهیه کند تا خود یا شخص سومی را ثروتمندتر کند.",
-      "قیمت آشکارا پایین و شرایط، نشان‌دهنده آگاهی یا دست‌کم قصد احتمالی است.",
-      "خریدار دزد نیست، بلکه مال‌خر است."
-     ],
-     "trapFa": [
-      "مال‌خر مرتکب سرقت نیست."
-     ]
-    },
-    {
-     "id": "rp6",
-     "label": "6",
-     "points": 10,
-     "sd": "Ein Täter bedroht eine ältere Frau und zwingt sie, ihre Geldbörse herauszugeben.",
-     "sf": "مرتکب زن مسن را تهدید و مجبور می‌کند کیف پول را تحویل دهد.",
-     "td": "Prüfen Sie räuberische Erpressung und Abgrenzung zum Raub.",
-     "tf": "اخاذی همراه تهدید و تفاوت با سرقت خشونت‌آمیز را بررسی کن.",
-     "c": [
-      "raeuberische erpressung|255",
-      "drohung|gewaIt|herausgabe",
-      "vermoegensnachteil|geldborse",
-      "raub|249|wegnahme",
-      "opfer handelt|uebergibt"
-     ],
-     "simple": "Es liegt räuberische Erpressung nach §§253, 255 StGB vor, weil die Frau durch Drohung zur Herausgabe gezwungen wird. Beim Raub nimmt der Täter selbst weg.",
-     "pro": "Räuberische Erpressung nach §255 StGB liegt vor, wenn jemand mit Gewalt oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben einen anderen zu einer Handlung nötigt und dadurch einen Vermögensnachteil verursacht. Die ältere Frau gibt die Geldbörse wegen der Drohung selbst heraus. Beim Raub nach §249 StGB nimmt der Täter die Sache dagegen selbst weg. Entscheidend ist hier die erzwungene Herausgabe durch das Opfer.",
-     "mf": "اخاذی خشونت‌آمیز §255 چون قربانی با تهدید خودش کیف را می‌دهد؛ در سرقت §249 مرتکب خودش برمی‌دارد.",
-     "trap": "Herausgabe durch Opfer = Erpressung, Wegnahme durch Täter = Raub.",
-     "terms": [
-      "§255 StGB",
-      "§249 StGB",
-      "Herausgabe"
-     ],
-     "sdFa": [
-      "یک مرتکب زن مسنی را تهدید می‌کند و او را مجبور می‌کند کیف پولش را بدهد."
-     ],
-     "tdFa": [
-      "اخاذی همراه با تهدید شبیه سرقت (räuberische Erpressung) و تفاوت آن با سرقت با تهدید (Raub) را بررسی کن."
-     ],
-     "simpleFa": [
-      "اخاذی خشونت‌آمیز طبق §§253, 255 StGB وجود دارد، چون زن با تهدید به تحویل‌دادن مجبور می‌شود.",
-      "در سرقت با تهدید، مرتکب خودش مال را برمی‌دارد."
-     ],
-     "proFa": [
-      "اخاذی خشونت‌آمیز طبق §255 StGB وقتی وجود دارد که کسی با خشونت یا تهدید به خطر فوری برای جان یا بدن، دیگری را به انجام کاری مجبور کند و از این راه زیان مالی ایجاد کند.",
-      "زن مسن به‌علت تهدید، کیف پول را خودش تحویل می‌دهد.",
-      "در سرقت با تهدید طبق §249 StGB، در مقابل، مرتکب مال را خودش برمی‌دارد.",
-      "نکته تعیین‌کننده در اینجا تحویل اجباری توسط قربانی است."
-     ],
-     "trapFa": [
-      "تحویل توسط قربانی = اخاذی، برداشتن توسط مرتکب = سرقت با تهدید."
      ]
     }
    ]
@@ -6643,14 +6757,19 @@
    "کامل از صفحه‌های ارسالی؛ 90 دقیقه"
   ],
   [
+   "Sommer 2024 Recht Teil 1",
+   "Fall 1 fehlt + Fall 2 fehlt = 0 von 100",
+   "ناقص: جلد و هر دو پرونده حقوق Sommer 2024 در عکس‌ها نیست؛ جمعاً 100 امتیاز کم است"
+  ],
+  [
    "Sommer 2025 Verhalten",
-   "Werkschutz sichtbar 44 + Festival 50 = 94",
-   "6 امتیاز Werkschutz در صفحه/خوانش ارسالی نامشخص یا غایب است"
+   "Werkschutz 50 + Festival 50 = 100",
+   "کامل از صفحه‌های ارسالی؛ 60 دقیقه"
   ],
   [
    "Sommer 2025 Recht",
-   "Bar 50 + Park 50 = 100",
-   "کامل از صفحه‌های ارسالی؛ 90 دقیقه"
+   "Bar Fall 1 = 50 + Park Fall 2 = 50",
+   "کامل از صفحه‌های ارسالی؛ پرونده 2 پارک، دوچرخه و کارآموز است؛ 90 دقیقه"
   ],
   [
    "Winter 2025/26 Verhalten",
@@ -6659,13 +6778,13 @@
   ],
   [
    "Winter 2025/26 Recht Teil 1",
-   "Freizeitpark Fall 1 = 50",
-   "ناقص: Fall 2 حقوق در صفحه‌های ارسالی نیست"
+   "Freizeitpark Fall 1 = 50 + Krankenhaus Fall 2 = 50",
+   "کامل از صفحه‌های ارسالی؛ پرونده 1 شهربازی و پرونده 2 بیمارستان است"
   ],
   [
-   "Krankenhaus Recht",
-   "Fall 2: 5 × 10 = 50",
-   "ناقص: جلد و Fall 1 در صفحه‌های ارسالی نیست"
+   "WiSo Lernkarten (gekauft)",
+   "Nicht fotografiert",
+   "فلش‌کارت‌های WiSo خریده شده‌اند ولی عکسشان فرستاده نشده؛ ساخته نشده‌اند"
   ],
   [
    "Sommer 2026 Verhalten Teil 1",

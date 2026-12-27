@@ -61,29 +61,34 @@ def Pfa(s, style="fa", width=492):
 def split_de(text):
     return [x.strip() for x in re.split(r"(?<=[.!?])(?<!Abs\.)(?<!Nr\.)\s+(?=[A-ZÄÖÜ§0-9])", str(text or "").strip()) if x.strip()]
 
-def pair_table(rows):
-    """rows: list of (german, persian). Persian directly underneath each German sentence."""
+def pair_table(rows, numbered=False):
+    """Each numbered block: German sentence, then immediately underneath in the
+    same box its Persian translation. Clear gold separation between pairs."""
     data = []
-    for de, fa in rows:
-        data.append([Pde(de)])
-        data.append([Pfa(fa, width=470)])
+    for idx, (de, fa) in enumerate(rows, 1):
+        prefix = f"{idx}. " if numbered else ""
+        data.append([Pde(prefix + "Deutsch: " + de if numbered else de)])
+        data.append([Pfa(prefix + "ترجمه فارسی همان جمله بالا: " + fa if numbered else fa, width=470)])
     t = Table(data, colWidths=[doc.width])
-    style = [("BOX", (0,0), (-1,-1), 0.5, GOLD),
+    style = [("BOX", (0,0), (-1,-1), 1.2, GOLD),
              ("INNERGRID", (0,0), (-1,-1), 0.3, HexColor("#E3D9BE")),
              ("VALIGN", (0,0), (-1,-1), "TOP"),
-             ("LEFTPADDING", (0,0), (-1,-1), 7), ("RIGHTPADDING", (0,0), (-1,-1), 7),
-             ("TOPPADDING", (0,0), (-1,-1), 3), ("BOTTOMPADDING", (0,0), (-1,-1), 3)]
+             ("LEFTPADDING", (0,0), (-1,-1), 8), ("RIGHTPADDING", (0,0), (-1,-1), 8),
+             ("TOPPADDING", (0,0), (-1,-1), 6), ("BOTTOMPADDING", (0,0), (-1,-1), 6)]
     for i in range(0, len(data), 2):
         style.append(("BACKGROUND", (0,i), (-1,i), white))
         if i+1 < len(data):
             style.append(("BACKGROUND", (0,i+1), (-1,i+1), HexColor("#FBF3D9")))
+            style.append(("LINEABOVE", (0,i+1), (-1,i+1), 0.8, GOLD))
+        if i+2 < len(data):
+            style.append(("LINEBELOW", (0,i+1), (-1,i+1), 2.2, GOLD))
     t.setStyle(TableStyle(style))
     return t
 
 def pairs(de_text, fa_list):
     ds = split_de(de_text); fas = list(fa_list or [])
     assert len(ds) == len(fas), (de_text, ds, fas)
-    return pair_table(list(zip(ds, fas)))
+    return pair_table(list(zip(ds, fas)), numbered=True)
 
 def footer(canvas, doc):
     canvas.saveState()
@@ -136,15 +141,141 @@ method_rows = [
 story.append(pair_table(method_rows))
 story += [Pfa("سؤال‌های مشابه، تمرینی و ساخته‌شده به سبک امتحان‌اند؛ سؤال رسمی IHK نیستند. صفحه‌های ناقص نمونه‌ها ساخته نشده‌اند.")]
 
-def task_block(t, title, title_fa):
+
+# Numbered writing plan under every written question: code/formula + DE starter + FA underneath.
+WRITING_PLANS = {
+ "verhalten": ("GEFAHR → ABSTAND/EIGENSCHUTZ → RUHIG SPRECHEN → HILFE → DOKUMENTATION",
+  "خطر ← فاصله و حفاظت از خود ← صحبت آرام ← کمک ← ثبت", [
+  ("Gefahr und Tatsache nennen","خطر و واقعیت پرونده را نام ببر","Die Gefahr ist [Gefahr]. Betroffen ist [Person/Ort].","خطر [خطر] است. شخص یا مکان درگیر [شخص/مکان] است."),
+  ("Abstand und Eigenschutz sichern","فاصله و حفاظت از خود را بنویس","Ich halte Abstand und beachte den Eigenschutz.","فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم."),
+  ("Ruhig ansprechen und deeskalieren","صحبت آرام و کم‌کردن تنش را بنویس","Ich spreche ruhig, erkläre die Gefahr und deeskaliere.","آرام صحبت می‌کنم، خطر را توضیح می‌دهم و تنش را کم می‌کنم."),
+  ("Hilfe holen und Maßnahme ausführen","کمک و اقدام عملی را بنویس","Ich hole Kollegen, den Einsatzleiter oder die Polizei und sichere den Bereich.","همکاران، رئیس عملیات یا پلیس را خبر می‌کنم و محل را امن می‌کنم."),
+  ("Dokumentieren und übergeben","ثبت و تحویل را بنویس","Ich dokumentiere Zeit, Ort, Personen und Zeugen und übergebe den Vorfall.","زمان، مکان، اشخاص و شاهدان را ثبت می‌کنم و اتفاق را تحویل می‌دهم."),
+  ("Ergebnis kontrollieren","نتیجه و بررسی پایانی را بنویس","Am Ende prüfe ich, ob die Gefahr beendet und die Person sicher ist.","در پایان بررسی می‌کنم خطر تمام شده و شخص امن است."),
+  ("Nachbereiten","پیگیری بعد از اتفاق را بنویس","Ich melde den Vorfall weiter und bespreche Verbesserungen mit dem Team.","اتفاق را گزارش می‌کنم و بهبود کار را با تیم بررسی می‌کنم.")]),
+ "recht": ("SACHVERHALT → RECHTSGRUNDLAGE → VORAUSSETZUNGEN → SUBSUMTION → ERGEBNIS",
+  "واقعیت پرونده ← قانون ← شرط‌ها ← تطبیق با پرونده ← نتیجه", [
+  ("Sachverhalt kurz nennen","واقعیت مهم پرونده را کوتاه بنویس","Im Fall geschieht Folgendes: [Tat/Verhalten].","در پرونده این اتفاق افتاده است: [عمل یا رفتار]."),
+  ("Rechtsgrundlage nennen","قانون و ماده دقیق را بنویس","Rechtsgrundlage ist [§ ... StGB/StPO/BGB/GewO].","مبنای قانونی [ماده ...] است."),
+  ("Voraussetzungen prüfen","شرط‌ها و عناصر قانون را بنویس","Voraussetzung ist, dass [Element 1] und [Element 2] vorliegen.","شرط این است که [عنصر 1] و [عنصر 2] وجود داشته باشند."),
+  ("Auf den Fall anwenden","شرط‌ها را با واقعیت پرونده تطبیق بده","Hier liegt [Element] vor, weil [konkrete Tatsache].","اینجا [عنصر] وجود دارد، چون [واقعیت مشخص پرونده]."),
+  ("Ergebnis und Maßnahme schreiben","نتیجه و اقدام مجاز را بنویس","Deshalb ist [Ergebnis] erfüllt; ich [erlaubte Maßnahme] und rufe bei Bedarf die Polizei.","پس [نتیجه] محقق است؛ [اقدام مجاز] را انجام می‌دهم و در صورت نیاز پلیس را خبر می‌کنم."),
+  ("Grenze und Verhältnismäßigkeit nennen","حد و تناسب اقدام را بنویس","Die Maßnahme muss erforderlich und verhältnismäßig bleiben.","اقدام باید لازم و متناسب بماند."),
+  ("Beweise und Dokumentation sichern","دلیل‌ها و ثبت را بنویس","Ich sichere Beweise und dokumentiere Zeit, Personen und Zeugen.","دلیل‌ها را حفظ می‌کنم و زمان، اشخاص و شاهدان را ثبت می‌کنم.")]),
+ "crime": ("TAT → TATBESTAND → RECHTSWIDRIGKEIT → SCHULD → ERGEBNIS",
+  "عمل ← عناصر جرم ← غیرقانونی‌بودن ← مسئولیت کیفری ← نتیجه", [
+  ("Tat und Person nennen","عمل و شخص را بنویس","Die Person hat [Tat] begangen.","شخص [عمل] را انجام داده است."),
+  ("Tatbestand prüfen","عناصر جرم را با ماده قانون بنویس","Der Tatbestand nach [§ ... StGB] ist erfüllt, weil [Elemente].","عناصر جرم طبق [ماده ...] محقق است، چون [عنصرها]."),
+  ("Rechtswidrigkeit prüfen","دلیل موجه مثل دفاع مشروع را بررسی کن","Ein Rechtfertigungsgrund liegt nicht vor / liegt vor, weil [Grund].","دلیل موجه وجود ندارد / وجود دارد، چون [دلیل]."),
+  ("Schuld prüfen","عمد، بی‌احتیاطی، سن و مسئولیت را بنویس","Die Person handelte vorsätzlich/fahrlässig und ist schuldfähig.","شخص عمداً یا از روی بی‌احتیاطی عمل کرده و مسئولیت کیفری دارد."),
+  ("Ergebnis und sichere Maßnahme","نتیجه و اقدام امن را بنویس","Deshalb liegt [Straftat] vor; ich sichere die Lage, rufe die Polizei und dokumentiere.","پس [جرم] وجود دارد؛ محل را امن می‌کنم، پلیس را خبر می‌کنم و ثبت می‌کنم.")]),
+ "konzept": ("INFORMATIONEN → RISIKOANALYSE → SCHUTZZIEL → MASSNAHMEN → KOSTEN → EMPFEHLUNG",
+  "اطلاعات ← تحلیل ریسک ← هدف حفاظت ← اقدام‌ها ← هزینه ← توصیه", [
+  ("Informationen sammeln","اطلاعات محل، شخص و خطر را بنویس","Zuerst sammle ich Informationen über Objekt, Personen, Zeiten und Schwachstellen.","اول اطلاعات محل، اشخاص، زمان‌ها و نقطه‌های ضعف را جمع می‌کنم."),
+  ("Risikoanalyse schreiben","خطر، احتمال و پیامد را بنویس","Das Hauptrisiko ist [Gefahr]; die Folgen wären [Schaden].","خطر اصلی [خطر] است؛ پیامد آن [خسارت] خواهد بود."),
+  ("Schutzziele festlegen","هدف حفاظت را روشن بنویس","Schutzziele sind der Schutz von Personen, Eigentum und Betrieb.","هدف‌ها حفاظت از اشخاص، اموال و ادامه کار است."),
+  ("Technische Maßnahmen nennen","اقدام فنی بنویس","Technisch empfehle ich [Zutrittskontrolle/Video/Alarm/Beleuchtung].","از نظر فنی [کنترل ورود، دوربین، آلارم یا نور] را پیشنهاد می‌کنم."),
+  ("Organisatorische und personelle Maßnahmen nennen","اقدام سازمانی و نیروی انسانی بنویس","Organisatorisch und personell empfehle ich [Regeln, Kontrollen, geschultes Personal].","از نظر سازمانی و نیروی انسانی [قانون، کنترل و نیروی آموزش‌دیده] را پیشنهاد می‌کنم."),
+  ("Kosten berechnen","هزینه را با فرمول حساب کن","Die Kosten berechne ich aus Stunden mal Stundensatz plus Material, netto plus 19 Prozent Mehrwertsteuer, brutto.","هزینه را از ساعت ضرب‌در نرخ، به‌علاوه مواد، خالص به‌علاوه 19٪ مالیات و ناخالص حساب می‌کنم."),
+  ("Empfehlung begründen","توصیه نهایی و دلیل را بنویس","Ich empfehle diese Lösung, weil sie wirksam, verhältnismäßig und bezahlbar ist.","این راه‌حل را پیشنهاد می‌کنم، چون مؤثر، متناسب و قابل پرداخت است.")]),
+ "konzept-kosten": ("PERSONEN × STUNDEN × STUNDENSATZ + MATERIAL = NETTO; NETTO × 1,19 = BRUTTO",
+  "نیرو × ساعت × نرخ + مواد = خالص؛ خالص × 1.19 = ناخالص", [
+  ("Personen und Stunden einsetzen","تعداد نیرو و ساعت را بنویس","Ich rechne [Personen] mal [Stunden] gleich [Gesamtstunden].","حساب می‌کنم [نیرو] ضرب‌در [ساعت] برابر [ساعت کل]."),
+  ("Personalkosten berechnen","هزینه نیرو را حساب کن","Die Personalkosten sind [Gesamtstunden] mal [Stundensatz] gleich [Betrag].","هزینه نیرو [ساعت کل] ضرب‌در [نرخ] برابر [مبلغ] است."),
+  ("Material und Zuschläge addieren","مواد و اضافه‌های داده‌شده را اضافه کن","Dazu kommen Material und Zuschläge von [Betrag].","مواد و اضافه‌ها به مبلغ [مبلغ] اضافه می‌شود."),
+  ("Nettobetrag nennen","مبلغ خالص را بنویس","Der Nettobetrag ist [Betrag] Euro.","مبلغ خالص [مبلغ] یورو است."),
+  ("Mehrwertsteuer berechnen","مالیات 19٪ را حساب کن","Die Mehrwertsteuer beträgt 19 Prozent, also [Betrag] Euro.","مالیات 19٪ است، یعنی [مبلغ] یورو."),
+  ("Bruttobetrag und Empfehlung schreiben","مبلغ ناخالص و توصیه را بنویس","Der Bruttobetrag ist [Betrag] Euro; ich empfehle das Angebot, weil [Grund].","مبلغ ناخالص [مبلغ] یورو است؛ پیشنهاد را توصیه می‌کنم، چون [دلیل].")]),
+ "wiso": ("BEGRIFF → REGEL/GESETZ → BEISPIEL → ERGEBNIS",
+  "تعریف ← قانون یا قاعده ← مثال ← نتیجه", [
+  ("Begriff kurz erklären","اصطلاح را کوتاه تعریف کن","[Begriff] bedeutet [kurze Erklärung].","[اصطلاح] یعنی [توضیح کوتاه]."),
+  ("Regel oder Gesetz nennen","قانون یا قاعده را بنویس","Die Regel ist: [Gesetz/Regel].","قاعده این است: [قانون یا قاعده]."),
+  ("Beispiel aus der Aufgabe anwenden","مثال همان سؤال را بیاور","Im Beispiel bedeutet das [Anwendung].","در مثال یعنی [کاربرد]."),
+  ("Ergebnis klar schreiben","نتیجه را روشن بنویس","Deshalb ist die Antwort: [Ergebnis].","پس جواب این است: [نتیجه]."),
+  ("Ausnahme oder Grenze nennen","استثنا یا حد را اگر هست بنویس","Eine Ausnahme ist [Ausnahme].","یک استثنا [استثنا] است.")]),
+ "kunde": ("BEGRÜSSUNG → BEDARF → KONZEPT → NUTZEN → EINWAND → ABSCHLUSS",
+  "سلام و معرفی ← نیاز مشتری ← کانسپت ← فایده ← اعتراض ← پایان و توافق", [
+  ("Begrüßen und vorstellen","سلام و معرفی کوتاه بنویس","Guten Tag, mein Name ist [Name]. Ich stelle Ihnen unser Sicherheitskonzept vor.","سلام، نام من [نام] است. کانسپت امنیتی ما را معرفی می‌کنم."),
+  ("Bedarf und Risiko ansprechen","نیاز و خطر مشتری را بگو","Ihr wichtigstes Risiko ist [Gefahr]; Sie brauchen [Schutz].","خطر مهم شما [خطر] است؛ به [حفاظت] نیاز دارید."),
+  ("Konzept einfach erklären","کانسپت را ساده توضیح بده","Unser Konzept besteht aus [technisch], [organisatorisch] und [personell].","کانسپت ما از [فنی]، [سازمانی] و [نیروی انسانی] تشکیل شده است."),
+  ("Nutzen nennen","فایده برای مشتری را بگو","Der Nutzen für Sie ist mehr Sicherheit, weniger Schaden und klare Kontrolle.","فایده برای شما امنیت بیشتر، خسارت کمتر و کنترل روشن است."),
+  ("Einwand ruhig beantworten","اعتراض را آرام جواب بده","Ich verstehe Ihre Sorge; deshalb ist die Lösung verhältnismäßig und bezahlbar.","نگرانی شما را می‌فهمم؛ برای همین راه‌حل متناسب و قابل پرداخت است."),
+  ("Abschluss und nächsten Schritt vereinbaren","پایان و قدم بعدی را توافق کن","Als nächsten Schritt vereinbaren wir [Termin/Probe/Angebot].","به‌عنوان قدم بعدی [قرار، دوره آزمایشی یا پیشنهاد] را توافق می‌کنیم.")]),
+ "englisch": ("SITUATION → GEFAHR → ANWEISUNG → HILFE → SICHERHEIT",
+  "موقعیت ← خطر ← دستور روشن ← کمک ← امنیت", [
+  ("Situation und Gefahr nennen","موقعیت و خطر را به انگلیسی یا آلمانی خواسته‌شده بنویس","Please stay calm. There is a danger here.","لطفاً آرام بمانید. اینجا خطر وجود دارد."),
+  ("Klare Anweisung geben","دستور روشن و کوتاه بده","Please leave this area and follow me.","لطفاً این محل را ترک کنید و دنبال من بیایید."),
+  ("Hilfe erklären","کمک را توضیح بده","I will call my colleague and the police.","همکارم و پلیس را خبر می‌کنم."),
+  ("Sicherheit und Ergebnis nennen","امنیت و نتیجه را بگو","You are safe here. I will stay with you.","اینجا امن هستید. کنار شما می‌مانم."),
+  ("Dokumentation ergänzen","ثبت اتفاق را اضافه کن","Afterwards I document time, place and witnesses.","بعد زمان، مکان و شاهدان را ثبت می‌کنم.")]),
+}
+
+def plan_kind(t, module):
+    text = ((t.get("td") or "") + " " + (t.get("sd") or "") + " " + (t.get("simple") or "")).lower()
+    if module == "crime":
+        return "crime"
+    if re.search(r"englisch|english|übersetz|translate", text):
+        return "englisch"
+    if module == "konzept" and re.search(r"kosten|angebot|rechnung|stundensatz|netto|brutto|mehrwertsteuer", text):
+        return "konzept-kosten"
+    if module in ("konzept", "wiso", "kunde"):
+        return module
+    if module == "recht" or re.search(r"§|stgb|stpo|bgb|gewo|bewachv|straftat|hausrecht|notwehr", text):
+        return "recht"
+    return "verhalten"
+
+def writing_plan(t, module="writing"):
+    code, code_fa, all_steps = WRITING_PLANS[plan_kind(t, module)]
+    points = t.get("points") or 10
+    n = 3 if points <= 4 else 4 if points <= 6 else 5 if points <= 10 else 6 if points <= 15 else len(all_steps)
+    n = min(n, len(all_steps))
+    steps = list(all_steps[:n])
+    if n < len(all_steps) and plan_kind(t, module) != "wiso":
+        steps[-1] = all_steps[-1]
+    return code, code_fa, steps
+
+def lined_writing_area(t):
+    lines = 6 if (t.get("points") or 10) <= 6 else 8 if (t.get("points") or 10) <= 12 else 12
+    rows = [[Pde(f"{i}. ")] for i in range(1, lines + 1)]
+    table = Table(rows, colWidths=[doc.width])
+    table.setStyle(TableStyle([
+        ("BOX", (0,0), (-1,-1), 0.8, GOLD),
+        ("LINEBELOW", (0,0), (-1,-2), 0.4, HexColor("#C9A22788")),
+        ("BACKGROUND", (0,0), (-1,-1), HexColor("#FFFDF4")),
+        ("LEFTPADDING", (0,0), (-1,-1), 7), ("RIGHTPADDING", (0,0), (-1,-1), 7),
+        ("TOPPADDING", (0,0), (-1,-1), 7), ("BOTTOMPADDING", (0,0), (-1,-1), 7),
+    ]))
+    return [Pfa("برگه خط‌دار نوشتن — اول خودت با شماره‌های برنامه بنویس، بعد جواب نمونه را بخوان:", "fa-b"), table, Spacer(1, 3*mm)]
+
+def writing_plan_block(t, module="writing"):
+    code, code_fa, steps = writing_plan(t, module)
+    points = t.get("points") or 10
+    per = max(1, round(points / len(steps)))
+    out = [Pfa("برنامه نوشتن همین سؤال — دقیقاً با این ترتیب شماره‌دار بنویس:", "fa-b"),
+           pair_table([(code, code_fa)]),
+           Pfa(f"این سؤال {points} امتیاز دارد؛ {len(steps)} قدم بنویس، هر قدم حدود {per} امتیاز. هر شماره یعنی یک یا دو جمله کوتاه آلمانی. اول برنامه را بخوان، بعد در برگه خط‌دار بنویس.")]
+    for i, (title_de, title_fa, starter_de, starter_fa) in enumerate(steps, 1):
+        keyword = ""
+        if t.get("c") and i - 1 < len(t["c"]):
+            keyword = " · کلمه کلیدی این قدم: " + str(t["c"][i-1]).split("|")[0]
+        out.append(pair_table([(f"{i}. Deutsch: {title_de}. {starter_de}",
+                                f"{i}. ترجمه فارسی همان کادر بالا: {title_fa}{keyword}. {starter_fa}")]))
+        out.append(Spacer(1, 3*mm))
+    out.append(Pfa("حالا خودت بنویس و شماره‌ها را در جواب هم بگذار: 1. ... 2. ... 3. ... تا ممتحن نکته‌ها را سریع ببیند.", "fa-b"))
+    out += lined_writing_area(t)
+    return out
+
+
+def task_block(t, title, title_fa, module="writing"):
     out = [pair_table([(title, title_fa)]),
-           Pfa("قدم 1: اتفاق را به فارسی بفهم، بعد جمله آلمانی را با ترجمه کنارش بخوان.", "fa-b"),
+           Pfa("صورت سؤال: هر کادر شماره‌دار اول جمله آلمانی است و دقیقاً زیر همان جمله، داخل همان کادر، ترجمه فارسی‌اش است. ترجمه جدا نیست.", "fa-b"),
            pairs(t["sd"], t["sdFa"]),
-           Pfa("قدم 2: دقیقاً چه کاری از تو خواسته‌اند؟", "fa-b"),
-           pairs(t["td"], t["tdFa"]),
-           Pfa("قدم 3: اول خودت به آلمانی بنویس. بعد جواب ساده را جمله‌به‌جمله با ترجمه فارسی بخوان:", "fa-b"),
+           Pfa("دستور سؤال: هر کادر آلمانی بالا، فارسی همان جمله دقیقاً زیرش. کلمه دستوری و تعداد نکته را مشخص کن.", "fa-b"),
+           pairs(t["td"], t["tdFa"])]
+    out += writing_plan_block(t, module)
+    out += [Pfa("جواب ساده: هر کادر شماره‌دار جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر:", "fa-b"),
            pairs(t["simple"], t["simpleFa"]),
-           Pfa("جواب حرفه‌ای — همین نکته‌ها، کامل‌تر:", "fa-b"),
+           Pfa("جواب حرفه‌ای — همین نکته‌ها کامل‌تر؛ هر کادر آلمانی بالا، فارسی همان جمله زیرش:", "fa-b"),
            pairs(t["pro"], t["proFa"]),
            Pfa("خلاصه نکته‌های مهم: " + t["mf"]),
            Pfa("دام امتحانی:", "fa-b"),
@@ -305,10 +436,10 @@ for module in EXAM["modules"]:
             c = case_by_id[case_id]
             story += [pair_table([(c["title"], c["titleFa"]), (c["exam"], FA["examFa"][c["id"]])])]
             for t in c["tasks"]:
-                story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte", f"سؤال {t['label']} · {t['points']} امتیاز")
+                story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte", f"سؤال {t['label']} · {t['points']} امتیاز", module["id"])
     else:
         for t in module["tasks"]:
-            story += task_block(t, f"{t['label']} · {t['points']} Punkte", f"{module['shortFa']} · {t['label']} · {t['points']} امتیاز")
+            story += task_block(t, f"{t['label']} · {t['points']} Punkte", f"{module['shortFa']} · {t['label']} · {t['points']} امتیاز", module["id"])
 
 story += [PageBreak(), pair_table([("Übung A: Multiple Choice", "تمرین کمکی A: چندگزینه‌ای با جواب و توضیح")])]
 for i, q in enumerate(SIM["mcq"], 1):
@@ -368,17 +499,18 @@ for i, q in enumerate(CRIME["mcq"], 1):
 story += [PageBreak(), pair_table([("Schreibfälle: Straftat prüfen", "پرونده‌های نوشتاری: بررسی جرم با جواب ساده و حرفه‌ای")])]
 for t in CRIME["cases"]:
     story += [pair_table([(t["titleDe"] + f" · {t['points']} Punkte", t["titleFa"] + f" · {t['points']} امتیاز")]),
-              Pfa("قدم 1: اتفاق را به فارسی بفهم، بعد جمله آلمانی را با ترجمه کنارش بخوان.", "fa-b"),
+              Pfa("صورت سؤال: هر کادر شماره‌دار اول جمله آلمانی است و دقیقاً زیر همان جمله، داخل همان کادر، ترجمه فارسی‌اش است. ترجمه جدا نیست.", "fa-b"),
               pair_table([(t["sd"], t["sf"])]),
-              Pfa("قدم 2: دقیقاً چه کاری از تو خواسته‌اند؟", "fa-b"),
-              pair_table([(t["td"], t["tf"])]),
-              Pfa("قدم 3: اول خودت بنویس. بعد جواب ساده را جمله‌به‌جمله با ترجمه فارسی بخوان:", "fa-b"),
-              pair_table([tuple(row) for row in t["simplePairs"]]),
-              Pfa("جواب حرفه‌ای — بررسی حقوقی کامل‌تر:", "fa-b"),
-              pair_table([tuple(row) for row in t["proPairs"]]),
+              Pfa("دستور سؤال: هر کادر آلمانی بالا، فارسی همان جمله دقیقاً زیرش. کلمه دستوری و تعداد نکته را مشخص کن.", "fa-b"),
+              pair_table([(t["td"], t["tf"])])]
+    story += writing_plan_block(t, "crime")
+    story += [Pfa("جواب ساده: هر کادر شماره‌دار جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر:", "fa-b"),
+              pair_table([tuple(row) for row in t["simplePairs"]], numbered=True),
+              Pfa("جواب حرفه‌ای — بررسی حقوقی کامل‌تر؛ هر کادر آلمانی بالا، فارسی همان جمله زیرش:", "fa-b"),
+              pair_table([tuple(row) for row in t["proPairs"]], numbered=True),
               Pfa("خلاصه نکته‌های مهم: " + t["mf"]),
               Pfa("دام امتحانی:", "fa-b"),
-              pair_table([tuple(row) for row in t["trapPairs"]]),
+              pair_table([tuple(row) for row in t["trapPairs"]], numbered=True),
               HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4)]
 
 doc.build(story)
