@@ -1108,6 +1108,209 @@
    "trapFa": [
     "از ظرفیت بیشتر نکن؛ ورودی را نبند."
    ]
+  },
+  {
+   "id": "w13",
+   "label": "Ähnlich 13",
+   "points": 10,
+   "sd": "In einem Hotel ist ein betrunkener Gast laut und stört andere Gäste.",
+   "sf": "در یک هتل مهمان مست بلند صحبت می‌کند و مزاحم مهمانان دیگر می‌شود.",
+   "sdFa": [
+    "در یک هتل مهمان مست بلند صحبت می‌کند و مزاحم مهمانان دیگر می‌شود."
+   ],
+   "td": "Beschreiben Sie fünf Maßnahmen zur Deeskalation.",
+   "tf": "پنج اقدام برای تنش‌زدایی را توضیح بده.",
+   "tdFa": [
+    "پنج اقدام برای تنش‌زدایی را توضیح بده."
+   ],
+   "simple": "Ich halte Abstand und spreche ruhig. Ich bitte den Gast freundlich um Rücksicht. Ich biete Wasser und einen ruhigen Platz an. Ich informiere die Rezeption und Kollegen. Bei Gefahr rufe ich die Polizei und dokumentiere den Vorfall.",
+   "simpleFa": [
+    "فاصله می‌گیرم و آرام صحبت می‌کنم.",
+    "از مهمان دوستانه می‌خواهم مراعات کند.",
+    "آب و یک جای آرام پیشنهاد می‌کنم.",
+    "پذیرش و همکاران را مطلع می‌کنم.",
+    "هنگام خطر پلیس را خبر می‌کنم و اتفاق را ثبت می‌کنم."
+   ],
+   "pro": "Ich beachte Eigenschutz und halte einen sicheren Abstand. Ich spreche den Gast ruhig und respektvoll an. Ich erkläre die Störung und die Hausordnung. Ich biete Wasser, einen Sitzplatz und Hilfe an. Ich informiere Rezeption und Kollegen. Bei Gewalt oder Gefahr alarmiere ich die Polizei. Danach dokumentiere ich Zeit, Verhalten und Maßnahmen.",
+   "proFa": [
+    "حفاظت از خود را رعایت می‌کنم و فاصله امن می‌گیرم.",
+    "با مهمان آرام و محترمانه صحبت می‌کنم.",
+    "مزاحمت و مقررات داخلی را توضیح می‌دهم.",
+    "آب، جای نشستن و کمک پیشنهاد می‌کنم.",
+    "پذیرش و همکاران را مطلع می‌کنم.",
+    "هنگام خشونت یا خطر پلیس را خبر می‌کنم.",
+    "بعد زمان، رفتار و اقدام‌ها را ثبت می‌کنم."
+   ],
+   "mf": "فاصله، صحبت آرام، مقررات هتل، آب/جای آرام، پذیرش و ثبت.",
+   "trap": "Den betrunkenen Gast nicht anfassen oder lächerlich machen.",
+   "trapFa": [
+    "به مهمان مست دست نزن یا او را مسخره نکن."
+   ],
+   "c": [
+    "abstand|eigenschutz",
+    "ruhig|respektvoll",
+    "hausordnung|störung",
+    "wasser|hilfe",
+    "rezeption|kollegen|polizei",
+    "dokumentieren"
+   ],
+   "terms": [
+    "Eigenschutz",
+    "Deeskalation",
+    "Dokumentation"
+   ]
+  },
+  {
+   "id": "w14",
+   "label": "Ähnlich 14",
+   "points": 10,
+   "sd": "Vor einer Schule spricht eine unbekannte Person Kinder an und bietet Süßigkeiten an.",
+   "sf": "جلوی یک مدرسه فرد ناشناس با کودکان صحبت می‌کند و شیرینی پیشنهاد می‌دهد.",
+   "sdFa": [
+    "جلوی یک مدرسه فرد ناشناس با کودکان صحبت می‌کند و شیرینی پیشنهاد می‌دهد."
+   ],
+   "td": "Beschreiben Sie Ihr sicheres Verhalten.",
+   "tf": "رفتار امن خود را توضیح بده.",
+   "tdFa": [
+    "رفتار امن خود را توضیح بده."
+   ],
+   "simple": "Ich beobachte die Person aus sicherer Entfernung. Ich informiere sofort Schule und Kollegen. Ich spreche die Kinder ruhig an und bringe sie in Sicherheit. Ich fordere die Person freundlich zum Gehen auf. Bei Gefahr rufe ich die Polizei und notiere die Beschreibung.",
+   "simpleFa": [
+    "فرد را از فاصله امن زیر نظر می‌گیرم.",
+    "فوراً مدرسه و همکاران را مطلع می‌کنم.",
+    "با کودکان آرام صحبت می‌کنم و آن‌ها را به جای امن می‌برم.",
+    "از فرد دوستانه می‌خواهم برود.",
+    "هنگام خطر پلیس را خبر می‌کنم و مشخصات را یادداشت می‌کنم."
+   ],
+   "pro": "Ich beachte Eigenschutz und beobachte die Situation aus sicherer Entfernung. Ich informiere sofort Schulleitung, Lehrkräfte und Kollegen. Ich bringe die Kinder ruhig in einen sicheren Bereich. Ich spreche die unbekannte Person freundlich, aber klar an. Ich fordere sie auf, das Schulgelände zu verlassen. Bei Weigerung oder Gefahr alarmiere ich die Polizei. Ich notiere Beschreibung, Richtung, Zeit und Zeugen.",
+   "proFa": [
+    "حفاظت از خود را رعایت می‌کنم و وضعیت را از فاصله امن مشاهده می‌کنم.",
+    "فوراً مدیریت مدرسه، معلمان و همکاران را مطلع می‌کنم.",
+    "کودکان را آرام به بخش امن می‌برم.",
+    "با فرد ناشناس دوستانه اما روشن صحبت می‌کنم.",
+    "از او می‌خواهم محوطه مدرسه را ترک کند.",
+    "هنگام مخالفت یا خطر پلیس را خبر می‌کنم.",
+    "مشخصات، جهت، زمان و شاهدان را یادداشت می‌کنم."
+   ],
+   "mf": "کودکان را امن کن، مدرسه را خبر کن، فرد را روشن دور کن، پلیس و مشخصات.",
+   "trap": "Kinder nicht allein lassen und keine Panik erzeugen.",
+   "trapFa": [
+    "کودکان را تنها نگذار و وحشت ایجاد نکن."
+   ],
+   "c": [
+    "beobachten|abstand|eigenschutz",
+    "schule|lehrkräfte|kollegen",
+    "kinder|sicherheit",
+    "ansprache|verlassen",
+    "polizei|beschreibung|zeugen"
+   ],
+   "terms": [
+    "Eigenschutz",
+    "Zeugen",
+    "Dokumentation"
+   ]
+  },
+  {
+   "id": "w15",
+   "label": "Ähnlich 15",
+   "points": 10,
+   "sd": "Auf einer Baustelle fehlt teures Werkzeug. Ein Fremder verlässt schnell das Gelände.",
+   "sf": "در کارگاه ساختمانی ابزار گران گم شده است. یک غریبه سریع محوطه را ترک می‌کند.",
+   "sdFa": [
+    "در کارگاه ساختمانی ابزار گران گم شده است.",
+    "یک غریبه سریع محوطه را ترک می‌کند."
+   ],
+   "td": "Beschreiben Sie fünf Maßnahmen.",
+   "tf": "پنج اقدام را توضیح بده.",
+   "tdFa": [
+    "پنج اقدام را توضیح بده."
+   ],
+   "simple": "Ich verfolge den Fremden nicht in eine Gefahr. Ich informiere Kollegen und die Polizei. Ich notiere Beschreibung und Fluchtrichtung. Ich sichere Spuren und Videoaufzeichnungen. Ich dokumentiere Zeit und fehlendes Werkzeug.",
+   "simpleFa": [
+    "غریبه را به داخل خطر تعقیب نمی‌کنم.",
+    "همکاران و پلیس را مطلع می‌کنم.",
+    "مشخصات و جهت فرار را یادداشت می‌کنم.",
+    "ردها و ضبط‌های ویدئویی را حفظ می‌کنم.",
+    "زمان و ابزار گمشده را ثبت می‌کنم."
+   ],
+   "pro": "Ich beachte Eigenschutz und verfolge die Person nicht in unübersichtliche Bereiche. Ich alarmiere sofort Kollegen, Bauleitung und Polizei. Ich notiere Beschreibung, Kleidung, Fahrzeug und Fluchtrichtung. Ich sperre den betroffenen Bereich ab. Ich sichere Spuren und Video, ohne etwas anzufassen. Ich erstelle eine Liste des fehlenden Werkzeugs. Danach schreibe ich einen vollständigen Bericht.",
+   "proFa": [
+    "حفاظت از خود را رعایت می‌کنم و فرد را به بخش‌های نامشخص تعقیب نمی‌کنم.",
+    "فوراً همکاران، مدیریت کارگاه و پلیس را خبر می‌کنم.",
+    "مشخصات، لباس، خودرو و جهت فرار را یادداشت می‌کنم.",
+    "بخش مربوط را می‌بندم.",
+    "ردها و ویدئو را بدون دست‌زدن حفظ می‌کنم.",
+    "فهرست ابزار گمشده را تهیه می‌کنم.",
+    "بعد گزارش کامل می‌نویسم."
+   ],
+   "mf": "تعقیب خطرناک نه؛ پلیس، مشخصات، بستن محدوده، حفظ رد/ویدئو و گزارش.",
+   "trap": "Spuren nicht anfassen oder verändern.",
+   "trapFa": [
+    "به ردها دست نزن یا آن‌ها را تغییر نده."
+   ],
+   "c": [
+    "eigenschutz|nicht verfolgen",
+    "polizei|kollegen|bauleitung",
+    "beschreibung|fluchtrichtung",
+    "absperren|spuren|video",
+    "bericht|dokumentieren"
+   ],
+   "terms": [
+    "Eigenschutz",
+    "Beweissicherung",
+    "Video",
+    "Zeugen"
+   ]
+  },
+  {
+   "id": "w16",
+   "label": "Ähnlich 16",
+   "points": 10,
+   "sd": "In einem Büro ist eine Brandschutztür mit Kartons blockiert.",
+   "sf": "در یک اداره در ضدحریق با کارتن‌ها بسته شده است.",
+   "sdFa": [
+    "در یک اداره در ضدحریق با کارتن‌ها بسته شده است."
+   ],
+   "td": "Beschreiben Sie Ihr Verhalten.",
+   "tf": "رفتار خود را توضیح بده.",
+   "tdFa": [
+    "رفتار خود را توضیح بده."
+   ],
+   "simple": "Ich entferne die Kartons sofort aus dem Fluchtweg. Ich prüfe, ob die Tür richtig schließt. Ich informiere die verantwortliche Person. Ich erkläre die Gefahr für alle Mitarbeiter. Ich dokumentiere den Vorfall und kontrolliere später erneut.",
+   "simpleFa": [
+    "کارتن‌ها را فوراً از راه فرار برمی‌دارم.",
+    "بررسی می‌کنم که در درست بسته می‌شود.",
+    "شخص مسئول را مطلع می‌کنم.",
+    "خطر برای همه کارکنان را توضیح می‌دهم.",
+    "اتفاق را ثبت می‌کنم و بعد دوباره کنترل می‌کنم."
+   ],
+   "pro": "Ich mache den Fluchtweg sofort frei. Ich prüfe Brandschutztür, Schließer und Notausgang. Ich informiere die verantwortliche Person und den Brandschutzbeauftragten. Ich erkläre ruhig, warum die Tür immer geschlossen und frei sein muss. Ich lasse die Kartons an einem erlaubten Ort lagern. Ich dokumentiere Ort, Zeit und Maßnahme. Bei Wiederholung melde ich den Vorfall der Einsatzleitung.",
+   "proFa": [
+    "راه فرار را فوراً آزاد می‌کنم.",
+    "در ضدحریق، بستن خودکار و خروجی اضطراری را بررسی می‌کنم.",
+    "شخص مسئول و مسئول ایمنی حریق را مطلع می‌کنم.",
+    "آرام توضیح می‌دهم چرا در باید همیشه بسته و آزاد باشد.",
+    "کارتن‌ها را در جای مجاز نگهداری می‌کنم.",
+    "مکان، زمان و اقدام را ثبت می‌کنم.",
+    "در صورت تکرار اتفاق را به مدیریت عملیات گزارش می‌دهم."
+   ],
+   "mf": "راه فرار را آزاد کن، در را بررسی کن، مسئول را خبر کن، توضیح بده و ثبت کن.",
+   "trap": "Eine Brandschutztür darf nicht offen festgehalten oder blockiert werden.",
+   "trapFa": [
+    "در ضدحریق نباید باز نگه داشته یا بسته شود."
+   ],
+   "c": [
+    "fluchtweg|frei|kartons",
+    "brandschutztür|prüfen",
+    "verantwortliche person|brandschutz",
+    "gefahr|erklären",
+    "dokumentieren|kontrolle"
+   ],
+   "terms": [
+    "Fluchtweg",
+    "Evakuierung",
+    "Dokumentation"
+   ]
   }
  ]
 }

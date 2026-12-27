@@ -508,7 +508,7 @@
   },
   {
    "id": "hospital",
-   "exam": "Seite­nsatz Krankenhaus · Fall 2 · 50 Punkte · Deckblatt/Fall 1 fehlen in den gesendeten Seiten",
+   "exam": "Winter 2025/26 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 Krankenhaus 50 Punkte",
    "title": "Krankenhaus: Recht und Sicherheit",
    "titleFa": "بیمارستان: قانون و امنیت",
    "img": "assets/reception-forced.webp",
@@ -736,7 +736,7 @@
   },
   {
    "id": "wrechtpark",
-   "exam": "Winter 2025/26 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 fehlt",
+   "exam": "Winter 2025/26 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 1 Freizeitpark 50 Punkte",
    "title": "Fall 1: Freizeitpark",
    "titleFa": "پرونده ۱: شهربازی",
    "img": "assets/lost-child.webp",
@@ -1011,7 +1011,7 @@
   },
   {
    "id": "wverhaltenkonzert",
-   "exam": "Winter 2025/26 · Verhalten · Fall 1 · 50 Punkte",
+   "exam": "Winter 2025/26 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte · Fall 1 Konzert 50 Punkte",
    "title": "Fall 1: Konzert, Eingang und Panik",
    "titleFa": "پرونده ۱: کنسرت، ورود و وحشت",
    "img": "assets/stadium-crowd.webp",
@@ -1244,7 +1244,7 @@
   },
   {
    "id": "clubdisco",
-   "exam": "Winter 2025/26 · Verhalten · Fall 2 Club/Disco · 50 Punkte · Aufgabe 1 aus gesendeten Seiten",
+   "exam": "Winter 2025/26 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte · Fall 2 Club/Disco 50 Punkte",
    "title": "Fall 2: Club, Fasching und Distanz",
    "titleFa": "پرونده ۲: کلاب، فاشینگ و فاصله",
    "img": "assets/disco-door.webp",
@@ -1434,13 +1434,51 @@
      ]
     },
     {
+     "id": "cd5a",
+     "label": "5a",
+     "points": 4,
+     "sd": "Nach einer beruhigten Situation erklärt die Sicherheitskraft einem Kollegen die Distanzzonen.",
+     "sf": "بعد از آرام‌شدن وضعیت، نیروی امنیتی ناحیه‌های فاصله را برای همکار توضیح می‌دهد.",
+     "sdFa": [
+      "بعد از آرام‌شدن یک وضعیت، نیروی امنیتی ناحیه‌های فاصله را برای یک همکار توضیح می‌دهد."
+     ],
+     "td": "Nennen Sie die vier Distanzzonen.",
+     "tf": "چهار ناحیه فاصله را نام ببر.",
+     "tdFa": [
+      "چهار ناحیهٔ فاصله را نام ببر."
+     ],
+     "c": [
+      "intimzone",
+      "persönliche zone|persoenliche zone",
+      "soziale zone",
+      "öffentliche zone|oeffentliche zone"
+     ],
+     "simple": "Die vier Distanzzonen sind Intimzone, persönliche Zone, soziale Zone und öffentliche Zone.",
+     "simpleFa": [
+      "چهار ناحیهٔ فاصله عبارت‌اند از ناحیهٔ صمیمی، ناحیهٔ شخصی، ناحیهٔ اجتماعی و ناحیهٔ عمومی."
+     ],
+     "pro": "Die vier Distanzzonen heißen Intimzone, persönliche Zone, soziale Zone und öffentliche Zone. Die Reihenfolge geht von sehr nah bis weit entfernt.",
+     "proFa": [
+      "نام چهار ناحیهٔ فاصله ناحیهٔ صمیمی، ناحیهٔ شخصی، ناحیهٔ اجتماعی و ناحیهٔ عمومی است.",
+      "ترتیب آن‌ها از بسیار نزدیک تا دور است."
+     ],
+     "mf": "صمیمی، شخصی، اجتماعی، عمومی.",
+     "trap": "Bei Nennen nur die vier Namen schreiben.",
+     "trapFa": [
+      "در سؤال «نام ببر» فقط چهار نام را بنویس."
+     ],
+     "terms": [
+      "Distanzzonen"
+     ]
+    },
+    {
      "id": "cd5",
-     "label": "5",
-     "points": 12,
+     "label": "5b",
+     "points": 8,
      "sd": "Nach dem Vorfall erklärt die Sicherheitskraft einem Kollegen Distanzzonen.",
      "sf": "بعد از حادثه نیرو نواحی فاصله را به همکار توضیح می‌دهد.",
-     "td": "Nennen und erläutern Sie die vier Distanzzonen.",
-     "tf": "چهار ناحیه فاصله را نام ببر و توضیح بده.",
+     "td": "Erläutern Sie die vier Distanzzonen.",
+     "tf": "چهار ناحیه فاصله را توضیح بده.",
      "c": [
       "intimzone|0|45|koerperkontakt",
       "persoenliche zone|45|120|freunde",
@@ -1462,7 +1500,7 @@
       "بعد از این اتفاق، نیروی امنیتی مناطق فاصله (Distanzzonen) را برای یک همکار توضیح می‌دهد."
      ],
      "tdFa": [
-      "چهار منطقهٔ فاصله را نام ببر و توضیح بده."
+      "چهار ناحیهٔ فاصله را توضیح بده."
      ],
      "simpleFa": [
       "منطقهٔ صمیمی تا حدود 45 cm، منطقهٔ شخصی حدود 45–120 cm، منطقهٔ اجتماعی حدود 1,2–3,6 m و منطقهٔ عمومی از حدود 3,6 m به بعد است."
@@ -1482,15 +1520,61 @@
   },
   {
    "id": "s25werk",
-   "exam": "Sommer 2025 · Verhalten · 60 Min. · Werkschutz · gesendete Punkte 44/50, 6 Punkte Seite/Aufgabe unklar",
+   "exam": "Sommer 2025 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte · Fall 1 Werkschutz 50 Punkte",
    "title": "Fall 1: Werkschutz und Demonstranten",
    "titleFa": "پرونده ۱: نگهبانی کارخانه و معترضان",
    "img": "assets/reception-forced.webp",
    "tasks": [
     {
+     "id": "sw1a",
+     "label": "1a",
+     "points": 6,
+     "sd": "Zwei Personen betreten den Hausrechtsbereich eines Werkes und sprechen die Sicherheitskraft an. Weitere Personen könnten die Situation zur Ablenkung nutzen.",
+     "sf": "دو نفر وارد محدوده حق مدیریت کارخانه می‌شوند و با نیروی امنیتی صحبت می‌کنند؛ ممکن است دیگران از این وضعیت برای حواس‌پرتی استفاده کنند.",
+     "sdFa": [
+      "دو نفر وارد محدودهٔ حق مدیریت یک کارخانه می‌شوند و نیروی امنیتی را مخاطب قرار می‌دهند.",
+      "ممکن است افراد دیگر از این وضعیت برای پرت‌کردن حواس استفاده کنند."
+     ],
+     "td": "Beschreiben Sie drei Verhaltensgrundsätze bei der Ansprache der Personen.",
+     "tf": "سه اصل رفتار هنگام صحبت با این افراد را توضیح بده.",
+     "tdFa": [
+      "سه اصل رفتاری هنگام صحبت‌کردن با این افراد را توضیح بده."
+     ],
+     "c": [
+      "ruhig|respektvoll|freundlich",
+      "abstand|eigensicherung|position",
+      "team|kollegen|tor|zufahrt",
+      "hausrecht|grenze|öffentlicher bereich",
+      "beobachten|dokumentieren"
+     ],
+     "simple": "Ich bleibe ruhig und respektvoll. Ich halte Abstand und beachte meine Eigensicherung. Ich behalte Tor, Zufahrt und andere Personen im Blick und informiere meine Kollegen.",
+     "simpleFa": [
+      "آرام و محترمانه می‌مانم.",
+      "فاصله را حفظ می‌کنم و حفاظت از خودم را رعایت می‌کنم.",
+      "دروازه، راه ورود و افراد دیگر را زیر نظر دارم و همکارانم را مطلع می‌کنم."
+     ],
+     "pro": "Ich spreche die Personen ruhig, freundlich und respektvoll an und lasse mich nicht in eine Diskussion ziehen. Ich halte Sicherheitsabstand, stehe seitlich mit freiem Fluchtweg und beachte meine Eigensicherung. Gleichzeitig behalte ich Tor, Zufahrt und die Umgebung im Blick, damit niemand unbemerkt das Gelände betritt. Ich informiere meine Kollegen, verweise auf die Grenze des Hausrechtsbereichs und dokumentiere die Situation.",
+     "proFa": [
+      "با افراد آرام، دوستانه و محترمانه صحبت می‌کنم و وارد بحث و جدل نمی‌شوم.",
+      "فاصلهٔ ایمنی را حفظ می‌کنم، در کنار و با راه فرار آزاد می‌ایستم و حفاظت از خودم را رعایت می‌کنم.",
+      "هم‌زمان دروازه، راه ورود و اطراف را زیر نظر دارم تا هیچ‌کس بدون دیده‌شدن وارد محوطه نشود.",
+      "همکارانم را مطلع می‌کنم، به مرز محدودهٔ حق مدیریت محل اشاره می‌کنم و وضعیت را ثبت می‌کنم."
+     ],
+     "mf": "آرام و محترمانه؛ فاصله و حفاظت از خود؛ دروازه و اطراف را زیر نظر بگیر و همکاران را خبر کن.",
+     "trap": "Nur drei Grundsätze nennen und jeden kurz erklären.",
+     "trapFa": [
+      "فقط سه اصل را نام ببر و هرکدام را کوتاه توضیح بده."
+     ],
+     "terms": [
+      "Hausrecht",
+      "Eigensicherung",
+      "Zufahrt"
+     ]
+    },
+    {
      "id": "sw1",
-     "label": "1",
-     "points": 12,
+     "label": "1b",
+     "points": 6,
      "sd": "Demonstranten stehen vor einem Werkstor und wollen Aufmerksamkeit für ihr Anliegen.",
      "sf": "معترضان جلوی دروازه کارخانه برای جلب توجه ایستاده‌اند.",
      "td": "Formulieren Sie eine Hausrecht-Ansprache an die Demonstranten.",
@@ -1578,8 +1662,54 @@
      ]
     },
     {
+     "id": "sw3a",
+     "label": "3a",
+     "points": 6,
+     "sd": "Zwei unbekannte Personen haben einen Sicherheitszaun beschädigt und befinden sich unerlaubt auf einem Werksgelände. Die Sicherheitskraft ist mit einem Kollegen unterwegs.",
+     "sf": "دو فرد ناشناس حصار امنیتی را خراب کرده‌اند و بدون اجازه داخل محوطه کارخانه‌اند؛ نیروی امنیتی همراه یک همکار است.",
+     "sdFa": [
+      "دو فرد ناشناس یک حصار امنیتی را خراب کرده‌اند و بدون اجازه در محوطهٔ یک کارخانه هستند.",
+      "نیروی امنیتی همراه یک همکار در مسیر است."
+     ],
+     "td": "Erläutern Sie die sichere Position der beiden Sicherheitskräfte für die Ansprache und Personenkontrolle.",
+     "tf": "محل ایستادن امن دو نیروی امنیتی برای صحبت و کنترل افراد را توضیح بده.",
+     "tdFa": [
+      "محل ایستادن امن دو نیروی امنیتی برای صحبت‌کردن و کنترل افراد را توضیح بده."
+     ],
+     "c": [
+      "abstand|seitlich|deckung",
+      "eigensicherung|fluchtweg",
+      "kollege|sichern|beobachten",
+      "hände|sichtbar|ansprache",
+      "funk|leitstelle|polizei"
+     ],
+     "simple": "Wir bleiben mit Abstand seitlich und möglichst in Deckung. Ein Kollege spricht die Personen an. Der andere Kollege sichert und beobachtet die Umgebung.",
+     "simpleFa": [
+      "با فاصله، در کنار و تا حد امکان در پناه می‌مانیم.",
+      "یک همکار با افراد صحبت می‌کند.",
+      "همکار دیگر امنیت را تأمین می‌کند و اطراف را زیر نظر می‌گیرد."
+     ],
+     "pro": "Wir nähern uns nicht frontal, sondern bleiben seitlich, mit Sicherheitsabstand und möglichst in Deckung. Jeder behält einen freien Fluchtweg und beachtet seine Eigensicherung. Ein Kollege übernimmt die ruhige Ansprache und fordert die Personen auf, stehen zu bleiben und die Hände sichtbar zu zeigen. Der zweite Kollege steht versetzt, sichert den ersten, beobachtet beide Personen und die Umgebung und hält Funkkontakt zur Leitstelle.",
+     "proFa": [
+      "از روبه‌رو نزدیک نمی‌شویم، بلکه در کنار، با فاصلهٔ ایمنی و تا حد امکان در پناه می‌مانیم.",
+      "هرکس یک راه فرار آزاد برای خودش نگه می‌دارد و حفاظت از خودش را رعایت می‌کند.",
+      "یک همکار صحبت آرام را بر عهده می‌گیرد و از افراد می‌خواهد بایستند و دست‌هایشان را آشکار نشان دهند.",
+      "همکار دوم با فاصله و جابه‌جا می‌ایستد، از همکار اول محافظت می‌کند، هر دو نفر و اطراف را زیر نظر می‌گیرد و ارتباط بی‌سیمی با مرکز کنترل را حفظ می‌کند."
+     ],
+     "mf": "جانبی، با فاصله و در پناه؛ یکی صحبت می‌کند، دیگری امنیت و مشاهده را بر عهده دارد؛ راه فرار آزاد.",
+     "trap": "Nicht frontal und nicht zu nah an die Personen herangehen.",
+     "trapFa": [
+      "از روبه‌رو و بیش از حد نزدیک به افراد نزدیک نشو."
+     ],
+     "terms": [
+      "Eigensicherung",
+      "Deckung",
+      "Spurensicherung"
+     ]
+    },
+    {
      "id": "sw3",
-     "label": "3",
+     "label": "3b",
      "points": 15,
      "sd": "Der Zaun wurde geschnitten und fremde Personen sind möglicherweise auf dem Gelände.",
      "sf": "حصار بریده شده و احتمالاً افراد غریبه داخل محوطه‌اند.",
@@ -1722,12 +1852,12 @@
     },
     {
      "id": "sf2",
-     "label": "2",
-     "points": 24,
+     "label": "2a",
+     "points": 12,
      "sd": "Ein Besucher wird laut und aggressiv. Verbale und nonverbale Deeskalation ist erforderlich.",
      "sf": "بازدیدکننده بلند و پرخاشگر می‌شود؛ تنش‌زدایی کلامی و غیرکلامی لازم است.",
-     "td": "Beschreiben Sie verbale und nonverbale Deeskalation ausführlich.",
-     "tf": "تنش‌زدایی کلامی و غیرکلامی را کامل توضیح بده.",
+     "td": "Erläutern Sie drei verbale Verhaltensweisen zur Deeskalation.",
+     "tf": "سه رفتار کلامی برای تنش‌زدایی را توضیح بده.",
      "c": [
       "abstand|eigenschutz|seitlich",
       "ruhige stimme|kurze saetze|ich botschaft",
@@ -1735,10 +1865,10 @@
       "offene haltung|haende sichtbar|blickkontakt",
       "nicht anfassen|drohen|hilfe|dokumentieren"
      ],
-     "simple": "Ich halte Abstand, stehe seitlich und zeige offene Hände. Ich spreche ruhig und kurz, höre zu, nutze Ich-Botschaften und biete eine Alternative an. Ich berühre und bedrohe niemanden und hole bei Gefahr Hilfe.",
-     "pro": "Verbal deeskaliere ich mit ruhiger Stimme, kurzen verständlichen Sätzen, aktivem Zuhören und Ich-Botschaften statt Vorwürfen. Ich erkenne das Bedürfnis an, erkläre die Regel und biete eine zulässige Alternative an. Nonverbal halte ich Sicherheitsabstand, stehe seitlich statt frontal, zeige offene Hände, vermeide starren Blick, hektische Bewegungen und Berührungen und bleibe sichtbar ruhig. Ich beachte Eigenschutz und Fluchtweg, alarmiere bei konkreter Gefahr Kollegen oder Polizei und dokumentiere den Vorfall.",
-     "mf": "کلامی: صدای آرام، جمله کوتاه، گوش‌دادن و جایگزین؛ غیرکلامی: فاصله، بدن جانبی، دست باز، بدون لمس و تهدید.",
-     "trap": "24 Punkte: verbal und nonverbal getrennt und ausführlich.",
+     "simple": "Ich spreche ruhig und in kurzen Sätzen. Ich höre zu und nutze Ich-Botschaften statt Vorwürfe. Ich erkläre die Regel und biete eine erlaubte Alternative an.",
+     "pro": "Ich senke meine Stimme und spreche langsam, ruhig und in kurzen verständlichen Sätzen. Ich höre aktiv zu, erkenne Ärger und Durst an und vermeide Vorwürfe, Drohungen und Beleidigungen. Mit Ich-Botschaften erkläre ich die Regel und den Sicherheitsgrund. Danach biete ich eine erlaubte Alternative an, zum Beispiel Wasser in einem Becher oder eine kleinere Flasche.",
+     "mf": "صدای آرام و جمله کوتاه؛ گوش‌دادن و پیام «من»؛ توضیح قانون و پیشنهاد جایگزین مجاز.",
+     "trap": "Nur verbale Maßnahmen nennen und jede kurz erklären.",
      "terms": [
       "verbale Deeskalation",
       "nonverbale Deeskalation",
@@ -1749,21 +1879,67 @@
       "آرام‌کردن او با حرف و بدون حرف (با زبان بدن) لازم است."
      ],
      "tdFa": [
-      "آرام‌کردن کلامی و غیرکلامی را به‌طور کامل توضیح بده."
+      "سه رفتار کلامی برای کم‌کردن تنش را توضیح بده."
      ],
      "simpleFa": [
-      "فاصله را حفظ می‌کنم، در کنار می‌ایستم و دست‌هایم را باز نشان می‌دهم.",
-      "آرام و کوتاه صحبت می‌کنم، گوش می‌دهم، از پیام‌های «من» استفاده می‌کنم و یک جایگزین پیشنهاد می‌دهم.",
-      "به هیچ‌کس دست نمی‌زنم و هیچ‌کس را تهدید نمی‌کنم و هنگام خطر کمک می‌خواهم."
+      "آرام و با جمله‌های کوتاه صحبت می‌کنم.",
+      "گوش می‌دهم و به‌جای سرزنش از پیام‌های «من» استفاده می‌کنم.",
+      "قانون را توضیح می‌دهم و یک جایگزین مجاز پیشنهاد می‌کنم."
      ],
      "proFa": [
-      "از نظر کلامی با صدای آرام، جمله‌های کوتاه و قابل فهم، گوش‌دادن فعال و پیام‌های «من» به‌جای سرزنش، تنش را کم می‌کنم.",
-      "نیاز او را به رسمیت می‌شناسم، قانون را توضیح می‌دهم و یک جایگزین مجاز پیشنهاد می‌دهم.",
-      "از نظر غیرکلامی فاصله ایمنی را حفظ می‌کنم، به‌جای روبه‌رو در کنار می‌ایستم، دست‌هایم را باز نشان می‌دهم، از نگاه خیره، حرکت‌های شتاب‌زده و دست‌زدن پرهیز می‌کنم و به‌طور آشکار آرام می‌مانم.",
-      "حفاظت از خود و راه فرار را رعایت می‌کنم، هنگام خطر مشخص همکاران یا پلیس را خبر می‌کنم و رویداد را ثبت می‌کنم."
+      "صدایم را پایین می‌آورم و آهسته، آرام و با جمله‌های کوتاه و قابل فهم صحبت می‌کنم.",
+      "فعالانه گوش می‌دهم، خشم و تشنگی را به رسمیت می‌شناسم و از سرزنش، تهدید و توهین پرهیز می‌کنم.",
+      "با پیام‌های «من» قانون و دلیل ایمنی آن را توضیح می‌دهم.",
+      "بعد یک جایگزین مجاز پیشنهاد می‌کنم، برای مثال آب در لیوان یا یک بطری کوچک‌تر."
      ],
      "trapFa": [
-      "۲۴ امتیاز: کلامی و غیرکلامی را جدا و مفصل بنویس."
+      "فقط اقدام‌های کلامی را نام ببر و هرکدام را کوتاه توضیح بده."
+     ]
+    },
+    {
+     "id": "sf2b",
+     "label": "2b",
+     "points": 12,
+     "sd": "Zwei Jugendliche reagieren laut und ablehnend auf eine Kontrolle am Festival. Die Sicherheitskraft soll die Situation ohne Worte beruhigen.",
+     "sf": "دو نوجوان در کنترل جشنواره بلند و مخالف واکنش نشان می‌دهند؛ نیروی امنیتی باید بدون کلام وضعیت را آرام کند.",
+     "sdFa": [
+      "دو نوجوان به یک کنترل در جشنواره با صدای بلند و مخالفت واکنش نشان می‌دهند.",
+      "نیروی امنیتی باید وضعیت را بدون کلام آرام کند."
+     ],
+     "td": "Erläutern Sie drei nonverbale Verhaltensweisen zur Deeskalation.",
+     "tf": "سه رفتار غیرکلامی برای تنش‌زدایی را توضیح بده.",
+     "tdFa": [
+      "سه رفتار غیرکلامی برای کم‌کردن تنش را توضیح بده."
+     ],
+     "c": [
+      "abstand|seitlich|fluchtweg",
+      "offene hände|sichtbar|haltung",
+      "blickkontakt|ruhig|gesicht",
+      "langsame bewegungen|nicht anfassen",
+      "eigensicherung|kollegen|hilfe"
+     ],
+     "simple": "Ich halte Abstand und stehe seitlich. Ich zeige offene Hände und bleibe sichtbar ruhig. Ich bewege mich langsam und berühre niemanden.",
+     "simpleFa": [
+      "فاصله را حفظ می‌کنم و در کنار می‌ایستم.",
+      "دست‌هایم را باز نشان می‌دهم و به‌طور آشکار آرام می‌مانم.",
+      "آهسته حرکت می‌کنم و به هیچ‌کس دست نمی‌زنم."
+     ],
+     "pro": "Ich halte einen ausreichenden Sicherheitsabstand und stehe seitlich statt frontal vor den Jugendlichen. Meine Hände bleiben offen und sichtbar, meine Haltung ist entspannt und mein Gesichtsausdruck ruhig. Ich halte kurzen Blickkontakt ohne zu starren und mache nur langsame, vorhersehbare Bewegungen. Ich berühre niemanden, versperre keinen Fluchtweg und beachte meine Eigensicherung.",
+     "proFa": [
+      "فاصلهٔ ایمنی کافی را حفظ می‌کنم و به‌جای روبه‌روی نوجوانان، در کنار می‌ایستم.",
+      "دست‌هایم باز و آشکار می‌مانند، حالت بدنم آرام است و حالت چهره‌ام آرام است.",
+      "تماس چشمی کوتاه را بدون خیره‌شدن حفظ می‌کنم و فقط حرکت‌های آهسته و قابل پیش‌بینی انجام می‌دهم.",
+      "به هیچ‌کس دست نمی‌زنم، هیچ راه فراری را نمی‌بندم و حفاظت از خودم را رعایت می‌کنم."
+     ],
+     "mf": "فاصله و ایستادن جانبی؛ دست باز و بدن آرام؛ حرکت آهسته، بدون لمس و بدون بستن راه فرار.",
+     "trap": "Nur nonverbale Maßnahmen nennen und jede kurz erklären.",
+     "trapFa": [
+      "فقط اقدام‌های غیرکلامی را نام ببر و هرکدام را کوتاه توضیح بده."
+     ],
+     "terms": [
+      "nonverbale Deeskalation",
+      "Eigensicherung",
+      "Ich-Botschaft"
      ]
     },
     {
@@ -1863,7 +2039,7 @@
   },
   {
    "id": "s25rechtbar",
-   "exam": "Sommer 2025 · Recht · 90 Min. · 100 Punkte · Fall 1 Bar 50 Punkte",
+   "exam": "Sommer 2025 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 1 Bar 50 Punkte",
    "title": "Fall 1: Bar, Erpressung und Notstand",
    "titleFa": "پرونده ۱: بار، اخاذی و اضطرار",
    "img": "assets/disco-door.webp",
@@ -2092,7 +2268,7 @@
   },
   {
    "id": "s25rechtpark",
-   "exam": "Sommer 2025 · Recht · 90 Min. · 100 Punkte · Fall 2 Park 50 Punkte",
+   "exam": "Sommer 2025 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 Park 50 Punkte",
    "title": "Fall 2: Park und Straftaten",
    "titleFa": "پرونده ۲: پارک و جرم‌ها",
    "img": "assets/train-drunk.webp",

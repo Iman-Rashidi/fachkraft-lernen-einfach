@@ -1,0 +1,414 @@
+{
+ "version": 7,
+ "basisFa": "تحلیل از 10 پرونده و 55 سؤال نمونه واقعی فرستاده‌شده در Sommer 2024، Sommer 2025 و Winter 2025/26. امتیاز موضوع‌ها هم‌پوشانی دارد، چون یک سؤال می‌تواند چند موضوع داشته باشد؛ پس جمع امتیاز موضوع‌ها از 500 بیشتر می‌شود و پیش‌بینی قطعی امتحان نیست.",
+ "years": [
+  "Sommer 2024",
+  "Sommer 2025",
+  "Winter 2025/26"
+ ],
+ "topics": [
+  {
+   "id": "kommunikation",
+   "titleDe": "Kommunikation und Ansprache",
+   "titleFa": "ارتباط و صحبت‌کردن",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 12,
+   "points": 106,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k1a",
+    "s24s2",
+    "s24s3",
+    "wk1",
+    "wk4",
+    "cd3",
+    "sw1a",
+    "sw1",
+    "sw2",
+    "sf1",
+    "sf2",
+    "sf3a"
+   ],
+   "adviceFa": "هر سال در رفتار آمده است؛ صحبت آرام، روشن، محترمانه و متناسب با پرونده امتیاز اصلی است."
+  },
+  {
+   "id": "theorie",
+   "titleDe": "Theorie und Modelle",
+   "titleFa": "نظریه و مدل‌ها",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 8,
+   "points": 75,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k1b",
+    "s24s4",
+    "wk3",
+    "cd2",
+    "cd3",
+    "cd5a",
+    "cd5",
+    "sf1"
+   ],
+   "adviceFa": "Frustration/Aggression، Vier-Seiten-Modell، Johari و Distanzzonen را با مثال پرونده توضیح بده."
+  },
+  {
+   "id": "deeskalation",
+   "titleDe": "Deeskalation",
+   "titleFa": "تنش‌زدایی",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 5,
+   "points": 56,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24s3",
+    "s24s5",
+    "wk2",
+    "sf2",
+    "sf2b"
+   ],
+   "adviceFa": "کلامی و غیرکلامی جدا تمرین کن؛ فاصله، صدای آرام، گوش‌دادن و جایگزین مجاز."
+  },
+  {
+   "id": "englisch",
+   "titleDe": "Englisch formulieren und übersetzen",
+   "titleFa": "انگلیسی نوشتن و ترجمه",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 6,
+   "points": 47,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24s1",
+    "s24s2",
+    "cd1",
+    "cd4",
+    "sf3a",
+    "sf3b"
+   ],
+   "adviceFa": "در هر سه دوره رفتار آمده است؛ جمله‌های کوتاه خدماتی و ترجمه معنی، نه کلمه‌به‌کلمه."
+  },
+  {
+   "id": "diebstahl_eigentum",
+   "titleDe": "Diebstahl, Eigentum und Besitz",
+   "titleFa": "سرقت، مالکیت و تصرف",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 6,
+   "points": 54,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "h2",
+    "wp1",
+    "wp2",
+    "wp3",
+    "rp2",
+    "rp5"
+   ],
+   "adviceFa": "عناصر جرم، مال غیر، قصد تصاحب، دفاع از مال و حقوق مدنی را جدا بررسی کن."
+  },
+  {
+   "id": "eigensicherung",
+   "titleDe": "Eigenschutz, Abstand und Position",
+   "titleFa": "حفاظت از خود، فاصله و محل ایستادن",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 5,
+   "points": 49,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k1a",
+    "sw1a",
+    "sw3a",
+    "sw3",
+    "sf2b"
+   ],
+   "adviceFa": "قبل از اقدام، فاصله، پوشش، راه فرار، همکار و ارتباط را بنویس."
+  },
+  {
+   "id": "panik",
+   "titleDe": "Panik und Menschenmenge",
+   "titleFa": "وحشت و جمعیت",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 6,
+   "points": 46,
+   "years": [
+    "Sommer 2024",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k2a",
+    "s24k2b",
+    "s24k2c",
+    "s24k3",
+    "wk3",
+    "wk4"
+   ],
+   "adviceFa": "تعریف‌ها، علت‌ها، اطلاع‌رسانی آرام، خروجی‌ها و آماده‌سازی تیم را بلد باش."
+  },
+  {
+   "id": "hausrecht",
+   "titleDe": "Hausrecht und Zutrittsregeln",
+   "titleFa": "حق مدیریت محل و مقررات ورود",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 5,
+   "points": 46,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht",
+    "verhalten"
+   ],
+   "taskIds": [
+    "wk1",
+    "cd1",
+    "sw1",
+    "rb2",
+    "rb3"
+   ],
+   "adviceFa": "مرز محل، دستور صاحب محل، راه جایگزین و احترام به حقوق عمومی را جدا کن."
+  },
+  {
+   "id": "team",
+   "titleDe": "Teamarbeit und Vorbereitung",
+   "titleFa": "کار تیمی و آماده‌سازی",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 4,
+   "points": 43,
+   "years": [
+    "Sommer 2024",
+    "Sommer 2025"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k2c",
+    "s24k3",
+    "sw3a",
+    "sw3"
+   ],
+   "adviceFa": "نقش هر همکار، ارتباط، پشتیبانی و تمرین قبل از حادثه را مشخص کن."
+  },
+  {
+   "id": "motive",
+   "titleDe": "Motive und Gründe für Verhalten",
+   "titleFa": "انگیزه و دلیل رفتار",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 3,
+   "points": 35,
+   "years": [
+    "Sommer 2024",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k1b",
+    "s24s4",
+    "cd2"
+   ],
+   "adviceFa": "چند دلیل متفاوت بنویس و هر دلیل را کوتاه توضیح بده؛ فقط یک حدس کافی نیست."
+  },
+  {
+   "id": "bgb",
+   "titleDe": "BGB: Besitz, Eigentum und Selbsthilfe",
+   "titleFa": "قانون مدنی: تصرف، مالکیت و دفاع از حق",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 3,
+   "points": 32,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "wp2",
+    "wp3",
+    "rb3"
+   ],
+   "adviceFa": "حق صاحب محل/مالک، دفاع از تصرف و حد اقدام خصوصی را بنویس."
+  },
+  {
+   "id": "erpressung_raub",
+   "titleDe": "Erpressung und Raub",
+   "titleFa": "اخاذی و سرقت با خشونت/تهدید",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 3,
+   "points": 32,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "h2",
+    "rb1",
+    "rp6"
+   ],
+   "adviceFa": "تهدید، اجبار، مال و تفاوت اخاذی با سرقت خشن را جدا کن."
+  },
+  {
+   "id": "rechtfertigung",
+   "titleDe": "Notwehr, Nothilfe und Notstand",
+   "titleFa": "دفاع مشروع، کمک به دیگری و اضطرار",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 3,
+   "points": 28,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "h4",
+    "rb4",
+    "rp4"
+   ],
+   "adviceFa": "حمله/خطر فعلی، ضرورت، تناسب و پایان خطر را شرط‌به‌شرط بررسی کن."
+  },
+  {
+   "id": "alkohol_drogen",
+   "titleDe": "Alkohol und Drogen",
+   "titleFa": "الکل و مواد",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 2,
+   "points": 22,
+   "years": [
+    "Sommer 2024",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24s5",
+    "wk2"
+   ],
+   "adviceFa": "آرام، بدون لمس و تحقیر؛ خطر پزشکی، همکار، اورژانس و پلیس را بررسی کن."
+  },
+  {
+   "id": "koerperverletzung",
+   "titleDe": "Körperverletzung",
+   "titleFa": "آسیب بدنی",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 2,
+   "points": 20,
+   "years": [
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "h3",
+    "rb5"
+   ],
+   "adviceFa": "نوع آسیب، وسیله خطرناک، عمد و نتیجه را دقیق از پرونده بگیر."
+  },
+  {
+   "id": "strafbarkeit",
+   "titleDe": "Strafbarkeit allgemein prüfen",
+   "titleFa": "بررسی کلی مسئولیت کیفری",
+   "priorityDe": "mittel",
+   "priorityFa": "متوسط",
+   "tasks": 3,
+   "points": 24,
+   "years": [
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "wp1",
+    "wp4",
+    "wp5"
+   ],
+   "adviceFa": "عناصر جرم، غیرقانونی‌بودن، مسئولیت و نتیجه را همیشه به ترتیب بنویس."
+  },
+  {
+   "id": "erste_hilfe",
+   "titleDe": "Erste Hilfe",
+   "titleFa": "کمک‌های اولیه",
+   "priorityDe": "mittel",
+   "priorityFa": "متوسط",
+   "tasks": 1,
+   "points": 12,
+   "years": [
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "wk5"
+   ],
+   "adviceFa": "حفاظت از خود، 112، راه تنفس/احیا/AED و تحویل به اورژانس را به ترتیب بنویس."
+  }
+ ]
+}

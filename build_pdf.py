@@ -21,6 +21,8 @@ SIM = json.load(open(os.path.join(BASE, "data-similar.json"), encoding="utf-8"))
 FA = json.load(open(os.path.join(BASE, "data-fa.json"), encoding="utf-8"))
 CRIME = json.load(open(os.path.join(BASE, "data-crime.json"), encoding="utf-8"))
 METHOD = json.load(open(os.path.join(BASE, "data-method.json"), encoding="utf-8"))
+EXAM = json.load(open(os.path.join(BASE, "data-exam-modules.json"), encoding="utf-8"))
+TOPICS = json.load(open(os.path.join(BASE, "data-topic-analysis.json"), encoding="utf-8"))
 
 pdfmetrics.registerFont(TTFont("FA", "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("FA-B", "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"))
@@ -100,9 +102,9 @@ story = []
 # Cover (first page uses cover template, then switch)
 from reportlab.platypus import NextPageTemplate
 story += [Spacer(1, 55*mm), Paragraph("IHK Test<br/>Fachkraft Security", ST["cover"]), Spacer(1, 8*mm),
-          Paragraph("Antwortmethode · Schriftlich · Straftat und Verurteilung<br/>Multiple Choice · Flashcards · Schreibtest · Wörter", ST["cover2"]), Spacer(1, 10*mm),
+          Paragraph("1 Verhalten · 2 Recht · 3 Konzept · 4 WiSo · 5 Kundengespräch<br/>Antwortmethode · Straftat · Multiple Choice · Flashcards", ST["cover2"]), Spacer(1, 10*mm),
           Pfa("آموزش به فارسی برای آماده‌شدن در امتحان — هر جمله آلمانی با ترجمه فارسی کنارش", "coverfa"),
-          Pfa("روش جواب امتحان · کتبی نمونه‌سؤال · جرم و محکومیت · چندگزینه‌ای · فلش‌کارت · تست نوشتاری مشابه · کلمات", "coverfa"),
+          Pfa("پنج ماژول جداگانه امتحان: رفتار · حقوق · کانسپت · WiSo · گفت‌وگوی مشتری", "coverfa"),
           NextPageTemplate("main"), PageBreak()]
 
 story += [Pfa("روش آموزش: به فارسی یاد بگیر، برای امتحان آماده شو", "fa-b"),
@@ -142,7 +144,7 @@ def task_block(t, title, title_fa):
            pairs(t["trap"], t["trapFa"])]
     if t.get("terms"):
         out += [Pfa("کلمه‌های مهم این سؤال:", "fa-b"),
-                pair_table([(x, FA["termFa"][x]) for x in t["terms"]])]
+                pair_table([(x[0], x[1]) if isinstance(x, list) else (x, FA["termFa"][x]) for x in t["terms"]])]
     out.append(HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4))
     return out
 
@@ -201,13 +203,44 @@ for i, example in enumerate(METHOD["examples"], 1):
 story += [pair_table([("Fehler, die Punkte kosten", "دام‌هایی که امتیاز کم می‌کنند")]),
           pair_table([(trap["de"], trap["fa"]) for trap in METHOD["traps"]])]
 
-story += [PageBreak(), pair_table([("Modul 1: Schriftlich – Musterfragen", "ماژول 1: کتبی نمونه‌سؤال‌ها — 10 پرونده، 51 سؤال، 494 امتیاز تمرینی")])]
-for c in CASES:
-    story += [pair_table([(c["title"], c["titleFa"]), (c["exam"], FA["examFa"][c["id"]])])]
-    for t in c["tasks"]:
-        story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte", f"سؤال {t['label']} · {t['points']} امتیاز")
+story += [PageBreak(), pair_table([("Wichtige und wiederkehrende Themen der Jahre", "موضوع‌های مهم و پرتکرار در سال‌ها")]),
+          Pfa(TOPICS["basisFa"]),
+          Pfa("دقیقاً 40 داستان و سؤال مشابه متفاوت در برنامه هست: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری.")]
+for i, topic in enumerate(TOPICS["topics"], 1):
+    story += [pair_table([(f"{i}. {topic['titleDe']}", f"{i}. {topic['titleFa']} · {topic['priorityFa']}"),
+                          (f"{topic['tasks']} Aufgaben · {topic['points']} Übungspunkte", f"{topic['tasks']} سؤال · {topic['points']} امتیاز تمرینی"),
+                          ("Jahre: " + " · ".join(topic["years"]), "سال‌ها: " + " · ".join(topic["years"])),
+                          ("Module: " + " · ".join(topic["modules"]), "ماژول: " + " · ".join(topic["modules"]))]),
+              Pfa("چطور تمرین کنم؟ " + topic["adviceFa"]), Spacer(1, 3*mm)]
 
-story += [PageBreak(), pair_table([("Modul 2: Multiple Choice", "ماژول 2: چندگزینه‌ای با جواب و توضیح")])]
+# Five separate exam modules: Verhalten, Recht, Konzept, WiSo, Kundengespräch.
+case_by_id = {c["id"]: c for c in CASES}
+for module in EXAM["modules"]:
+    module_tasks = []
+    if module.get("caseIds"):
+        for case_id in module["caseIds"]:
+            module_tasks.extend(case_by_id[case_id]["tasks"])
+    else:
+        module_tasks = module["tasks"]
+    module_points = sum(t["points"] for t in module_tasks)
+    story += [PageBreak(), pair_table([
+        (f"Prüfungsmodul {module['number']}: {module['titleDe']}", f"ماژول {module['number']} امتحان: {module['titleFa']}"),
+        (module["formDe"], module["formFa"]),
+        (f"{module['minutes']} Minuten · {module['weight']} Prozent", f"{module['partFa']} · {module['minutes']} دقیقه · {module['weight']}% نمره"),
+    ]), Pfa("هدف این ماژول: " + module["goalFa"], "fa-b"), Pfa("منبع سؤال‌ها: " + module["sourceFa"]),
+        Pfa(f"در این ماژول {len(module_tasks)} سؤال و {module_points} امتیاز تمرینی هست. فقط همین ماژول را بخوان و با ماژول دیگر قاطی نکن."),
+        Pfa("ساختار جواب همین ماژول:", "fa-b"), pair_table([tuple(row) for row in module["structure"]])]
+    if module.get("caseIds"):
+        for case_id in module["caseIds"]:
+            c = case_by_id[case_id]
+            story += [pair_table([(c["title"], c["titleFa"]), (c["exam"], FA["examFa"][c["id"]])])]
+            for t in c["tasks"]:
+                story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte", f"سؤال {t['label']} · {t['points']} امتیاز")
+    else:
+        for t in module["tasks"]:
+            story += task_block(t, f"{t['label']} · {t['points']} Punkte", f"{module['shortFa']} · {t['label']} · {t['points']} امتیاز")
+
+story += [PageBreak(), pair_table([("Übung A: Multiple Choice", "تمرین کمکی A: چندگزینه‌ای با جواب و توضیح")])]
 for i, q in enumerate(SIM["mcq"], 1):
     rows = [(f"{i}. {q['topic']}", f"{i}. {FA['topicFa'][q['topic']]}"), (q["qd"], q["qf"])]
     for j, o in enumerate(q["options"]):
@@ -216,7 +249,7 @@ for i, q in enumerate(SIM["mcq"], 1):
     rows.append(("Erklärung: " + q["ed"], "توضیح: " + q["ef"]))
     story += [pair_table(rows), Spacer(1, 4*mm)]
 
-story += [PageBreak(), pair_table([("Modul 3: Flashcards – Wörter", "ماژول 3: فلش‌کارت کلمات — ترجمه فارسی همیشه کنار جمله آلمانی است")])]
+story += [PageBreak(), pair_table([("Übung B: Flashcards – Wörter", "تمرین کمکی B: فلش‌کارت کلمات — ترجمه فارسی همیشه کنار جمله آلمانی است")])]
 rows = [[Pde("Deutsch", "de-b"), Pfa("فارسی", "fa-b")]]
 for t in TERMS:
     rows.append([Pde(t["term"] + "\n" + t["defDe"] + "\n" + t["sentenceDe"]), Pfa(t["fa"] + " — " + t["defFa"] + " — " + t["sentenceFa"], width=230)])
@@ -226,15 +259,15 @@ table.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,0), GREY), ("GRID", (0,0), 
                            ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5)]))
 story.append(table)
 
-story += [PageBreak(), pair_table([("Modul 4: Schreibtest – ähnliche Fragen", "ماژول 4: تست نوشتاری سبک امتحان — سؤال‌های مشابه با جواب")])]
+story += [PageBreak(), pair_table([("Übung C: Schreibtest – ähnliche Fragen", "تمرین کمکی C: تست نوشتاری سبک امتحان — سؤال‌های مشابه با جواب")])]
 for t in SIM["writing"]:
     story += task_block(t, f"{t['label']} · {t['points']} Punkte", f"مشابه {t['label'].split()[-1]} · {t['points']} امتیاز")
 
-story += [PageBreak(), pair_table([("Modul 5: Wörter lernen", "ماژول 5: کلمات — روزی فقط 5 کلمه با جمله آلمانی و فارسی در جدول فلش‌کارت"),
+story += [PageBreak(), pair_table([("Übung D: Wörter lernen", "تمرین کمکی D: کلمات — روزی فقط 5 کلمه با جمله آلمانی و فارسی در جدول فلش‌کارت"),
           ("Tipp: Wort laut lesen, Satz laut lesen, dann einen eigenen kurzen Satz schreiben.",
            "نکته: کلمه را بلند بخوان، جمله را بلند بخوان، بعد یک جمله کوتاه خودت بنویس.")])]
 
-story += [PageBreak(), pair_table([("Modul 6: Straftat, Tatbestand und Verurteilung", "ماژول 6: جرم، عناصر جرم و محکومیت")]),
+story += [PageBreak(), pair_table([("Übung E: Straftat, Tatbestand und Verurteilung", "تمرین کمکی E: جرم، عناصر جرم و محکومیت")]),
           Pfa(CRIME["introFa"]),
           pair_table([("1. Tatbestand", "1. عناصر جرم"), ("2. Rechtswidrigkeit", "2. غیرقانونی‌بودن"),
                       ("3. Schuld", "3. مسئولیت کیفری"), ("4. Urteil des Gerichts", "4. حکم دادگاه")])]

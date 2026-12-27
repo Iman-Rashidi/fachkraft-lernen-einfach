@@ -1,0 +1,2215 @@
+{
+ "version": 7,
+ "titleDe": "Fünf getrennte Prüfungsmodule",
+ "titleFa": "پنج ماژول جداگانه امتحان",
+ "modules": [
+  {
+   "id": "verhalten",
+   "number": 1,
+   "icon": "🧍",
+   "shortFa": "رفتار",
+   "titleDe": "Situationsgerechtes Verhalten und Handeln",
+   "titleFa": "رفتار و اقدام متناسب با موقعیت",
+   "partFa": "بخش 1 امتحان",
+   "minutes": 60,
+   "weight": 20,
+   "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
+   "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
+   "goalFa": "خطر و درگیری را تشخیص بده، با تیم و ارتباط درست آرام‌سازی کن، از خودت حفاظت کن و هنگام حادثه کمک را شروع کن.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2024، Sommer 2025 و Winter 2025/26؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند.",
+   "caseIds": [
+    "s24konzert",
+    "s24shop",
+    "s25werk",
+    "s25festival",
+    "wverhaltenkonzert",
+    "clubdisco"
+   ],
+   "structure": [
+    [
+     "Ich erkenne die Gefahr und das Konfliktpotenzial.",
+     "خطر و امکان درگیری را تشخیص می‌دهم."
+    ],
+    [
+     "Ich halte Abstand und beachte den Eigenschutz.",
+     "فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم."
+    ],
+    [
+     "Ich spreche ruhig und höre aktiv zu.",
+     "آرام صحبت می‌کنم و فعالانه گوش می‌دهم."
+    ],
+    [
+     "Ich erkläre die Regel und biete eine erlaubte Alternative an.",
+     "قانون را توضیح می‌دهم و یک جایگزین مجاز پیشنهاد می‌کنم."
+    ],
+    [
+     "Ich hole bei Bedarf Kollegen, Polizei oder Rettungsdienst.",
+     "اگر لازم باشد همکاران، پلیس یا اورژانس را خبر می‌کنم."
+    ],
+    [
+     "Ich dokumentiere den Vorfall.",
+     "اتفاق را ثبت می‌کنم."
+    ]
+   ]
+  },
+  {
+   "id": "recht",
+   "number": 2,
+   "icon": "⚖️",
+   "shortFa": "حقوق",
+   "titleDe": "Anwendung von Rechtsgrundlagen für Sicherheitsdienste",
+   "titleFa": "کاربرد مبانی حقوقی برای خدمات امنیتی",
+   "partFa": "بخش 1 امتحان",
+   "minutes": 90,
+   "weight": 20,
+   "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
+   "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
+   "goalFa": "جرم و خطر را تشخیص بده، قانون و شرط‌ها را بررسی کن، حق افراد و محل را رعایت کن و نتیجه و اقدام مجاز را بنویس.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2025 و Winter 2025/26؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند.",
+   "caseIds": [
+    "s25rechtbar",
+    "s25rechtpark",
+    "wrechtpark",
+    "hospital"
+   ],
+   "structure": [
+    [
+     "Zuerst beschreibe ich den Sachverhalt.",
+     "اول واقعیت‌های پرونده را شرح می‌دهم."
+    ],
+    [
+     "Dann nenne ich die passende Rechtsgrundlage.",
+     "بعد مبنای حقوقی مناسب را نام می‌برم."
+    ],
+    [
+     "Ich prüfe die Tatbestandsmerkmale.",
+     "عناصر و شرط‌های جرم را بررسی می‌کنم."
+    ],
+    [
+     "Ich prüfe Rechtswidrigkeit und Schuld.",
+     "غیرقانونی‌بودن و مسئولیت کیفری را بررسی می‌کنم."
+    ],
+    [
+     "Danach schreibe ich das Ergebnis.",
+     "بعد از آن نتیجه را می‌نویسم."
+    ],
+    [
+     "Am Ende beschreibe ich die erlaubte und sichere Maßnahme.",
+     "در پایان اقدام مجاز و امن را شرح می‌دهم."
+    ]
+   ]
+  },
+  {
+   "id": "konzept",
+   "number": 3,
+   "icon": "🛡️",
+   "shortFa": "کانسپت",
+   "titleDe": "Konzepte für Schutz und Sicherheit",
+   "titleFa": "کانسپت‌های حفاظت و امنیت",
+   "partFa": "بخش 2 امتحان",
+   "minutes": 90,
+   "weight": 30,
+   "formDe": "Schriftlich ein Sicherheitskonzept erarbeiten.",
+   "formFa": "یک کانسپت امنیتی به‌صورت کتبی تهیه کن.",
+   "goalFa": "هدف حفاظتی و خطرها را مشخص کن و اقدام‌های ساختمانی، فنی، سازمانی و نیروی انسانی را با کنترل و ثبت برنامه‌ریزی کن.",
+   "sourceFa": "برای این بخش نمونه‌سؤال واقعی فرستاده نشده است؛ سؤال‌ها تمرینی و مشابه سبک امتحان‌اند، نه سؤال رسمی IHK، و جواب کامل دارند.",
+   "structure": [
+    [
+     "Zuerst nenne ich das Schutzziel.",
+     "اول هدف حفاظتی را نام می‌برم."
+    ],
+    [
+     "Dann analysiere ich Risiken und Schwachstellen.",
+     "بعد خطرها و نقطه‌های ضعف را تحلیل می‌کنم."
+    ],
+    [
+     "Ich plane bauliche und technische Maßnahmen.",
+     "اقدام‌های ساختمانی و فنی را برنامه‌ریزی می‌کنم."
+    ],
+    [
+     "Ich plane organisatorische Maßnahmen und klare Zuständigkeiten.",
+     "اقدام‌های سازمانی و مسئولیت‌های روشن را برنامه‌ریزی می‌کنم."
+    ],
+    [
+     "Ich plane Personal, Schulung und Kommunikation.",
+     "نیرو، آموزش و ارتباط را برنامه‌ریزی می‌کنم."
+    ],
+    [
+     "Am Ende beschreibe ich Kontrolle und Dokumentation.",
+     "در پایان کنترل و ثبت را شرح می‌دهم."
+    ]
+   ],
+   "tasks": [
+    {
+     "id": "konzept-1",
+     "label": "Konzept 1",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. Ein Logistiklager lagert hochwertige Elektronik und arbeitet auch nachts mit wechselnden Fahrern und Subunternehmern. In den letzten Wochen verschwanden Waren aus einem abgeschlossenen Bereich und ein Tor stand zweimal offen. Die Geschäftsführung wünscht weniger Diebstahl und eine klare Zutrittsregelung ohne lange Wartezeiten für berechtigte Fahrer.",
+     "sf": "انبار لجستیکی با کالای باارزش، سرقت و درِ باز؛ هدف کاهش سرقت و کنترل ورود بدون تأخیر زیاد برای رانندگان مجاز است.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "یک انبار لجستیکی لوازم الکترونیکی باارزش نگهداری می‌کند و شب‌ها نیز با رانندگان و پیمانکاران فرعیِ در حال تغییر کار می‌کند.",
+      "در هفته‌های گذشته کالاهایی از یک محدودهٔ قفل‌شده ناپدید شدند و یک دروازه دو بار باز ماند.",
+      "مدیریت خواهان سرقت کمتر و یک مقررات ورود روشن بدون زمان انتظار طولانی برای رانندگان مجاز است."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist der Schutz von Waren und Personen vor Diebstahl und unbefugtem Zutritt. Ein Zaun mit geschlossenen Toren und guter Beleuchtung erschwert den unbefugten Zutritt. Nur berechtigte Personen erhalten einen persönlichen Ausweis und Zutritt zu ihrem Arbeitsbereich. Kameras und eine Alarmanlage überwachen Tore und den Bereich mit hochwertigen Waren. Die Sicherheitskraft kontrolliert Fahrer und Lieferscheine und meldet Auffälligkeiten sofort an die Schichtleitung. Alle Kontrollen und Vorfälle werden dokumentiert und jede Woche ausgewertet.",
+     "simpleFa": [
+      "هدف حفاظت، محافظت از کالاها و افراد در برابر سرقت و ورود غیرمجاز است.",
+      "یک حصار با دروازه‌های بسته و روشنایی خوب، ورود غیرمجاز را دشوار می‌کند.",
+      "فقط افراد مجاز یک کارت شناسایی شخصی و اجازهٔ ورود به محدودهٔ کاری خود را دریافت می‌کنند.",
+      "دوربین‌ها و یک سیستم هشدار، دروازه‌ها و محدودهٔ کالاهای باارزش را زیر نظر می‌گیرند.",
+      "نیروی امنیت رانندگان و بارنامه‌ها را کنترل می‌کند و موارد غیرعادی را فوراً به سرپرست شیفت گزارش می‌دهد.",
+      "همهٔ کنترل‌ها و حوادث ثبت و هر هفته ارزیابی می‌شوند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken mit der Geschäftsführung festgelegt und die wertvollsten Waren und die kritischen Zeiten werden besonders geschützt. Baulich trennen Zaun und stabile Tore und ein separater Fahrerbereich die Verkehrsflächen von den Lagerbereichen. Technisch sichern persönliche Zutrittskarten und Kameras und Bewegungsmelder und eine Einbruchmeldeanlage die Zugänge und den Hochwertbereich. Organisatorisch gilt das Vier-Augen-Prinzip bei der Ausgabe hochwertiger Waren und jede Entnahme wird mit Auftrag und Lieferschein abgeglichen. Personell kontrolliert eine geschulte Sicherheitskraft Ausweise und Fahrzeuge und begleitet Besucher und Subunternehmer im Lager. Schlüssel und Zutrittskarten werden nur gegen Unterschrift ausgegeben und verlorene Karten werden sofort gesperrt. Bei einem Alarm prüft die Sicherheitskraft zuerst die Lage aus sicherer Entfernung und informiert Schichtleitung und bei Straftaten die Polizei. Schichtübergaben und Toröffnungen und Kontrollen werden lückenlos dokumentiert und Auffälligkeiten werden ohne Verzögerung gemeldet. Die Leitung kontrolliert Protokolle und Kamerabilder stichprobenartig und passt das Konzept nach jedem Vorfall an.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌ها با مدیریت تعیین می‌شوند و باارزش‌ترین کالاها و زمان‌های حساس به‌طور ویژه محافظت می‌شوند.",
+      "از نظر ساختمانی، حصار و دروازه‌های محکم و یک محدودهٔ جداگانه برای رانندگان، سطح‌های تردد را از محدوده‌های انبار جدا می‌کنند.",
+      "از نظر فنی، کارت‌های ورود شخصی و دوربین‌ها و حسگرهای حرکتی و یک سیستم اعلام سرقت، ورودی‌ها و محدودهٔ کالاهای باارزش را ایمن می‌کنند.",
+      "از نظر سازمانی، هنگام تحویل کالاهای باارزش اصل چهار چشم اجرا می‌شود و هر برداشت با سفارش و بارنامه تطبیق داده می‌شود.",
+      "از نظر پرسنلی، یک نیروی امنیت آموزش‌دیده کارت‌های شناسایی و خودروها را کنترل می‌کند و بازدیدکنندگان و پیمانکاران فرعی را در انبار همراهی می‌کند.",
+      "کلیدها و کارت‌های ورود فقط در برابر امضا تحویل داده می‌شوند و کارت‌های گمشده فوراً مسدود می‌شوند.",
+      "هنگام هشدار، نیروی امنیت ابتدا وضعیت را از فاصلهٔ امن بررسی می‌کند و سرپرست شیفت و در صورت جرم، پلیس را خبر می‌کند.",
+      "تحویل شیفت‌ها و بازشدن دروازه‌ها و کنترل‌ها بدون وقفه ثبت می‌شوند و موارد غیرعادی بدون تأخیر گزارش می‌شوند.",
+      "مدیریت صورت‌جلسه‌ها و تصاویر دوربین را به‌صورت نمونه‌ای کنترل می‌کند و مفهوم را پس از هر حادثه تنظیم می‌کند."
+     ],
+     "mf": "حفاظت از کالا و افراد با حصار و در، کارت ورود شخصی، دوربین و هشدار، اصل چهار چشم، کنترل راننده و بارنامه، ثبت کامل و بازبینی منظم.",
+     "trap": "Eine Kamera allein verhindert keinen Diebstahl und ersetzt keine Kontrolle der Zutrittsberechtigung. Mitarbeiter dürfen nicht ohne konkreten Verdacht und ohne klare Regel wie Verdächtige behandelt werden.",
+     "trapFa": [
+      "یک دوربین به‌تنهایی از هیچ سرقتی جلوگیری نمی‌کند و جایگزین کنترل اجازهٔ ورود نمی‌شود.",
+      "با کارکنان نباید بدون ظن مشخص و بدون قاعدهٔ روشن مانند مظنون‌ها رفتار شود."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "diebstahl",
+      "zutritt",
+      "zaun|tor",
+      "kamera",
+      "alarmanlage|einbruchmeldeanlage",
+      "ausweis|zutrittskarte",
+      "lieferschein|kontrolle",
+      "dokumentiert|dokumentation",
+      "polizei|schichtleitung"
+     ],
+     "terms": [
+      [
+       "Schutzziel",
+       "هدف حفاظتی"
+      ],
+      [
+       "Zutrittsregelung",
+       "مقررات ورود"
+      ],
+      [
+       "Hochwertbereich",
+       "بخش کالاهای باارزش"
+      ],
+      [
+       "Vier-Augen-Prinzip",
+       "اصل کنترل توسط دو نفر"
+      ],
+      [
+       "Einbruchmeldeanlage",
+       "سامانه اعلام سرقت/ورود غیرمجاز"
+      ],
+      [
+       "Lieferschein",
+       "برگه تحویل کالا"
+      ],
+      [
+       "Schichtleitung",
+       "سرپرست شیفت"
+      ],
+      [
+       "Subunternehmer",
+       "پیمانکار فرعی"
+      ],
+      [
+       "Dokumentation",
+       "ثبت و مستندسازی"
+      ],
+      [
+       "unbefugter Zutritt",
+       "ورود غیرمجاز"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-2",
+     "label": "Konzept 2",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. Ein Stadtfest erwartet 500 Besucher auf einem eingezäunten Platz mit Bühne und Verkaufsständen. Am Eingang kann es zu Gedränge kommen und alkoholisierte Besucher haben bei früheren Veranstaltungen gestört. Die Veranstaltungsleitung braucht ein Konzept für Einlass und Notausgänge und den Schutz von Besuchern und Personal.",
+     "sf": "جشن شهری با ۵۰۰ بازدیدکننده، ازدحام در ورودی و مزاحمت افراد مست؛ مفهوم باید ورود، خروجی‌های اضطراری و حفاظت از مردم و کارکنان را پوشش دهد.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "یک جشن شهری انتظار ۵۰۰ بازدیدکننده را در یک میدان حصارکشی‌شده با صحنه و غرفه‌های فروش دارد.",
+      "در ورودی ممکن است ازدحام ایجاد شود و بازدیدکنندگان مست در مراسم‌های قبلی مزاحمت ایجاد کرده‌اند.",
+      "مدیریت مراسم به مفهومی برای ورود و خروجی‌های اضطراری و حفاظت از بازدیدکنندگان و کارکنان نیاز دارد."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist die Sicherheit der 500 Besucher und des Personals während der ganzen Veranstaltung. Absperrungen und klare Wege trennen Eingang und Ausgang und Bühnenbereich voneinander. Die Sicherheitskräfte zählen die Besucher am Eingang und stoppen den Einlass bei Erreichen der Höchstzahl. Taschen werden nur nach einer klaren Regel und mit Einverständnis der Besucher kontrolliert. Fluchtwege und Notausgänge bleiben frei und werden regelmäßig kontrolliert. Vorfälle und Entscheidungen werden dokumentiert und der Einsatzleitung sofort gemeldet.",
+     "simpleFa": [
+      "هدف حفاظت، امنیت ۵۰۰ بازدیدکننده و کارکنان در تمام مدت مراسم است.",
+      "موانع و مسیرهای روشن، ورودی و خروجی و محدودهٔ صحنه را از یکدیگر جدا می‌کنند.",
+      "نیروهای امنیت بازدیدکنندگان را در ورودی می‌شمارند و هنگام رسیدن به حداکثر تعداد، ورود را متوقف می‌کنند.",
+      "کیف‌ها فقط طبق یک قاعدهٔ روشن و با رضایت بازدیدکنندگان کنترل می‌شوند.",
+      "مسیرهای فرار و خروجی‌های اضطراری آزاد می‌مانند و به‌طور منظم کنترل می‌شوند.",
+      "حوادث و تصمیم‌ها ثبت و فوراً به رئیس عملیات گزارش می‌شوند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken wie Gedränge und Alkohol und schlechtes Wetter mit der Veranstaltungsleitung bewertet. Baulich schaffen Absperrungen und getrennte Ein- und Ausgänge und ein freier Bühnenbereich eine klare Besucherführung. Technisch unterstützen Funkgeräte und Lautsprecher und Beleuchtung und Kameras an kritischen Punkten die schnelle Verständigung. Organisatorisch werden Höchstzahl und Einlassstopp und Evakuierung und die Zusammenarbeit mit Polizei und Rettungsdienst vorher festgelegt. Personell stehen geschulte Sicherheitskräfte an Eingang und Bühne und Notausgängen und bleiben für Besucher gut erkennbar. Bei Gedränge öffnen die Sicherheitskräfte zusätzliche Ausgänge und leiten Besucher ruhig und ohne Drängeln weiter. Alkoholisierte oder aggressive Personen werden früh und deeskalierend angesprochen und bei Gefahr der Einsatzleitung gemeldet. Fluchtwege und Notausgänge und Absperrungen werden vor Beginn und während der Veranstaltung regelmäßig kontrolliert. Alle Vorfälle und Maßnahmen werden dokumentiert und nach der Veranstaltung mit der Leitung ausgewertet.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌هایی مانند ازدحام و الکل و هوای بد با مدیریت مراسم ارزیابی می‌شوند.",
+      "از نظر ساختمانی، موانع و ورودی‌ها و خروجی‌های جدا و یک محدودهٔ آزاد صحنه، هدایت روشن بازدیدکنندگان را ایجاد می‌کنند.",
+      "از نظر فنی، بی‌سیم‌ها و بلندگوها و روشنایی و دوربین‌ها در نقاط حساس از ارتباط سریع پشتیبانی می‌کنند.",
+      "از نظر سازمانی، حداکثر تعداد و توقف ورود و تخلیه و همکاری با پلیس و خدمات نجات از قبل تعیین می‌شوند.",
+      "از نظر پرسنلی، نیروهای امنیت آموزش‌دیده در ورودی و صحنه و خروجی‌های اضطراری می‌ایستند و برای بازدیدکنندگان به‌خوبی قابل تشخیص می‌مانند.",
+      "هنگام ازدحام، نیروهای امنیت خروجی‌های اضافی را باز می‌کنند و بازدیدکنندگان را آرام و بدون هل‌دادن هدایت می‌کنند.",
+      "با افراد مست یا پرخاشگر زود و با کاهش تنش صحبت می‌شود و در صورت خطر به رئیس عملیات گزارش داده می‌شوند.",
+      "مسیرهای فرار و خروجی‌های اضطراری و موانع پیش از شروع و در طول مراسم به‌طور منظم کنترل می‌شوند.",
+      "همهٔ حوادث و اقدامات ثبت و پس از مراسم با مدیریت ارزیابی می‌شوند."
+     ],
+     "mf": "حفاظت از ۵۰۰ بازدیدکننده با مانع و مسیرهای جدا، شمارش و توقف ورود، بی‌سیم و بلندگو، خروجی اضطراری آزاد، کاهش تنش و ثبت حوادث.",
+     "trap": "Einlasskontrollen dürfen keine Fluchtwege blockieren und Notausgänge dürfen niemals abgeschlossen werden. Sicherheitskräfte dürfen Besucher nicht willkürlich auswählen oder ohne Grund grob anfassen.",
+     "trapFa": [
+      "کنترل‌های ورود نباید هیچ مسیر فراری را مسدود کنند و خروجی‌های اضطراری هرگز نباید قفل شوند.",
+      "نیروهای امنیت نباید بازدیدکنندگان را خودسرانه انتخاب کنند یا بدون دلیل با خشونت به آن‌ها دست بزنند."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "500|besucher",
+      "absperrung",
+      "eingang|einlass",
+      "notausgang|fluchtweg",
+      "hoechstzahl|einlassstopp",
+      "funkgeraet|lautsprecher",
+      "einsatzleitung|veranstaltungsleitung",
+      "dokumentiert|dokumentation",
+      "evakuierung|rettungsdienst"
+     ],
+     "terms": [
+      [
+       "Besucherführung",
+       "هدایت بازدیدکنندگان"
+      ],
+      [
+       "Höchstzahl",
+       "حداکثر تعداد"
+      ],
+      [
+       "Einlassstopp",
+       "توقف ورود"
+      ],
+      [
+       "Absperrung",
+       "مانع / حصار جداکننده"
+      ],
+      [
+       "Fluchtweg",
+       "مسیر فرار / خروج"
+      ],
+      [
+       "Notausgang",
+       "خروج اضطراری"
+      ],
+      [
+       "Evakuierung",
+       "تخلیه محل"
+      ],
+      [
+       "Deeskalation",
+       "تنش‌زدایی"
+      ],
+      [
+       "Einsatzleitung",
+       "مدیریت عملیات"
+      ],
+      [
+       "Rettungsdienst",
+       "خدمات امداد و نجات"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-3",
+     "label": "Konzept 3",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. In einer Flüchtlingsunterkunft leben Familien und alleinreisende Personen mit unterschiedlichen Sprachen und Bedürfnissen. Nachts kam es zu Streit und fremde Personen betraten das Gelände ohne Anmeldung. Die Leitung wünscht mehr Sicherheit und zugleich Respekt und Privatsphäre und Vertrauen der Bewohner.",
+     "sf": "اقامتگاه پناهجویان با خانواده‌ها و زبان‌های مختلف، درگیری شبانه و ورود افراد غریبه؛ امنیت باید با احترام، حریم خصوصی و اعتماد همراه باشد.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "در یک اقامتگاه پناهجویان، خانواده‌ها و افراد تنها با زبان‌ها و نیازهای متفاوت زندگی می‌کنند.",
+      "شب‌ها درگیری رخ داد و افراد غریبه بدون ثبت‌نام وارد محوطه شدند.",
+      "مدیریت خواهان امنیت بیشتر و هم‌زمان احترام و حریم خصوصی و اعتماد ساکنان است."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist der Schutz der Bewohner und des Personals ohne Angst und ohne Diskriminierung. Ein klarer Eingang mit Anmeldung verhindert unbefugten Zutritt und schützt die Privatsphäre. Gute Beleuchtung und abschließbare Zimmer erhöhen die Sicherheit besonders in der Nacht. Sicherheitskräfte sprechen ruhig und respektvoll und nutzen bei Bedarf Sprachmittler oder Dolmetscher. Bei Streit trennen die Sicherheitskräfte die Personen und schützen Kinder und besonders gefährdete Bewohner zuerst. Vorfälle werden sachlich dokumentiert und der Leitung und bei Straftaten der Polizei gemeldet.",
+     "simpleFa": [
+      "هدف حفاظت، محافظت از ساکنان و کارکنان بدون ترس و بدون تبعیض است.",
+      "یک ورودی روشن با ثبت‌نام از ورود غیرمجاز جلوگیری می‌کند و از حریم خصوصی محافظت می‌کند.",
+      "روشنایی خوب و اتاق‌های قفل‌شونده امنیت را به‌ویژه در شب افزایش می‌دهند.",
+      "نیروهای امنیت آرام و محترمانه صحبت می‌کنند و در صورت نیاز از میانجی زبانی یا مترجم استفاده می‌کنند.",
+      "هنگام درگیری، نیروهای امنیت افراد را جدا می‌کنند و ابتدا از کودکان و ساکنان به‌ویژه در معرض خطر محافظت می‌کنند.",
+      "حوادث به‌صورت دقیق و بی‌طرفانه ثبت و به مدیریت و در صورت جرم به پلیس گزارش می‌شوند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken gemeinsam mit Leitung und Bewohnervertretung besprochen und die Würde aller Bewohner wird ausdrücklich geschützt. Baulich schaffen ein kontrollierter Eingang und abschließbare Zimmer und getrennte Sanitärbereiche Sicherheit und Privatsphäre. Technisch verbessern Beleuchtung und Notrufknöpfe und eine Gegensprechanlage am Eingang die schnelle Hilfe in der Nacht. Organisatorisch regeln Anmeldung und Besucherzeiten und eine klare Hausordnung den Zutritt und das Zusammenleben. Personell arbeiten geschulte Sicherheitskräfte respektvoll und deeskalierend und sie kennen Ansprechpartner für Frauen und Kinder. Informationen zu Regeln und Hilfe werden in wichtigen Sprachen und mit einfachen Bildern erklärt. Bei Streit sichern die Kräfte zuerst Kinder und gefährdete Personen und sie vermeiden unnötige Gewalt und öffentliche Bloßstellung. Beschwerden und Vorfälle werden vertraulich dokumentiert und die Leitung kontrolliert die Einhaltung der Regeln regelmäßig. Das Konzept wird mit Rückmeldungen der Bewohner überprüft und bei neuen Risiken angepasst.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌ها مشترکاً با مدیریت و نمایندگی ساکنان بررسی می‌شوند و کرامت همهٔ ساکنان به‌صراحت محافظت می‌شود.",
+      "از نظر ساختمانی، یک ورودی کنترل‌شده و اتاق‌های قفل‌شونده و بخش‌های بهداشتی جدا، امنیت و حریم خصوصی ایجاد می‌کنند.",
+      "از نظر فنی، روشنایی و دکمه‌های تماس اضطراری و یک آیفون در ورودی، کمک سریع در شب را بهبود می‌دهند.",
+      "از نظر سازمانی، ثبت‌نام و ساعت‌های ملاقات و یک مقررات داخلی روشن، ورود و زندگی مشترک را تنظیم می‌کنند.",
+      "از نظر پرسنلی، نیروهای امنیت آموزش‌دیده محترمانه و با کاهش تنش کار می‌کنند و افراد تماس برای زنان و کودکان را می‌شناسند.",
+      "اطلاعات دربارهٔ قوانین و کمک به زبان‌های مهم و با تصاویر ساده توضیح داده می‌شوند.",
+      "هنگام درگیری، نیروها ابتدا کودکان و افراد در معرض خطر را ایمن می‌کنند و از خشونت غیرضروری و رسوایی عمومی دوری می‌کنند.",
+      "شکایت‌ها و حوادث به‌صورت محرمانه ثبت می‌شوند و مدیریت رعایت قوانین را به‌طور منظم کنترل می‌کند.",
+      "مفهوم با بازخوردهای ساکنان بررسی و هنگام ریسک‌های جدید تنظیم می‌شود."
+     ],
+     "mf": "حفاظت محترمانه از ساکنان با ورودی کنترل‌شده، اتاق قفل‌شونده، روشنایی و دکمهٔ اضطراری، مترجم، کاهش تنش، ثبت محرمانه و بازخورد ساکنان.",
+     "trap": "Die Würde der Bewohner nach § 1 GG und ihre Privatsphäre bleiben auch bei Kontrollen geschützt. Herkunft oder Sprache allein ist kein Verdachtsgrund und darf keine unterschiedliche Behandlung begründen.",
+     "trapFa": [
+      "کرامت ساکنان طبق مادهٔ ۱ قانون اساسی و حریم خصوصی آن‌ها حتی هنگام کنترل‌ها محافظت‌شده می‌ماند.",
+      "منشأ یا زبان به‌تنهایی دلیل ظن نیست و نباید رفتار متفاوت را توجیه کند."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "bewohner",
+      "privatsphaere",
+      "wuerde|respekt",
+      "eingang|anmeldung",
+      "beleuchtung|notruf|gegensprechanlage",
+      "abschliessbar|zimmer",
+      "sprachmittler|dolmetscher|sprachen",
+      "deeskalierend|ruhig",
+      "dokumentiert|dokumentation"
+     ],
+     "terms": [
+      [
+       "Privatsphäre",
+       "حریم خصوصی"
+      ],
+      [
+       "Würde",
+       "کرامت انسانی"
+      ],
+      [
+       "Bewohnervertretung",
+       "نمایندگی ساکنان"
+      ],
+      [
+       "Hausordnung",
+       "مقررات داخلی محل"
+      ],
+      [
+       "Sprachmittler",
+       "میانجی زبانی/مترجم"
+      ],
+      [
+       "Notrufknopf",
+       "دکمه تماس اضطراری"
+      ],
+      [
+       "Gegensprechanlage",
+       "آیفون/سامانه گفت‌وگوی داخلی"
+      ],
+      [
+       "Diskriminierung",
+       "تبعیض"
+      ],
+      [
+       "Deeskalation",
+       "تنش‌زدایی"
+      ],
+      [
+       "Vertraulichkeit",
+       "محرمانگی"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-4",
+     "label": "Konzept 4",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. Ein Einzelhandelsgeschäft in einer Einkaufsstraße verkauft hochwertige Kleidung und kleine Elektronik. Es kam wiederholt zu Ladendiebstählen und Mitarbeiter fürchten einen Überfall an der Kasse. Die Geschäftsleitung wünscht weniger Verluste und einen sicheren Ablauf für Kunden und Personal.",
+     "sf": "فروشگاه خرده‌فروشی با کالای باارزش، دزدی‌های مکرر از مغازه و ترس کارکنان از سرقت مسلحانه در صندوق؛ هدف کاهش خسارت و امنیت مشتری و کارکنان است.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "یک فروشگاه خرده‌فروشی در یک خیابان خرید، لباس باارزش و لوازم الکترونیکی کوچک می‌فروشد.",
+      "بارها دزدی از مغازه رخ داده است و کارکنان از یک سرقت در صندوق می‌ترسند.",
+      "مدیریت فروشگاه خواهان خسارت کمتر و یک روند امن برای مشتریان و کارکنان است."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist der Schutz von Kunden und Personal und Waren vor Diebstahl und Überfall. Hochwertige Waren stehen sichtbar und gesichert in der Nähe der Kasse oder in Vitrinen. Kameras und Warensicherung und gute Beleuchtung erschweren Diebstahl und helfen bei der Aufklärung. Mitarbeiter begrüßen Kunden aufmerksam und melden verdächtiges Verhalten ruhig an die Leitung. Bei einem Überfall bleibt das Personal ruhig und gibt Geld oder Waren ohne Widerstand heraus. Nach einem Vorfall werden Polizei und Leitung informiert und alle Beobachtungen dokumentiert.",
+     "simpleFa": [
+      "هدف حفاظت، محافظت از مشتریان و کارکنان و کالاها در برابر دزدی و سرقت است.",
+      "کالاهای باارزش به‌صورت قابل مشاهده و ایمن در نزدیکی صندوق یا در ویترین‌ها قرار دارند.",
+      "دوربین‌ها و حفاظت کالا و روشنایی خوب دزدی را دشوار می‌کنند و به روشن‌شدن موضوع کمک می‌کنند.",
+      "کارکنان با توجه به مشتریان خوشامد می‌گویند و رفتار مشکوک را آرام به مدیریت گزارش می‌دهند.",
+      "هنگام سرقت، کارکنان آرام می‌مانند و پول یا کالا را بدون مقاومت تحویل می‌دهند.",
+      "پس از یک حادثه، پلیس و مدیریت خبر می‌شوند و همهٔ مشاهده‌ها ثبت می‌شوند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken wie Ladendiebstahl und Überfall und Fluchtwege der Täter mit der Geschäftsleitung bewertet. Baulich bleiben Eingänge und Kassenbereich übersichtlich und hochwertige Waren werden in abschließbaren Vitrinen präsentiert. Technisch sichern Warensicherungsetiketten und Kameras und ein stiller Alarm an der Kasse Waren und Personal. Organisatorisch werden Kassenöffnung und Geldtransport und Öffnung und Schließung des Geschäfts klar geregelt. Personell sind geschulte Mitarbeiter aufmerksam und freundlich und sie beobachten verdächtiges Verhalten ohne Kunden zu beschuldigen. Bei einem konkreten Diebstahlverdacht informiert das Personal Leitung oder Sicherheitskraft und beobachtet die Person aus sicherer Entfernung. Bei einem Überfall gilt Eigenschutz vor Sachwerten und niemand leistet Widerstand oder verfolgt den Täter. Nach der Tat werden Polizei gerufen und Zeugen betreut und Videoaufzeichnungen für die Polizei gesichert. Vorfälle und Verluste werden dokumentiert und die Leitung kontrolliert regelmäßig die Wirkung der Maßnahmen.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌هایی مانند دزدی از مغازه و سرقت و مسیرهای فرار مجرمان با مدیریت فروشگاه ارزیابی می‌شوند.",
+      "از نظر ساختمانی، ورودی‌ها و محدودهٔ صندوق قابل مشاهده می‌مانند و کالاهای باارزش در ویترین‌های قفل‌شونده عرضه می‌شوند.",
+      "از نظر فنی، برچسب‌های حفاظت کالا و دوربین‌ها و یک هشدار بی‌صدا در صندوق، کالاها و کارکنان را ایمن می‌کنند.",
+      "از نظر سازمانی، بازکردن صندوق و حمل پول و بازکردن و بستن فروشگاه به‌روشنی تنظیم می‌شوند.",
+      "از نظر پرسنلی، کارکنان آموزش‌دیده هوشیار و دوستانه هستند و رفتار مشکوک را بدون متهم‌کردن مشتریان مشاهده می‌کنند.",
+      "هنگام ظن مشخص به دزدی، کارکنان مدیریت یا نیروی امنیت را خبر می‌کنند و فرد را از فاصلهٔ امن مشاهده می‌کنند.",
+      "هنگام سرقت، حفاظت از خود بر ارزش‌های مادی مقدم است و هیچ‌کس مقاومت نمی‌کند یا مجرم را تعقیب نمی‌کند.",
+      "پس از جرم، پلیس صدا زده می‌شود و از شاهدان مراقبت می‌شود و ضبط‌های ویدیویی برای پلیس حفظ می‌شوند.",
+      "حوادث و خسارت‌ها ثبت می‌شوند و مدیریت اثر اقدامات را به‌طور منظم کنترل می‌کند."
+     ],
+     "mf": "حفاظت از افراد و کالا با ویترین قفل‌شونده، برچسب ضدسرقت و دوربین، هشدار بی‌صدا، توجه محترمانه، عدم مقاومت هنگام سرقت، پلیس و ثبت.",
+     "trap": "Bei einem Überfall sind Geld und Waren weniger wichtig als Leben und Gesundheit. Eine Festnahme nach § 127 StPO kommt nur bei einer frischen Straftat und nur ohne unverhältnismäßige Gefahr in Betracht.",
+     "trapFa": [
+      "هنگام سرقت، پول و کالا کمتر از زندگی و سلامتی اهمیت دارند.",
+      "بازداشت طبق مادهٔ ۱۲۷ قانون آیین دادرسی کیفری فقط در یک جرم تازه رخ‌داده و فقط بدون خطر نامتناسب مطرح است."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "ladendiebstahl|diebstahl",
+      "ueberfall",
+      "vitrine|hochwertige",
+      "kamera|warensicherung",
+      "stiller alarm|alarm",
+      "eigenschutz|widerstand",
+      "polizei",
+      "dokumentiert|dokumentation",
+      "kasse|geldtransport"
+     ],
+     "terms": [
+      [
+       "Ladendiebstahl",
+       "سرقت از فروشگاه"
+      ],
+      [
+       "Überfallprävention",
+       "پیشگیری از حمله/سرقت مسلحانه"
+      ],
+      [
+       "Warensicherung",
+       "حفاظت از کالا"
+      ],
+      [
+       "Vitrine",
+       "ویترین"
+      ],
+      [
+       "stiller Alarm",
+       "هشدار بی‌صدا"
+      ],
+      [
+       "Eigenschutz",
+       "حفاظت از خود"
+      ],
+      [
+       "Geldtransport",
+       "حمل پول"
+      ],
+      [
+       "Zeugen",
+       "شاهدان"
+      ],
+      [
+       "Videoaufzeichnung",
+       "ضبط ویدئویی"
+      ],
+      [
+       "Verhältnismäßigkeit",
+       "تناسب اقدام"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-5",
+     "label": "Konzept 5",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. Die Notaufnahme eines Krankenhauses ist Tag und Nacht geöffnet und viele Patienten kommen mit Angehörigen. Wartezeiten führen zu Streit und alkoholisierte oder aggressive Personen gefährden Patienten und Personal. Die Krankenhausleitung braucht ein Konzept für Zutritt und Deeskalation und den Schutz der Privatsphäre.",
+     "sf": "اورژانس بیمارستان شبانه‌روزی با انتظار طولانی، درگیری و افراد پرخاشگر؛ مفهوم باید ورود، کاهش تنش و حریم خصوصی بیماران را پوشش دهد.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "اورژانس یک بیمارستان روز و شب باز است و بسیاری از بیماران با بستگان می‌آیند.",
+      "زمان‌های انتظار به درگیری منجر می‌شوند و افراد مست یا پرخاشگر بیماران و کارکنان را به خطر می‌اندازند.",
+      "مدیریت بیمارستان به مفهومی برای ورود و کاهش تنش و حفاظت از حریم خصوصی نیاز دارد."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist der Schutz von Patienten und Personal und Besuchern in der Notaufnahme. Ein klarer Eingang und eine Anmeldung trennen Wartebereich und Behandlungsbereich. Sicherheitskräfte stehen sichtbar am Eingang und sprechen aggressive Personen ruhig und deeskalierend an. Behandlungsräume bleiben nur für Patienten und berechtigtes Personal zugänglich. Bei Gefahr informieren die Sicherheitskräfte sofort Leitung und Polizei und schützen zuerst gefährdete Personen. Vorfälle werden sachlich dokumentiert und medizinische Informationen bleiben vertraulich.",
+     "simpleFa": [
+      "هدف حفاظت، محافظت از بیماران و کارکنان و بازدیدکنندگان در اورژانس است.",
+      "یک ورودی روشن و یک ثبت‌نام، محدودهٔ انتظار و محدودهٔ درمان را جدا می‌کنند.",
+      "نیروهای امنیت به‌صورت قابل مشاهده در ورودی می‌ایستند و با افراد پرخاشگر آرام و با کاهش تنش صحبت می‌کنند.",
+      "اتاق‌های درمان فقط برای بیماران و کارکنان مجاز قابل دسترس می‌مانند.",
+      "هنگام خطر، نیروهای امنیت فوراً مدیریت و پلیس را خبر می‌کنند و ابتدا از افراد در معرض خطر محافظت می‌کنند.",
+      "حوادث به‌صورت دقیق و بی‌طرفانه ثبت می‌شوند و اطلاعات پزشکی محرمانه می‌مانند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken wie Aggression und unbefugter Zutritt und lange Wartezeiten mit der Krankenhausleitung bewertet. Baulich trennen ein kontrollierter Eingang und abschließbare Türen Wartebereich und Behandlungsbereich und Rückzugsräume für Personal. Technisch unterstützen Gegensprechanlage und Notrufknöpfe und Kameras nur in öffentlichen Bereichen die schnelle Alarmierung. Organisatorisch regeln Anmeldung und Besucherregeln und klare Zuständigkeiten den Zutritt und die Information wartender Angehöriger. Personell arbeiten geschulte Sicherheitskräfte eng mit Pflegepersonal und Ärzten zusammen und bleiben ruhig und deeskalierend. Bei Aggression schaffen die Kräfte Abstand und schützen Patienten und Personal und fordern früh Unterstützung an. Medizinische Daten und Gespräche werden nicht von Sicherheitskräften weitergegeben und die Privatsphäre der Patienten bleibt geschützt. Bei Straftaten oder akuter Gefahr werden Polizei und Krankenhausleitung sofort informiert und Beweise werden gesichert. Vorfälle und Maßnahmen werden dokumentiert und die Leitung kontrolliert regelmäßig Zutritt und Alarmwege und Schulungsbedarf.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌هایی مانند پرخاشگری و ورود غیرمجاز و زمان‌های انتظار طولانی با مدیریت بیمارستان ارزیابی می‌شوند.",
+      "از نظر ساختمانی، یک ورودی کنترل‌شده و درهای قفل‌شونده، محدودهٔ انتظار و محدودهٔ درمان و اتاق‌های عقب‌نشینی برای کارکنان را جدا می‌کنند.",
+      "از نظر فنی، آیفون و دکمه‌های تماس اضطراری و دوربین‌ها فقط در محدوده‌های عمومی از هشدار سریع پشتیبانی می‌کنند.",
+      "از نظر سازمانی، ثبت‌نام و قوانین بازدیدکنندگان و مسئولیت‌های روشن، ورود و اطلاع‌رسانی به بستگان منتظر را تنظیم می‌کنند.",
+      "از نظر پرسنلی، نیروهای امنیت آموزش‌دیده نزدیک با کارکنان پرستاری و پزشکان همکاری می‌کنند و آرام و با کاهش تنش می‌مانند.",
+      "هنگام پرخاشگری، نیروها فاصله ایجاد می‌کنند و از بیماران و کارکنان محافظت می‌کنند و زود کمک می‌خواهند.",
+      "داده‌ها و گفتگوهای پزشکی توسط نیروهای امنیت منتقل نمی‌شوند و حریم خصوصی بیماران محافظت‌شده می‌ماند.",
+      "هنگام جرم یا خطر فوری، پلیس و مدیریت بیمارستان فوراً خبر می‌شوند و مدارک حفظ می‌شوند.",
+      "حوادث و اقدامات ثبت می‌شوند و مدیریت ورود و مسیرهای هشدار و نیاز آموزشی را به‌طور منظم کنترل می‌کند."
+     ],
+     "mf": "حفاظت از بیماران و کارکنان با ورودی و ثبت‌نام روشن، جداسازی سالن انتظار و درمان، دکمهٔ اضطراری، کاهش تنش، محرمانگی داده‌ها و ثبت حوادث.",
+     "trap": "Sicherheitskräfte dürfen keine medizinischen Entscheidungen treffen und keine Patientendaten an Angehörige oder Fremde weitergeben. Kameras gehören nicht in Behandlungsräume und dürfen die Privatsphäre der Patienten nicht verletzen.",
+     "trapFa": [
+      "نیروهای امنیت نباید تصمیم‌های پزشکی بگیرند و نباید داده‌های بیماران را به بستگان یا افراد غریبه منتقل کنند.",
+      "دوربین‌ها به اتاق‌های درمان تعلق ندارند و نباید حریم خصوصی بیماران را نقض کنند."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "notaufnahme|patienten",
+      "eingang|anmeldung",
+      "behandlungsbereich|wartebereich",
+      "deeskalierend|ruhig",
+      "notruf|gegensprechanlage",
+      "privatsphaere|patientendaten",
+      "polizei|krankenhausleitung",
+      "dokumentiert|dokumentation",
+      "kamera"
+     ],
+     "terms": [
+      [
+       "Notaufnahme",
+       "اورژانس بیمارستان"
+      ],
+      [
+       "Wartebereich",
+       "بخش انتظار"
+      ],
+      [
+       "Behandlungsbereich",
+       "بخش درمان"
+      ],
+      [
+       "Deeskalation",
+       "تنش‌زدایی"
+      ],
+      [
+       "Privatsphäre",
+       "حریم خصوصی"
+      ],
+      [
+       "Patientendaten",
+       "داده‌های بیمار"
+      ],
+      [
+       "Notrufknopf",
+       "دکمه تماس اضطراری"
+      ],
+      [
+       "Gegensprechanlage",
+       "آیفون/سامانه گفت‌وگوی داخلی"
+      ],
+      [
+       "Rückzugsraum",
+       "فضای امن/اتاق عقب‌نشینی"
+      ],
+      [
+       "Alarmierung",
+       "خبرکردن نیروهای امدادی"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-6",
+     "label": "Konzept 6",
+     "points": 20,
+     "sd": "Diese selbst erstellte Übungsaufgabe im Stil des Prüfungsbereichs Konzepte für Schutz und Sicherheit ist keine offizielle IHK-Aufgabe und entspricht dem Prüfungsbereich mit 90 Minuten und 30 Prozent der schriftlichen Prüfung. Ein Bürogebäude hat mehrere Firmen und einen gemeinsamen Empfang und eine Tiefgarage. Fremde Personen gelangten in Büros und ein Feueralarm zeigte blockierte Fluchtwege. Die Hausverwaltung wünscht klare Zutrittsregeln und besseren Brandschutz und Schutz der Daten.",
+     "sf": "ساختمان اداری چندشرکتی با پذیرش مشترک و پارکینگ زیرزمینی، ورود افراد غریبه و مسیر فرار مسدود هنگام هشدار آتش؛ هدف ورود روشن، حفاظت آتش و داده است.",
+     "sdFa": [
+      "این تکلیف تمرینیِ خودساخته به سبک بخش امتحانیِ مفاهیم حفاظت و امنیت است، تکلیف رسمی IHK نیست و با بخش امتحانیِ ۹۰ دقیقه‌ای و ۳۰ درصدیِ امتحان کتبی مطابقت دارد.",
+      "یک ساختمان اداری چند شرکت و یک پذیرش مشترک و یک پارکینگ زیرزمینی دارد.",
+      "افراد غریبه وارد دفترها شدند و یک هشدار آتش مسیرهای فرار مسدود را نشان داد.",
+      "مدیریت ساختمان خواهان قوانین ورود روشن و حفاظت آتش بهتر و حفاظت از داده‌ها است."
+     ],
+     "td": "Erstellen Sie ein schriftliches Sicherheitskonzept für den beschriebenen Bereich. Nennen Sie Schutzziele und die wichtigsten Risiken und beschreiben Sie bauliche, technische, organisatorische und personelle Maßnahmen. Begründen Sie die Maßnahmen kurz und erklären Sie Dokumentation und Kontrolle.",
+     "tf": "یک مفهوم امنیتی کتبی با اهداف حفاظت، ریسک‌ها و اقدامات ساختمانی، فنی، سازمانی و پرسنلی بنویس و ثبت و کنترل را توضیح بده.",
+     "tdFa": [
+      "یک مفهوم امنیتی کتبی برای محدودهٔ توصیف‌شده تهیه کنید.",
+      "اهداف حفاظت و مهم‌ترین ریسک‌ها را نام ببرید و اقدامات ساختمانی، فنی، سازمانی و پرسنلی را توضیح دهید.",
+      "اقدامات را کوتاه توجیه کنید و ثبت و کنترل را توضیح دهید."
+     ],
+     "simple": "Das Schutzziel ist der Schutz von Personen und Daten und Eigentum im Bürogebäude. Besucher melden sich am Empfang an und erhalten einen Besucherausweis für einen begrenzten Bereich. Nur berechtigte Mitarbeiter öffnen Büros und Serverräume mit einer persönlichen Zutrittskarte. Fluchtwege und Notausgänge bleiben frei und werden regelmäßig kontrolliert. Rauchmelder und Feuerlöscher und ein klarer Alarmplan verbessern den Brandschutz. Zutritte und Vorfälle werden dokumentiert und verlorene Karten sofort gesperrt.",
+     "simpleFa": [
+      "هدف حفاظت، محافظت از افراد و داده‌ها و دارایی در ساختمان اداری است.",
+      "بازدیدکنندگان در پذیرش ثبت‌نام می‌کنند و یک کارت بازدیدکننده برای یک محدودهٔ محدود دریافت می‌کنند.",
+      "فقط کارکنان مجاز دفترها و اتاق‌های سرور را با یک کارت ورود شخصی باز می‌کنند.",
+      "مسیرهای فرار و خروجی‌های اضطراری آزاد می‌مانند و به‌طور منظم کنترل می‌شوند.",
+      "حسگرهای دود و کپسول‌های آتش‌نشانی و یک برنامهٔ هشدار روشن، حفاظت آتش را بهبود می‌دهند.",
+      "ورودها و حوادث ثبت می‌شوند و کارت‌های گمشده فوراً مسدود می‌شوند."
+     ],
+     "pro": "Zuerst werden Schutzziele und Risiken wie unbefugter Zutritt und Brand und Datenverlust mit Hausverwaltung und Firmen bewertet. Baulich trennen Empfang und abschließbare Büros und Brandschutztüren öffentliche Bereiche von sensiblen Arbeitsbereichen. Technisch sichern persönliche Zutrittskarten und Rauchmelder und Brandmeldeanlage und Kameras am Eingang Personen und Eigentum. Organisatorisch regeln Besucherregeln und Schlüsselverwaltung und ein Alarmplan Zuständigkeiten und Verhalten im Notfall. Personell kontrolliert der Empfang oder eine Sicherheitskraft Besucher und begleitet Handwerker in sensiblen Bereichen. Mitarbeiter sperren Bildschirme beim Verlassen des Arbeitsplatzes und bewahren vertrauliche Unterlagen in abschließbaren Schränken auf. Fluchtwege und Notausgänge und Brandschutztüren werden regelmäßig kontrolliert und niemals blockiert oder offen festgehalten. Bei Feueralarm verlassen alle Personen das Gebäude über die Fluchtwege und die Leitung prüft die Vollständigkeit am Sammelplatz. Zutritte und Kontrollen und Vorfälle werden dokumentiert und die Hausverwaltung überprüft das Konzept nach jedem Alarm.",
+     "proFa": [
+      "ابتدا اهداف حفاظت و ریسک‌هایی مانند ورود غیرمجاز و آتش‌سوزی و از دست رفتن داده‌ها با مدیریت ساختمان و شرکت‌ها ارزیابی می‌شوند.",
+      "از نظر ساختمانی، پذیرش و دفترهای قفل‌شونده و درهای ضدحریق، محدوده‌های عمومی را از محدوده‌های کاری حساس جدا می‌کنند.",
+      "از نظر فنی، کارت‌های ورود شخصی و حسگرهای دود و سیستم اعلام حریق و دوربین‌ها در ورودی، افراد و دارایی را ایمن می‌کنند.",
+      "از نظر سازمانی، قوانین بازدیدکنندگان و مدیریت کلید و یک برنامهٔ هشدار، مسئولیت‌ها و رفتار در وضعیت اضطراری را تنظیم می‌کنند.",
+      "از نظر پرسنلی، پذیرش یا یک نیروی امنیت بازدیدکنندگان را کنترل می‌کند و تعمیرکاران را در محدوده‌های حساس همراهی می‌کند.",
+      "کارکنان هنگام ترک محل کار صفحه‌ها را قفل می‌کنند و اسناد محرمانه را در کمدهای قفل‌شونده نگه می‌دارند.",
+      "مسیرهای فرار و خروجی‌های اضطراری و درهای ضدحریق به‌طور منظم کنترل می‌شوند و هرگز مسدود یا باز نگه داشته نمی‌شوند.",
+      "هنگام هشدار آتش، همهٔ افراد ساختمان را از مسیرهای فرار ترک می‌کنند و مدیریت کامل‌بودن را در محل تجمع بررسی می‌کند.",
+      "ورودها و کنترل‌ها و حوادث ثبت می‌شوند و مدیریت ساختمان مفهوم را پس از هر هشدار بررسی می‌کند."
+     ],
+     "mf": "حفاظت از افراد و داده‌ها با پذیرش و کارت بازدیدکننده، کارت ورود شخصی، در ضدحریق و هشدار آتش، مسیر فرار آزاد، قفل صفحه و اسناد، ثبت و کنترل.",
+     "trap": "Brandschutztüren dürfen nicht mit Keilen offen gehalten werden und Fluchtwege sind keine Lagerflächen. Datenschutz bedeutet auch verschlossene Unterlagen und gesperrte Bildschirme und keine Weitergabe von Zutrittskarten.",
+     "trapFa": [
+      "درهای ضدحریق نباید با گوه باز نگه داشته شوند و مسیرهای فرار سطح انبار نیستند.",
+      "حفاظت از داده‌ها همچنین به معنای اسناد قفل‌شده و صفحه‌های قفل‌شده و عدم انتقال کارت‌های ورود است."
+     ],
+     "c": [
+      "schutzziel|schutzziele",
+      "zutritt|zutrittskarte",
+      "besucher|empfang",
+      "brandschutz|brandmeldeanlage",
+      "fluchtweg|notausgang",
+      "daten|bildschirm|unterlagen",
+      "rauchmelder|feuerloescher",
+      "alarmplan|sammelplatz",
+      "dokumentiert|dokumentation",
+      "schluesselverwaltung|besucherregeln"
+     ],
+     "terms": [
+      [
+       "Zutrittskarte",
+       "کارت ورود"
+      ],
+      [
+       "Besucherausweis",
+       "کارت شناسایی بازدیدکننده"
+      ],
+      [
+       "Brandschutztür",
+       "در ضدحریق"
+      ],
+      [
+       "Brandmeldeanlage",
+       "سامانه اعلام حریق"
+      ],
+      [
+       "Rauchmelder",
+       "آشکارساز دود"
+      ],
+      [
+       "Feuerlöscher",
+       "کپسول آتش‌نشانی"
+      ],
+      [
+       "Fluchtweg",
+       "مسیر فرار / خروج"
+      ],
+      [
+       "Sammelplatz",
+       "محل تجمع امن"
+      ],
+      [
+       "Schlüsselverwaltung",
+       "مدیریت کلیدها"
+      ],
+      [
+       "Datenschutz",
+       "حفاظت از داده شخصی"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-7",
+     "label": "Konzept 7",
+     "points": 20,
+     "sd": "Eine Schule möchte Kinder, Eltern und Besucher besser schützen. Fremde Personen betreten oft unbemerkt das Schulgelände.",
+     "sf": "یک مدرسه می‌خواهد از کودکان، والدین و بازدیدکنندگان بهتر محافظت کند. افراد غریبه اغلب بدون دیده‌شدن وارد محوطه مدرسه می‌شوند.",
+     "sdFa": [
+      "یک مدرسه می‌خواهد از کودکان، والدین و بازدیدکنندگان بهتر محافظت کند.",
+      "افراد غریبه اغلب بدون دیده‌شدن وارد محوطه مدرسه می‌شوند."
+     ],
+     "td": "Erstellen Sie ein Sicherheitskonzept mit Schutzzielen, Risiken und Maßnahmen.",
+     "tf": "یک کانسپت امنیتی با هدف‌های حفاظتی، خطرها و اقدام‌ها تهیه کن.",
+     "tdFa": [
+      "یک کانسپت امنیتی با هدف‌های حفاظتی، خطرها و اقدام‌ها تهیه کن."
+     ],
+     "simple": "Das Schutzziel ist die Sicherheit der Kinder und aller Personen in der Schule. Der Haupteingang wird kontrolliert und andere Türen bleiben geschlossen. Besucher melden sich an und erhalten einen Besucherausweis. Lehrkräfte und Sicherheitskräfte kennen klare Zuständigkeiten. Notausgänge und Fluchtwege bleiben immer frei. Vorfälle werden dokumentiert und regelmäßig ausgewertet.",
+     "simpleFa": [
+      "هدف حفاظتی، امنیت کودکان و همه افراد در مدرسه است.",
+      "ورودی اصلی کنترل می‌شود و درهای دیگر بسته می‌مانند.",
+      "بازدیدکنندگان خود را معرفی می‌کنند و کارت بازدیدکننده می‌گیرند.",
+      "معلمان و نیروهای امنیتی مسئولیت‌های روشن را می‌شناسند.",
+      "خروجی‌های اضطراری و راه‌های فرار همیشه آزاد می‌مانند.",
+      "اتفاق‌ها ثبت و به‌طور منظم ارزیابی می‌شوند."
+     ],
+     "pro": "Zuerst bestimme ich Schutzziele, Risiken und Schwachstellen der Schule. Baulich werden Zaun, Tore und Beleuchtung geprüft und verbessert. Technisch helfen Gegensprechanlage, Türkontakte und eine Notrufnummer. Organisatorisch gibt es Anmeldung, Besucherausweis, Abholregeln und klare Zuständigkeiten. Das Personal wird zu Kinderschutz, Deeskalation und Evakuierung geschult. Kinder werden altersgerecht informiert, ohne ihnen Angst zu machen. Fluchtwege, Sammelplatz und Alarmierung werden regelmäßig geübt. Kontrollen, Vorfälle und Verbesserungen werden dokumentiert.",
+     "proFa": [
+      "اول هدف‌های حفاظتی، خطرها و نقطه‌های ضعف مدرسه را مشخص می‌کنم.",
+      "از نظر ساختمانی حصار، دروازه‌ها و روشنایی بررسی و بهتر می‌شوند.",
+      "از نظر فنی آیفون، حسگر در و شماره اضطراری کمک می‌کنند.",
+      "از نظر سازمانی ثبت ورود، کارت بازدیدکننده، مقررات تحویل کودک و مسئولیت‌های روشن وجود دارد.",
+      "کارکنان درباره حفاظت از کودک، تنش‌زدایی و تخلیه آموزش می‌بینند.",
+      "به کودکان متناسب با سنشان اطلاع داده می‌شود، بدون اینکه ترسانده شوند.",
+      "راه‌های فرار، محل تجمع و اعلام خطر به‌طور منظم تمرین می‌شوند.",
+      "کنترل‌ها، اتفاق‌ها و بهبودها ثبت می‌شوند."
+     ],
+     "mf": "هدف امنیت کودک؛ ورودی کنترل‌شده، کارت بازدیدکننده، مسئولیت روشن، آموزش و تمرین تخلیه.",
+     "trap": "Kinder dürfen nicht wie Erwachsene behandelt oder unnötig verängstigt werden.",
+     "trapFa": [
+      "نباید با کودکان مثل بزرگسالان رفتار کرد یا آن‌ها را بی‌دلیل ترساند."
+     ],
+     "c": [
+      "schutzziel|kinder|sicherheit",
+      "eingang|besucherausweis|anmeldung",
+      "zaun|beleuchtung|technik",
+      "zuständigkeit|zuständigkeit|lehrkräfte",
+      "evakuierung|fluchtweg|sammelplatz",
+      "dokumentation|auswertung"
+     ],
+     "terms": [
+      [
+       "Besucherausweis",
+       "کارت شناسایی بازدیدکننده"
+      ],
+      [
+       "Gegensprechanlage",
+       "آیفون/سامانه گفت‌وگوی داخلی"
+      ],
+      [
+       "Evakuierung",
+       "تخلیه اضطراری"
+      ],
+      [
+       "Sammelplatz",
+       "محل تجمع"
+      ],
+      [
+       "Dokumentation",
+       "ثبت و مستندسازی"
+      ]
+     ]
+    },
+    {
+     "id": "konzept-8",
+     "label": "Konzept 8",
+     "points": 20,
+     "sd": "Auf einer Baustelle werden nachts Werkzeuge und Material gestohlen. Am Tag arbeiten viele Firmen gleichzeitig auf dem Gelände.",
+     "sf": "در یک کارگاه ساختمانی شب‌ها ابزار و مصالح دزدیده می‌شود. در روز شرکت‌های زیادی هم‌زمان در محوطه کار می‌کنند.",
+     "sdFa": [
+      "در یک کارگاه ساختمانی شب‌ها ابزار و مصالح دزدیده می‌شود.",
+      "در روز شرکت‌های زیادی هم‌زمان در محوطه کار می‌کنند."
+     ],
+     "td": "Erstellen Sie ein Sicherheitskonzept für Zutritt, Diebstahlschutz und Arbeitssicherheit.",
+     "tf": "یک کانسپت امنیتی برای ورود، حفاظت در برابر سرقت و ایمنی کار تهیه کن.",
+     "tdFa": [
+      "یک کانسپت امنیتی برای ورود، حفاظت در برابر سرقت و ایمنی کار تهیه کن."
+     ],
+     "simple": "Das Schutzziel ist der Schutz von Menschen, Werkzeugen und Material. Das Gelände wird eingezäunt und nachts abgeschlossen. Nur berechtigte Personen erhalten Zutritt. Werkzeuge werden in einem gesicherten Container gelagert. Beleuchtung und Videoüberwachung schützen wichtige Bereiche. Kontrollen und Vorfälle werden dokumentiert.",
+     "simpleFa": [
+      "هدف حفاظتی، حفاظت از انسان‌ها، ابزار و مصالح است.",
+      "محوطه حصارکشی و شب‌ها قفل می‌شود.",
+      "فقط افراد مجاز اجازه ورود می‌گیرند.",
+      "ابزار در یک کانتینر امن نگهداری می‌شود.",
+      "روشنایی و نظارت ویدئویی از بخش‌های مهم محافظت می‌کنند.",
+      "کنترل‌ها و اتفاق‌ها ثبت می‌شوند."
+     ],
+     "pro": "Zuerst analysiere ich Risiken, Zugänge, Arbeitszeiten und wertvolle Güter. Baulich sichern Zaun, Tore, Schlösser und ein Materialcontainer das Gelände. Technisch helfen Beleuchtung, Bewegungsmelder, Alarm und Videoüberwachung. Organisatorisch gibt es Zutrittslisten, Ausweise, Schlüsselverwaltung und Lieferkontrollen. Das Personal prüft Berechtigungen und achtet auf Arbeitssicherheit und Fluchtwege. Nachts kontrolliert ein Wachdienst das Gelände in unregelmäßigen Abständen. Diebstähle, Schäden und Auffälligkeiten werden sofort gemeldet. Das Konzept wird nach Vorfällen überprüft und verbessert.",
+     "proFa": [
+      "اول خطرها، ورودی‌ها، ساعت‌های کاری و کالاهای باارزش را تحلیل می‌کنم.",
+      "از نظر ساختمانی حصار، دروازه‌ها، قفل‌ها و کانتینر مصالح از محوطه محافظت می‌کنند.",
+      "از نظر فنی روشنایی، حسگر حرکت، هشدار و نظارت ویدئویی کمک می‌کنند.",
+      "از نظر سازمانی فهرست ورود، کارت شناسایی، مدیریت کلید و کنترل تحویل کالا وجود دارد.",
+      "کارکنان مجوزها را بررسی می‌کنند و به ایمنی کار و راه‌های فرار توجه می‌کنند.",
+      "شب‌ها یک خدمت نگهبانی در فاصله‌های نامنظم محوطه را کنترل می‌کند.",
+      "سرقت‌ها، خسارت‌ها و موارد مشکوک فوراً گزارش می‌شوند.",
+      "کانسپت بعد از اتفاق‌ها بررسی و بهتر می‌شود."
+     ],
+     "mf": "حصار و کانتینر امن، ورود فقط با مجوز، روشنایی/هشدار، کنترل شبانه و ثبت.",
+     "trap": "Arbeitssicherheit und Fluchtwege dürfen durch Diebstahlschutz nicht blockiert werden.",
+     "trapFa": [
+      "ایمنی کار و راه‌های فرار نباید به‌خاطر حفاظت در برابر سرقت بسته شوند."
+     ],
+     "c": [
+      "schutzziel|menschen|material",
+      "zaun|tor|container",
+      "zutritt|ausweis|schlüsselverwaltung",
+      "beleuchtung|alarm|video",
+      "arbeitssicherheit|fluchtweg",
+      "dokumentation|meldung"
+     ],
+     "terms": [
+      [
+       "Zutrittsregelung",
+       "مقررات ورود"
+      ],
+      [
+       "Schlüsselverwaltung",
+       "مدیریت کلیدها"
+      ],
+      [
+       "Videoüberwachung",
+       "نظارت ویدئویی"
+      ],
+      [
+       "Fluchtweg",
+       "راه فرار"
+      ],
+      [
+       "Dokumentation",
+       "ثبت و مستندسازی"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wiso",
+   "number": 4,
+   "icon": "💼",
+   "shortFa": "اقتصاد و اجتماع (WiSo)",
+   "titleDe": "Wirtschafts- und Sozialkunde",
+   "titleFa": "اقتصاد و مطالعات اجتماعی",
+   "partFa": "بخش 2 امتحان",
+   "minutes": 60,
+   "weight": 10,
+   "formDe": "Schriftliche Aufgaben zu Wirtschaft und Arbeitswelt.",
+   "formFa": "سؤال‌های کتبی درباره اقتصاد و دنیای کار.",
+   "goalFa": "مفهوم را ساده توضیح بده، قانون یا قاعده را بنویس، مثال بزن و نتیجه را برای کارمند و کارفرما روشن کن.",
+   "sourceFa": "برای این بخش نمونه‌سؤال واقعی فرستاده نشده است؛ سؤال‌ها تمرینی و مشابه سبک امتحان‌اند، نه سؤال رسمی IHK، و جواب کامل دارند.",
+   "structure": [
+    [
+     "Zuerst erkläre ich den Begriff einfach.",
+     "اول مفهوم را ساده توضیح می‌دهم."
+    ],
+    [
+     "Dann nenne ich die wichtige Regel.",
+     "بعد قاعده مهم را نام می‌برم."
+    ],
+    [
+     "Ich gebe ein Beispiel aus der Arbeitswelt.",
+     "یک مثال از دنیای کار می‌آورم."
+    ],
+    [
+     "Ich erkläre die Folge für Arbeitnehmer und Arbeitgeber.",
+     "نتیجه را برای کارمند و کارفرما توضیح می‌دهم."
+    ],
+    [
+     "Am Ende schreibe ich ein kurzes Ergebnis.",
+     "در پایان یک نتیجه کوتاه می‌نویسم."
+    ]
+   ],
+   "tasks": [
+    {
+     "c": [
+      "arbeitsvertrag|arbeitsverhaeltnis",
+      "lohn|gehalt",
+      "arbeitszeit|urlaub",
+      "arbeitgeber|fuersorgepflicht",
+      "arbeitnehmer|weisungen",
+      "krankheit|melden",
+      "betriebsgeheimnisse|verschwiegenheit",
+      "gesetz|gesetze|tarifvertrag"
+     ],
+     "id": "wiso-1",
+     "label": "WiSo 1",
+     "mf": "قرارداد یعنی کار و مکان و زمان و مزد و مرخصی؛ کارفرما مزد و حفاظت می‌دهد و کارمند کار درست، گزارش بیماری و رازداری دارد.",
+     "points": 10,
+     "pro": "Der Arbeitsvertrag begründet das Arbeitsverhältnis und beschreibt die Tätigkeit, den Arbeitsort, den Beginn und die Arbeitszeit. Wesentliche Bedingungen wie Lohn, Urlaub, Probezeit und Kündigungsfristen müssen schriftlich festgehalten werden. Der Arbeitgeber muss den vereinbarten Lohn pünktlich zahlen und Lohnabrechnungen erstellen. Er hat eine Fürsorgepflicht und muss Arbeitsschutz, Pausen und Urlaub gewähren. Der Arbeitnehmer muss seine Arbeit persönlich, sorgfältig und nach erlaubten Weisungen leisten. Er muss Krankheiten und wichtige Störungen unverzüglich melden. Außerdem muss er Betriebsgeheimnisse wahren und sich loyal gegenüber dem Arbeitgeber verhalten. Beide Seiten müssen Gesetze, Tarifverträge und Betriebsvereinbarungen einhalten und aufeinander Rücksicht nehmen.",
+     "proFa": [
+      "قرارداد کار رابطه کاری را ایجاد می‌کند و نوع فعالیت، محل کار، زمان شروع و زمان کار را شرح می‌دهد.",
+      "شرایط اساسی مانند مزد، مرخصی، دوره آزمایشی و مهلت‌های فسخ باید به‌صورت کتبی ثبت شوند.",
+      "کارفرما باید مزد توافق‌شده را به‌موقع بپردازد و فیش‌های حقوقی صادر کند.",
+      "او وظیفه مراقبت دارد و باید حفاظت کار، استراحت‌ها و مرخصی را فراهم کند.",
+      "کارمند باید کارش را شخصاً، با دقت و طبق دستورهای مجاز انجام دهد.",
+      "او باید بیماری‌ها و اختلال‌های مهم را بدون تأخیر گزارش کند.",
+      "علاوه بر این، او باید اسرار شرکت را حفظ کند و نسبت به کارفرما وفادارانه رفتار کند.",
+      "هر دو طرف باید قانون‌ها، قراردادهای جمعی و توافق‌های داخلی شرکت را رعایت کنند و ملاحظه یکدیگر را بکنند."
+     ],
+     "sd": "Eine Sicherheitskraft unterschreibt einen neuen Arbeitsvertrag und beginnt danach ihre Arbeit in einer Unterkunft. Sie ist unsicher, welche Rechte und Pflichten für sie und für den Arbeitgeber gelten.",
+     "sdFa": [
+      "یک نیروی امنیت یک قرارداد کار جدید را امضا می‌کند و پس از آن کارش را در یک اقامتگاه شروع می‌کند.",
+      "او مطمئن نیست که چه حقوق و وظایفی برای او و برای کارفرما وجود دارد."
+     ],
+     "sf": "نیروی امنیت قرارداد کار جدیدی را امضا کرده و درباره حقوق و وظایف خودش و کارفرما مطمئن نیست.",
+     "simple": "Der Arbeitsvertrag regelt die Tätigkeit, den Arbeitsort, die Arbeitszeit, den Lohn und den Urlaub. Der Arbeitgeber muss den Lohn pünktlich zahlen und die Gesundheit der Beschäftigten schützen. Der Arbeitnehmer muss die vereinbarte Arbeit sorgfältig erledigen und erlaubte Weisungen befolgen. Er muss eine Krankheit sofort melden und Betriebsgeheimnisse wahren. Beide Seiten müssen den Vertrag, die Gesetze und die gegenseitige Rücksicht beachten.",
+     "simpleFa": [
+      "قرارداد کار نوع فعالیت، محل کار، زمان کار، مزد و مرخصی را تنظیم می‌کند.",
+      "کارفرما باید مزد را به‌موقع بپردازد و از سلامت کارکنان محافظت کند.",
+      "کارمند باید کار توافق‌شده را با دقت انجام دهد و از دستورهای مجاز پیروی کند.",
+      "او باید بیماری را فوراً گزارش کند و اسرار شرکت را حفظ کند.",
+      "هر دو طرف باید قرارداد، قانون‌ها و ملاحظه متقابل را رعایت کنند."
+     ],
+     "td": "Nennen und erläutern Sie fünf wichtige Rechte und Pflichten aus einem Arbeitsvertrag.",
+     "tdFa": [
+      "پنج حق و وظیفه مهم برگرفته از یک قرارداد کار را نام ببرید و توضیح دهید."
+     ],
+     "terms": [
+      [
+       "Arbeitsvertrag",
+       "قرارداد کار"
+      ],
+      [
+       "Arbeitgeber",
+       "کارفرما"
+      ],
+      [
+       "Arbeitnehmer",
+       "کارمند/کارگر"
+      ],
+      [
+       "Weisungsrecht",
+       "حق دستور دادن کارفرما"
+      ],
+      [
+       "Fürsorgepflicht",
+       "وظیفه مراقبت کارفرما"
+      ],
+      [
+       "Betriebsgeheimnis",
+       "راز تجاری شرکت"
+      ],
+      [
+       "Krankmeldung",
+       "اعلام بیماری"
+      ],
+      [
+       "Probezeit",
+       "دوره آزمایشی کار"
+      ]
+     ],
+     "tf": "پنج حق و وظیفه مهم برگرفته از قرارداد کار را نام ببر و توضیح بده.",
+     "trap": "Ein Arbeitsvertrag muss nicht in jedem Fall als ein einziges unterschriebenes Dokument vorliegen. Entscheidend sind die vereinbarten Bedingungen und ihre schriftliche Festhaltung.",
+     "trapFa": [
+      "قرارداد کار لازم نیست در هر مورد به‌صورت یک سند واحد امضاشده وجود داشته باشد.",
+      "شرایط توافق‌شده و ثبت کتبی آن‌ها تعیین‌کننده است."
+     ]
+    },
+    {
+     "c": [
+      "kuendigung|schriftlich",
+      "zugang|zugangsdatum",
+      "kuendigungsfrist|frist",
+      "probezeit|probe",
+      "kuendigungsschutz|schutz",
+      "abmahnung|betriebsrat",
+      "klagefrist|klage"
+     ],
+     "id": "wiso-2",
+     "label": "WiSo 2",
+     "mf": "فسخ باید کتبی و رسیده باشد؛ تاریخ رسیدن و مهلت را نگه دار، دلیل و حمایت ویژه را بررسی کن و برای شکایت معمولاً فقط سه هفته وقت هست.",
+     "points": 10,
+     "pro": "Eine Kündigung muss schriftlich mit eigenhändiger Unterschrift erfolgen und dem Arbeitnehmer nachweisbar zugehen. Das Zugangsdatum ist wichtig, weil ab diesem Tag Fristen laufen können. Die Kündigungsfrist richtet sich nach Arbeitsvertrag, Tarifvertrag oder gesetzlicher Regelung. In der Probezeit kann eine kürzere Frist gelten, aber die Kündigung muss trotzdem schriftlich erfolgen. Allgemeiner Kündigungsschutz kann nach sechs Monaten Beschäftigung und in Betrieben mit mehr als zehn Arbeitnehmern gelten. Dann braucht eine ordentliche Kündigung einen personenbedingten, verhaltensbedingten oder betriebsbedingten Grund. Bei Fehlverhalten ist vorher oft eine Abmahnung nötig, für bestimmte Gruppen gilt besonderer Schutz und ein vorhandener Betriebsrat muss vorher angehört werden. Der Betroffene sollte Zugang und Unterlagen sichern, Beratung suchen und die Klagefrist von drei Wochen beachten.",
+     "proFa": [
+      "فسخ قرارداد باید کتبی و با امضای دستی انجام شود و به‌صورت قابل اثبات به دست کارمند برسد.",
+      "تاریخ رسیدن مهم است، چون مهلت‌ها می‌توانند از این روز شروع شوند.",
+      "مهلت فسخ بر اساس قرارداد کار، قرارداد جمعی یا مقررات قانونی تعیین می‌شود.",
+      "در دوره آزمایشی ممکن است مهلت کوتاه‌تری وجود داشته باشد، اما فسخ با این حال باید کتبی انجام شود.",
+      "حمایت عمومی در برابر فسخ می‌تواند پس از شش ماه اشتغال و در شرکت‌هایی با بیش از ده کارمند وجود داشته باشد.",
+      "در آن صورت فسخ عادی به دلیلی مربوط به شخص، مربوط به رفتار یا مربوط به شرایط شرکت نیاز دارد.",
+      "در رفتار نادرست، پیش از آن اغلب اخطار لازم است، برای گروه‌های خاص حمایت ویژه وجود دارد و شورای کار موجود باید پیشاپیش شنیده شود.",
+      "شخص درگیر باید رسیدن نامه و مدارک را حفظ کند، مشاوره بگیرد و مهلت سه‌هفته‌ای شکایت را رعایت کند."
+     ],
+     "sd": "Ein Arbeitnehmer erhält eine schriftliche Kündigung und weiß nicht, ob sie wirksam ist. Er fragt sich, welche Fristen gelten und wo er schnell Hilfe bekommen kann.",
+     "sdFa": [
+      "یک کارمند یک فسخ کتبی دریافت می‌کند و نمی‌داند آیا معتبر است یا نه.",
+      "او از خود می‌پرسد چه مهلت‌هایی وجود دارد و کجا می‌تواند سریع کمک بگیرد."
+     ],
+     "sf": "کارمند نامه فسخ کتبی گرفته و نمی‌داند معتبر است یا نه و برای مهلت‌ها و کمک فوری سؤال دارد.",
+     "simple": "Eine Kündigung muss schriftlich erfolgen und dem Arbeitnehmer zugehen. Die Kündigungsfrist ergibt sich aus dem Arbeitsvertrag, einem Tarifvertrag oder dem Gesetz. Eine ordentliche Kündigung beendet das Arbeitsverhältnis nach Ablauf der Frist. Eine außerordentliche Kündigung braucht einen wichtigen Grund und ist nur in schweren Fällen möglich. Betroffene sollten sofort Beratung suchen, weil eine Klage in der Regel innerhalb von drei Wochen eingereicht werden muss.",
+     "simpleFa": [
+      "فسخ قرارداد باید کتبی انجام شود و به دست کارمند برسد.",
+      "مهلت فسخ از قرارداد کار، یک قرارداد جمعی یا قانون به دست می‌آید.",
+      "فسخ عادی پس از پایان مهلت، رابطه کاری را پایان می‌دهد.",
+      "فسخ فوق‌العاده به یک دلیل مهم نیاز دارد و فقط در موارد سنگین ممکن است.",
+      "افراد درگیر باید فوراً مشاوره بگیرند، چون شکایت معمولاً باید ظرف سه هفته ثبت شود."
+     ],
+     "td": "Erläutern Sie fünf wichtige Punkte zur Kündigung und zum Kündigungsschutz.",
+     "tdFa": [
+      "پنج نکته مهم درباره فسخ قرارداد و حمایت در برابر فسخ را توضیح دهید."
+     ],
+     "terms": [
+      [
+       "Kündigung",
+       "فسخ قرارداد/اخراج یا استعفا"
+      ],
+      [
+       "Kündigungsfrist",
+       "مهلت اعلام فسخ قرارداد"
+      ],
+      [
+       "Zugang",
+       "دسترسی/ورودی"
+      ],
+      [
+       "Probezeit",
+       "دوره آزمایشی کار"
+      ],
+      [
+       "Kündigungsschutz",
+       "حمایت قانونی در برابر اخراج"
+      ],
+      [
+       "Abmahnung",
+       "اخطار رسمی کارفرما"
+      ],
+      [
+       "Betriebsrat",
+       "شورای کارکنان"
+      ],
+      [
+       "Klagefrist",
+       "مهلت شکایت/دادخواست"
+      ]
+     ],
+     "tf": "پنج نکته مهم درباره فسخ قرارداد و حمایت در برابر فسخ را توضیح بده.",
+     "trap": "Nicht jede Kündigung ist automatisch wirksam, aber auch nicht jede Kündigung ist automatisch unwirksam. Ein Aufhebungsvertrag sollte niemals ohne Prüfung und Beratung unterschrieben werden.",
+     "trapFa": [
+      "هر فسخی به‌طور خودکار معتبر نیست، اما هر فسخی هم به‌طور خودکار نامعتبر نیست.",
+      "قرارداد پایان توافقی کار هرگز نباید بدون بررسی و مشاوره امضا شود."
+     ]
+    },
+    {
+     "c": [
+      "betriebsrat|interessen",
+      "gesetze|tarifvertrag|betriebsvereinbarung",
+      "mitbestimmung|mitbestimmungsrechte|dienstplan",
+      "arbeitsschutz|unfallverhuetung",
+      "beschwerden|anregungen",
+      "einstellung|versetzung|kuendigung",
+      "betriebsversammlung|belegschaft"
+     ],
+     "id": "wiso-3",
+     "label": "WiSo 3",
+     "mf": "شورای کار نماینده کارکنان است؛ قانون و توافق‌ها را کنترل می‌کند، در شیفت و زمان کار مشارکت دارد، از حفاظت کار حمایت می‌کند و شکایت‌ها را پیگیری می‌کند.",
+     "points": 10,
+     "pro": "Der Betriebsrat wird von den Arbeitnehmern gewählt und vertritt ihre gemeinsamen Interessen. Er arbeitet vertrauensvoll mit dem Arbeitgeber zusammen, bleibt aber eine unabhängige Interessenvertretung. Er überwacht Gesetze, Tarifverträge, Betriebsvereinbarungen und Schutzvorschriften im Betrieb. In sozialen Angelegenheiten wie Arbeitszeit, Pausen, Dienstplänen und Urlaubsgrundsätzen hat er Mitbestimmungsrechte. Er fördert den Arbeitsschutz und kann Maßnahmen zur Unfallverhütung vorschlagen. Er nimmt Beschwerden und Anregungen der Beschäftigten entgegen und bespricht sie mit dem Arbeitgeber. Bei Einstellungen, Versetzungen und Kündigungen muss der Arbeitgeber den Betriebsrat nach den gesetzlichen Regeln beteiligen. Auf Betriebsversammlungen informiert der Betriebsrat die Belegschaft über seine Arbeit und wichtige Themen.",
+     "proFa": [
+      "شورای کار توسط کارمندان انتخاب می‌شود و منافع مشترک آن‌ها را نمایندگی می‌کند.",
+      "او با اعتماد با کارفرما همکاری می‌کند، اما یک نمایندگی مستقل منافع باقی می‌ماند.",
+      "او بر قانون‌ها، قراردادهای جمعی، توافق‌های داخلی شرکت و مقررات حفاظتی در شرکت نظارت می‌کند.",
+      "در امور اجتماعی مانند زمان کار، استراحت‌ها، برنامه‌های شیفت و اصول مرخصی، او حق مشارکت در تصمیم‌گیری دارد.",
+      "او حفاظت کار را تقویت می‌کند و می‌تواند اقدام‌هایی برای پیشگیری از حادثه پیشنهاد دهد.",
+      "او شکایت‌ها و پیشنهادهای کارکنان را دریافت می‌کند و آن‌ها را با کارفرما در میان می‌گذارد.",
+      "در استخدام‌ها، جابه‌جایی‌ها و فسخ‌ها، کارفرما باید طبق مقررات قانونی شورای کار را مشارکت دهد.",
+      "در جلسه‌های عمومی شرکت، شورای کار کارکنان را درباره کار خود و موضوع‌های مهم آگاه می‌کند."
+     ],
+     "sd": "In einer Sicherheitsfirma streiten Beschäftigte und Leitung über Dienstpläne und viele Überstunden. Ein neuer Kollege fragt, welche Aufgaben der Betriebsrat hat und ob die Leitung alles allein entscheiden darf.",
+     "sdFa": [
+      "در یک شرکت امنیتی، کارکنان و مدیریت بر سر برنامه‌های شیفت و اضافه‌کاری زیاد اختلاف دارند.",
+      "یک همکار جدید می‌پرسد شورای کار چه وظایفی دارد و آیا مدیریت اجازه دارد همه‌چیز را به‌تنهایی تصمیم بگیرد یا نه."
+     ],
+     "sf": "در شرکت امنیتی بر سر برنامه شیفت و اضافه‌کاری زیاد اختلاف است و همکار جدید وظایف شورای کار را می‌پرسد.",
+     "simple": "Der Betriebsrat vertritt die Interessen der Arbeitnehmer gegenüber dem Arbeitgeber. Er überwacht die Einhaltung von Gesetzen, Tarifverträgen und Betriebsvereinbarungen. Er bestimmt bei Arbeitszeit, Dienstplänen und Überstunden im Rahmen der gesetzlichen Regeln mit. Er achtet auf Arbeitsschutz und nimmt Beschwerden der Beschäftigten entgegen. Er wird bei Einstellungen, Versetzungen und Kündigungen beteiligt oder angehört.",
+     "simpleFa": [
+      "شورای کار منافع کارمندان را در برابر کارفرما نمایندگی می‌کند.",
+      "او بر رعایت قانون‌ها، قراردادهای جمعی و توافق‌های داخلی شرکت نظارت می‌کند.",
+      "او در چارچوب مقررات قانونی در زمان کار، برنامه‌های شیفت و اضافه‌کاری مشارکت در تصمیم‌گیری دارد.",
+      "او به حفاظت کار توجه می‌کند و شکایت‌های کارکنان را دریافت می‌کند.",
+      "او در استخدام‌ها، جابه‌جایی‌ها و فسخ‌ها مشارکت داده می‌شود یا نظرش شنیده می‌شود."
+     ],
+     "td": "Beschreiben Sie fünf wichtige Aufgaben des Betriebsrats in einem Betrieb.",
+     "tdFa": [
+      "پنج وظیفه مهم شورای کار در یک شرکت را شرح دهید."
+     ],
+     "terms": [
+      [
+       "Betriebsrat",
+       "شورای کارکنان"
+      ],
+      [
+       "Mitbestimmung",
+       "مشارکت کارکنان در تصمیم‌گیری"
+      ],
+      [
+       "Betriebsvereinbarung",
+       "توافق داخلی شرکت با شورای کارکنان"
+      ],
+      [
+       "Dienstplan",
+       "برنامه شیفت"
+      ],
+      [
+       "Überstunden",
+       "اضافه‌کاری"
+      ],
+      [
+       "Arbeitsschutz",
+       "حفاظت و ایمنی کار"
+      ],
+      [
+       "Betriebsversammlung",
+       "جلسه عمومی کارکنان"
+      ],
+      [
+       "Interessenvertretung",
+       "نمایندگی منافع کارکنان"
+      ]
+     ],
+     "tf": "پنج وظیفه مهم شورای کار در یک شرکت را شرح بده.",
+     "trap": "Der Betriebsrat ist keine Gewerkschaft und führt keinen Streik. Er ersetzt auch nicht die persönliche Beratung in einem schwierigen Einzelfall.",
+     "trapFa": [
+      "شورای کار اتحادیه کارگری نیست و اعتصاب برگزار نمی‌کند.",
+      "او همچنین جای مشاوره شخصی در یک مورد دشوار خاص را نمی‌گیرد."
+     ]
+    },
+    {
+     "c": [
+      "krankenversicherung|krankheit",
+      "pflegeversicherung|pflegebeduerftig",
+      "rentenversicherung|rente",
+      "arbeitslosenversicherung|arbeitslosengeld",
+      "unfallversicherung|arbeitsunfall",
+      "solidarprinzip|sozialversicherung",
+      "beitrag|beitraege"
+     ],
+     "id": "wiso-4",
+     "label": "WiSo 4",
+     "mf": "پنج شاخه را با خطرشان یاد بگیر: بیماری، نیاز به مراقبت، پیری و ناتوانی، بیکاری، و حادثه کاری یا بیماری شغلی.",
+     "points": 10,
+     "pro": "Die Sozialversicherung schützt Beschäftigte gegen große Lebensrisiken und folgt dem Solidarprinzip. Die Krankenversicherung übernimmt notwendige Behandlungen und kann bei längerer Krankheit Krankengeld zahlen. Die Pflegeversicherung gewährt Leistungen, wenn ein Mensch im Alltag dauerhaft Hilfe braucht. Die Rentenversicherung sichert Einkommen im Alter, bei Erwerbsminderung und für Hinterbliebene. Die Arbeitslosenversicherung zahlt bei Arbeitslosigkeit unter bestimmten Bedingungen Arbeitslosengeld. Sie unterstützt außerdem durch Beratung, Vermittlung und Förderung der beruflichen Weiterbildung. Die gesetzliche Unfallversicherung fördert Unfallverhütung und hilft nach Arbeitsunfällen und bei Berufskrankheiten. Viele Beiträge teilen sich Arbeitgeber und Arbeitnehmer, aber die Unfallversicherung bezahlt der Arbeitgeber allein.",
+     "proFa": [
+      "بیمه اجتماعی از کارکنان در برابر خطرهای بزرگ زندگی حمایت می‌کند و از اصل همبستگی پیروی می‌کند.",
+      "بیمه درمانی درمان‌های لازم را بر عهده می‌گیرد و می‌تواند در بیماری طولانی‌تر پول بیماری بپردازد.",
+      "بیمه مراقبت وقتی خدمات می‌دهد که یک انسان در زندگی روزمره به‌طور دائم به کمک نیاز دارد.",
+      "بیمه بازنشستگی درآمد را در پیری، هنگام کاهش توان کار و برای بازماندگان تأمین می‌کند.",
+      "بیمه بیکاری هنگام بیکاری تحت شرایط خاص پول بیکاری می‌پردازد.",
+      "او علاوه بر این با مشاوره، کاریابی و حمایت از آموزش حرفه‌ای بیشتر کمک می‌کند.",
+      "بیمه قانونی حادثه پیشگیری از حادثه را تقویت می‌کند و پس از حادثه‌های کاری و در بیماری‌های شغلی کمک می‌کند.",
+      "بسیاری از حق بیمه‌ها را کارفرما و کارمند با هم تقسیم می‌کنند، اما بیمه حادثه را کارفرما به‌تنهایی می‌پردازد."
+     ],
+     "sd": "Auf einer Lohnabrechnung sieht eine Sicherheitskraft mehrere Beiträge zur Sozialversicherung. Sie möchte wissen, welche fünf Zweige es gibt und wofür sie jeweils schützen.",
+     "sdFa": [
+      "یک نیروی امنیت روی یک فیش حقوقی چندین حق بیمه اجتماعی می‌بیند.",
+      "او می‌خواهد بداند پنج شاخه کدام‌اند و هرکدام در برابر چه چیزی حمایت می‌کنند."
+     ],
+     "sf": "نیروی امنیت در فیش حقوقی چند حق بیمه اجتماعی می‌بیند و پنج شاخه و حمایت هرکدام را می‌خواهد بداند.",
+     "simple": "Die Krankenversicherung hilft bei Krankheit und bezahlt zum Beispiel Arztbesuche, Medikamente und Krankengeld. Die Pflegeversicherung unterstützt Menschen, die dauerhaft pflegebedürftig sind. Die Rentenversicherung zahlt später eine Rente im Alter oder bei Erwerbsminderung. Die Arbeitslosenversicherung zahlt Arbeitslosengeld und hilft bei der Suche nach neuer Arbeit. Die gesetzliche Unfallversicherung schützt bei Arbeitsunfällen und Berufskrankheiten.",
+     "simpleFa": [
+      "بیمه درمانی هنگام بیماری کمک می‌کند و برای مثال هزینه مراجعه به پزشک، داروها و پول بیماری را می‌پردازد.",
+      "بیمه مراقبت از انسان‌هایی حمایت می‌کند که به‌طور دائم نیازمند مراقبت هستند.",
+      "بیمه بازنشستگی بعداً در پیری یا هنگام کاهش توان کار، مستمری می‌پردازد.",
+      "بیمه بیکاری پول بیکاری می‌پردازد و در جست‌وجوی کار جدید کمک می‌کند.",
+      "بیمه قانونی حادثه در حادثه‌های کاری و بیماری‌های شغلی حمایت می‌کند."
+     ],
+     "td": "Nennen Sie die fünf Zweige der Sozialversicherung und erläutern Sie ihre jeweilige Aufgabe.",
+     "tdFa": [
+      "پنج شاخه بیمه اجتماعی را نام ببرید و وظیفه هرکدام را توضیح دهید."
+     ],
+     "terms": [
+      [
+       "Sozialversicherung",
+       "بیمه اجتماعی"
+      ],
+      [
+       "Krankenversicherung",
+       "بیمه درمانی"
+      ],
+      [
+       "Pflegeversicherung",
+       "بیمه مراقبت پرستاری"
+      ],
+      [
+       "Rentenversicherung",
+       "بیمه بازنشستگی"
+      ],
+      [
+       "Arbeitslosenversicherung",
+       "بیمه بیکاری"
+      ],
+      [
+       "Unfallversicherung",
+       "بیمه حوادث کار"
+      ],
+      [
+       "Solidarprinzip",
+       "اصل همبستگی بیمه اجتماعی"
+      ],
+      [
+       "Beitrag",
+       "حق بیمه/سهم پرداختی"
+      ]
+     ],
+     "tf": "پنج شاخه بیمه اجتماعی را نام ببر و وظیفه هرکدام را توضیح بده.",
+     "trap": "Die Unfallversicherung ist ein eigener Zweig und wird nicht vom Lohn des Arbeitnehmers bezahlt. Sozialversicherung ist keine private Zusatzversicherung und schützt nicht gegen jedes Risiko.",
+     "trapFa": [
+      "بیمه حادثه یک شاخه مستقل است و از مزد کارمند پرداخت نمی‌شود.",
+      "بیمه اجتماعی بیمه تکمیلی خصوصی نیست و در برابر هر خطری حمایت نمی‌کند."
+     ]
+    },
+    {
+     "c": [
+      "brutto|bruttolohn",
+      "netto|nettolohn",
+      "lohnsteuer|steuer",
+      "sozialversicherung|beitraege",
+      "zuschlaege|nachtarbeit",
+      "lohnabrechnung|abrechnung",
+      "arbeitgeberanteil|arbeitgeber"
+     ],
+     "id": "wiso-5",
+     "label": "WiSo 5",
+     "mf": "ناخالص قبل از کسر و خالص پول حساب است؛ مالیات و بیمه اجتماعی کم می‌شود و فوق‌العاده شب و یکشنبه و اضافه‌کاری می‌تواند ناخالص را بالا ببرد.",
+     "points": 10,
+     "pro": "Der Bruttolohn besteht aus Grundlohn und möglichen Zulagen, Zuschlägen oder Überstundenvergütung. Zuschläge können für Nachtarbeit, Sonntagsarbeit, Feiertagsarbeit oder besondere Belastungen gezahlt werden. Die Lohnsteuer hängt unter anderem von der Steuerklasse, Freibeträgen und der Höhe des Lohns ab. Kirchensteuer und Solidaritätszuschlag fallen nur unter bestimmten Bedingungen an. Beiträge zur Krankenversicherung, Pflegeversicherung, Rentenversicherung und Arbeitslosenversicherung werden vom Brutto abgezogen. Der Arbeitgeberanteil zur Sozialversicherung wird zusätzlich gezahlt und nicht vom Lohn des Arbeitnehmers abgezogen. Der Nettolohn ist der Auszahlungsbetrag nach allen Abzügen und kann jeden Monat verschieden sein. Die Lohnabrechnung sollte bei Stunden, Zuschlägen, Urlaub und Krankheit sorgfältig geprüft werden.",
+     "proFa": [
+      "مزد ناخالص از مزد پایه و مزایای احتمالی، فوق‌العاده‌ها یا پرداخت اضافه‌کاری تشکیل می‌شود.",
+      "فوق‌العاده‌ها می‌توانند برای شب‌کاری، کار یکشنبه، کار در تعطیل رسمی یا فشارهای خاص پرداخت شوند.",
+      "مالیات بر مزد از جمله به طبقه مالیاتی، مبالغ معاف از مالیات و مقدار مزد بستگی دارد.",
+      "مالیات کلیسا و سهم همبستگی فقط تحت شرایط خاص به وجود می‌آیند.",
+      "حق بیمه درمانی، بیمه مراقبت، بیمه بازنشستگی و بیمه بیکاری از مبلغ ناخالص کسر می‌شود.",
+      "سهم کارفرما در بیمه اجتماعی علاوه بر آن پرداخت می‌شود و از مزد کارمند کسر نمی‌شود.",
+      "مزد خالص مبلغ پرداختی پس از همه کسرها است و می‌تواند هر ماه متفاوت باشد.",
+      "فیش حقوقی باید از نظر ساعت‌ها، فوق‌العاده‌ها، مرخصی و بیماری با دقت بررسی شود."
+     ],
+     "sd": "Eine Sicherheitskraft hat einen Bruttolohn von 3000 Euro, bekommt aber deutlich weniger Geld auf ihr Konto. Auf der Abrechnung stehen Zuschläge für Nachtarbeit sowie mehrere Steuern und Beiträge.",
+     "sdFa": [
+      "یک نیروی امنیت مزد ناخالصی برابر با ۳۰۰۰ یورو دارد، اما پول به‌مراتب کمتری به حسابش دریافت می‌کند.",
+      "روی فیش حقوقی فوق‌العاده‌های شب‌کاری و همچنین چندین مالیات و حق بیمه نوشته شده است."
+     ],
+     "sf": "مزد ناخالص نیروی امنیت ۳۰۰۰ یورو است اما پول بسیار کمتری به حسابش می‌آید و در فیش، فوق‌العاده شب‌کاری و چند مالیات و حق بیمه آمده است.",
+     "simple": "Der Bruttolohn ist der Lohn vor allen Abzügen. Vom Brutto werden Lohnsteuer und mögliche weitere Steuern abgezogen. Außerdem werden Beiträge zur Krankenversicherung, Pflegeversicherung, Rentenversicherung und Arbeitslosenversicherung abgezogen. Der Nettolohn ist der Betrag, der nach den Abzügen auf das Konto ausgezahlt wird. Zuschläge für Nachtarbeit, Sonntagsarbeit oder Überstunden können den Bruttolohn erhöhen.",
+     "simpleFa": [
+      "مزد ناخالص مزد پیش از همه کسرها است.",
+      "از مبلغ ناخالص مالیات بر مزد و مالیات‌های احتمالی دیگر کسر می‌شود.",
+      "علاوه بر این، حق بیمه درمانی، بیمه مراقبت، بیمه بازنشستگی و بیمه بیکاری کسر می‌شود.",
+      "مزد خالص مبلغی است که پس از کسرها به حساب پرداخت می‌شود.",
+      "فوق‌العاده‌های شب‌کاری، کار یکشنبه یا اضافه‌کاری می‌توانند مزد ناخالص را افزایش دهند."
+     ],
+     "td": "Erläutern Sie den Unterschied zwischen Brutto und Netto und nennen Sie wichtige Abzüge und Zuschläge.",
+     "tdFa": [
+      "تفاوت میان ناخالص و خالص را توضیح دهید و کسرها و فوق‌العاده‌های مهم را نام ببرید."
+     ],
+     "terms": [
+      [
+       "Bruttolohn",
+       "حقوق ناخالص"
+      ],
+      [
+       "Nettolohn",
+       "حقوق خالص"
+      ],
+      [
+       "Lohnsteuer",
+       "مالیات بر حقوق"
+      ],
+      [
+       "Steuerklasse",
+       "طبقه مالیاتی"
+      ],
+      [
+       "Sozialversicherungsbeitrag",
+       "حق بیمه اجتماعی"
+      ],
+      [
+       "Zuschlag",
+       "فوق‌العاده/مبلغ اضافه"
+      ],
+      [
+       "Lohnabrechnung",
+       "فیش حقوقی"
+      ],
+      [
+       "Arbeitgeberanteil",
+       "سهم کارفرما از بیمه اجتماعی"
+      ]
+     ],
+     "tf": "تفاوت مزد ناخالص و خالص را توضیح بده و کسرها و فوق‌العاده‌های مهم را نام ببر.",
+     "trap": "Brutto ist nicht der Auszahlungsbetrag auf dem Konto. Nicht jeder Zuschlag ist automatisch steuerfrei, deshalb muss die Abrechnung genau geprüft werden.",
+     "trapFa": [
+      "مبلغ ناخالص مبلغ پرداختی به حساب نیست.",
+      "هر فوق‌العاده‌ای به‌طور خودکار معاف از مالیات نیست، به همین دلیل فیش حقوقی باید دقیق بررسی شود."
+     ]
+    },
+    {
+     "c": [
+      "arbeitszeit|werktag",
+      "pause|pausen",
+      "ruhezeit|ununterbrochene",
+      "urlaub|mindesturlaub",
+      "schicht|schichtarbeit",
+      "gesundheitsschutz|arbeitsschutz",
+      "werktage|erholung"
+     ],
+     "id": "wiso-6",
+     "label": "WiSo 6",
+     "mf": "عددها را نگه دار: کار معمولاً ۸ و حداکثر مشروط ۱۰ ساعت، استراحت ۳۰ یا ۴۵ دقیقه، آرامش ۱۱ ساعت و مرخصی قانونی ۴ هفته.",
+     "points": 10,
+     "pro": "Die werktägliche Arbeitszeit darf grundsätzlich acht Stunden nicht überschreiten. Sie kann auf bis zu zehn Stunden verlängert werden, wenn innerhalb von sechs Monaten oder 24 Wochen im Durchschnitt acht Stunden eingehalten werden. Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden sind mindestens 30 Minuten Pause vorgeschrieben. Bei mehr als neun Stunden Arbeit beträgt die Pause mindestens 45 Minuten und kann in Teilen von mindestens 15 Minuten genommen werden. Nach dem Dienst gilt grundsätzlich eine ununterbrochene Ruhezeit von mindestens elf Stunden. Abweichungen können durch Tarifverträge oder besondere gesetzliche Regeln möglich sein, müssen aber den Gesundheitsschutz beachten. Der gesetzliche Mindesturlaub beträgt 24 Werktage bei einer Sechstagewoche und entspricht vier Wochen Erholung. Wird ein Arbeitnehmer im Urlaub krank und meldet dies mit Bescheinigung, werden diese Krankheitstage nicht auf den Urlaub angerechnet.",
+     "proFa": [
+      "زمان کار روزانه در روزهای کاری اصولاً نباید از هشت ساعت بیشتر شود.",
+      "آن می‌تواند تا ده ساعت افزایش یابد، اگر ظرف شش ماه یا ۲۴ هفته به‌طور میانگین هشت ساعت رعایت شود.",
+      "در زمان کار بیش از شش تا نه ساعت، دست‌کم ۳۰ دقیقه استراحت مقرر شده است.",
+      "در کار بیش از نه ساعت، استراحت دست‌کم ۴۵ دقیقه است و می‌تواند در بخش‌هایی دست‌کم ۱۵ دقیقه‌ای گرفته شود.",
+      "پس از خدمت اصولاً زمان آرامش پیوسته‌ای دست‌کم یازده ساعته وجود دارد.",
+      "انحراف‌ها می‌توانند با قراردادهای جمعی یا مقررات قانونی خاص ممکن باشند، اما باید حفاظت سلامت را رعایت کنند.",
+      "حداقل مرخصی قانونی در هفته کاری شش‌روزه ۲۴ روز کاری است و برابر با چهار هفته استراحت است.",
+      "اگر کارمندی در مرخصی بیمار شود و این را با گواهی گزارش کند، این روزهای بیماری جزو مرخصی حساب نمی‌شوند."
+     ],
+     "sd": "Eine Sicherheitskraft arbeitet in wechselnden Schichten und hat oft lange Dienste in der Nacht. Sie fragt nach Höchstarbeitszeit, Pausen, Ruhezeit und ihrem gesetzlichen Urlaub.",
+     "sdFa": [
+      "یک نیروی امنیت در شیفت‌های متغیر کار می‌کند و اغلب خدمت‌های طولانی در شب دارد.",
+      "او درباره حداکثر زمان کار، استراحت‌ها، زمان آرامش و مرخصی قانونی خود سؤال می‌کند."
+     ],
+     "sf": "نیروی امنیت شیفت‌های متغیر و خدمت‌های طولانی شبانه دارد و درباره حداکثر زمان کار، استراحت، زمان آرامش و مرخصی قانونی می‌پرسد.",
+     "simple": "Die Arbeitszeit darf an einem Werktag regelmäßig höchstens acht Stunden betragen. Eine Verlängerung auf zehn Stunden ist nur unter bestimmten Bedingungen und mit Ausgleich möglich. Bei mehr als sechs Stunden Arbeit ist eine Pause von mindestens 30 Minuten nötig. Zwischen zwei Schichten gilt grundsätzlich eine Ruhezeit von mindestens elf Stunden. Der gesetzliche Mindesturlaub beträgt vier Wochen im Jahr.",
+     "simpleFa": [
+      "زمان کار در یک روز کاری به‌طور معمول حداکثر می‌تواند هشت ساعت باشد.",
+      "افزایش تا ده ساعت فقط تحت شرایط خاص و با جبران ممکن است.",
+      "در کار بیش از شش ساعت، استراحتی دست‌کم ۳۰ دقیقه‌ای لازم است.",
+      "میان دو شیفت اصولاً زمان آرامشی دست‌کم یازده ساعته وجود دارد.",
+      "حداقل مرخصی قانونی چهار هفته در سال است."
+     ],
+     "td": "Beschreiben Sie fünf wichtige Regeln zu Arbeitszeit, Pausen, Ruhezeit und Urlaub.",
+     "tdFa": [
+      "پنج قانون مهم درباره زمان کار، استراحت‌ها، زمان آرامش و مرخصی را شرح دهید."
+     ],
+     "terms": [
+      [
+       "Arbeitszeit",
+       "ساعت کاری"
+      ],
+      [
+       "Höchstarbeitszeit",
+       "حداکثر ساعت کاری"
+      ],
+      [
+       "Pause",
+       "استراحت بین کار"
+      ],
+      [
+       "Ruhezeit",
+       "زمان استراحت بین شیفت‌ها"
+      ],
+      [
+       "Mindesturlaub",
+       "حداقل مرخصی سالانه"
+      ],
+      [
+       "Werktag",
+       "روز کاری هفته"
+      ],
+      [
+       "Schichtarbeit",
+       "کار شیفتی"
+      ],
+      [
+       "Arbeitsunfähigkeitsbescheinigung",
+       "گواهی ناتوانی از کار/بیماری"
+      ]
+     ],
+     "tf": "پنج قانون مهم درباره زمان کار، استراحت، زمان آرامش و مرخصی را شرح بده.",
+     "trap": "Eine Pause muss die Arbeit wirklich unterbrechen und Erholung ermöglichen. Schichtarbeit hebt Arbeitsschutz, Ruhezeit und Urlaub nicht automatisch auf.",
+     "trapFa": [
+      "استراحت باید کار را واقعاً قطع کند و امکان بازیابی بدهد.",
+      "کار شیفتی حفاظت کار، زمان آرامش و مرخصی را به‌طور خودکار از بین نمی‌برد."
+     ]
+    },
+    {
+     "id": "wiso-7",
+     "label": "WiSo 7",
+     "points": 10,
+     "sd": "In einem Betrieb streiten Arbeitgeber und Arbeitnehmer über Lohn und Arbeitszeit.",
+     "sf": "در یک شرکت کارفرما و کارکنان درباره حقوق و ساعت کاری اختلاف دارند.",
+     "sdFa": [
+      "در یک شرکت کارفرما و کارکنان درباره حقوق و ساعت کاری اختلاف دارند."
+     ],
+     "td": "Erläutern Sie Tarifvertrag und Gewerkschaft.",
+     "tf": "قرارداد جمعی کار و اتحادیه کارگری را توضیح بده.",
+     "tdFa": [
+      "قرارداد جمعی کار و اتحادیه کارگری را توضیح بده."
+     ],
+     "simple": "Ein Tarifvertrag regelt Lohn und Arbeitsbedingungen für viele Arbeitnehmer. Arbeitgeber und Gewerkschaften verhandeln den Tarifvertrag. Eine Gewerkschaft vertritt die Interessen der Arbeitnehmer. Der Tarifvertrag schafft klare und gleiche Regeln. Er kann Konflikte im Betrieb verringern.",
+     "simpleFa": [
+      "قرارداد جمعی کار حقوق و شرایط کار بسیاری از کارکنان را تنظیم می‌کند.",
+      "کارفرمایان و اتحادیه‌های کارگری درباره قرارداد جمعی مذاکره می‌کنند.",
+      "اتحادیه کارگری از منافع کارکنان نمایندگی می‌کند.",
+      "قرارداد جمعی مقررات روشن و برابر ایجاد می‌کند.",
+      "می‌تواند اختلاف‌ها در شرکت را کمتر کند."
+     ],
+     "pro": "Ein Tarifvertrag wird zwischen Arbeitgebern oder Arbeitgeberverbänden und Gewerkschaften geschlossen. Er regelt zum Beispiel Lohn, Arbeitszeit, Urlaub und Zuschläge. Die Gewerkschaft vertritt Arbeitnehmer gemeinsam und verhandelt für sie. Tarifregeln geben Sicherheit und verhindern ungleiche Behandlung. Gesetzliche Mindeststandards dürfen durch einen Tarifvertrag nicht unterschritten werden. Einzelne Arbeitsverträge können bessere Bedingungen enthalten. Bei Streit hilft die gemeinsame Vertretung den Arbeitnehmern.",
+     "proFa": [
+      "قرارداد جمعی میان کارفرمایان یا انجمن‌های کارفرمایی و اتحادیه‌های کارگری بسته می‌شود.",
+      "برای مثال حقوق، ساعت کاری، مرخصی و فوق‌العاده‌ها را تنظیم می‌کند.",
+      "اتحادیه به‌صورت جمعی از کارکنان نمایندگی و برای آن‌ها مذاکره می‌کند.",
+      "مقررات جمعی امنیت می‌دهند و از رفتار نابرابر جلوگیری می‌کنند.",
+      "حداقل‌های قانونی نباید با قرارداد جمعی کمتر شوند.",
+      "قراردادهای فردی کار می‌توانند شرایط بهتری داشته باشند.",
+      "هنگام اختلاف، نمایندگی جمعی به کارکنان کمک می‌کند."
+     ],
+     "mf": "قرارداد جمعی حقوق و شرایط کار را تنظیم می‌کند؛ اتحادیه از کارکنان نمایندگی می‌کند.",
+     "trap": "Ein Tarifvertrag ist kein einzelner Arbeitsvertrag.",
+     "trapFa": [
+      "قرارداد جمعی، قرارداد فردی کار نیست."
+     ],
+     "c": [
+      "tarifvertrag|lohn|arbeitsbedingungen",
+      "gewerkschaft|interessen|arbeitnehmer",
+      "verhandeln|arbeitgeber",
+      "urlaub|zuschläge|arbeitszeit",
+      "mindeststandard|gesetz"
+     ],
+     "terms": [
+      [
+       "Arbeitsvertrag",
+       "قرارداد کار"
+      ],
+      [
+       "Arbeitnehmer",
+       "کارمند/کارگر"
+      ],
+      [
+       "Arbeitgeber",
+       "کارفرما"
+      ],
+      [
+       "Zuschlag",
+       "فوق‌العاده/مبلغ اضافه"
+      ],
+      [
+       "Interessenvertretung",
+       "نمایندگی منافع کارکنان"
+      ]
+     ]
+    },
+    {
+     "id": "wiso-8",
+     "label": "WiSo 8",
+     "points": 10,
+     "sd": "Ein Auszubildender beginnt seine Ausbildung in einem Sicherheitsunternehmen.",
+     "sf": "یک کارآموز آموزش خود را در یک شرکت امنیتی شروع می‌کند.",
+     "sdFa": [
+      "یک کارآموز آموزش خود را در یک شرکت امنیتی شروع می‌کند."
+     ],
+     "td": "Erläutern Sie wichtige Rechte und Pflichten im Ausbildungsverhältnis.",
+     "tf": "حقوق و وظایف مهم در رابطه کارآموزی را توضیح بده.",
+     "tdFa": [
+      "حقوق و وظایف مهم در رابطه کارآموزی را توضیح بده."
+     ],
+     "simple": "Der Ausbildungsbetrieb muss den Beruf richtig vermitteln. Der Auszubildende muss lernen und Anweisungen beachten. Beide Seiten müssen den Ausbildungsvertrag einhalten. Der Auszubildende erhält eine Ausbildungsvergütung. Bei Problemen helfen Ausbilder, Berufsschule und Kammer.",
+     "simpleFa": [
+      "شرکت آموزشی باید حرفه را درست آموزش دهد.",
+      "کارآموز باید یاد بگیرد و دستورها را رعایت کند.",
+      "هر دو طرف باید قرارداد کارآموزی را رعایت کنند.",
+      "کارآموز دستمزد کارآموزی دریافت می‌کند.",
+      "هنگام مشکل، مربی، مدرسه حرفه‌ای و اتاق صنایع و بازرگانی کمک می‌کنند."
+     ],
+     "pro": "Der Ausbildungsbetrieb muss geeignete Ausbilder, Arbeitsmittel und einen Ausbildungsplan bereitstellen. Der Auszubildende muss regelmäßig teilnehmen, sorgfältig arbeiten und die Berufsschule besuchen. Beide Seiten müssen respektvoll zusammenarbeiten und Regeln einhalten. Der Betrieb zahlt eine angemessene Ausbildungsvergütung und gewährt Urlaub. Der Auszubildende darf nicht nur für einfache Hilfsarbeiten eingesetzt werden. Bei Konflikten sollte zuerst ein Gespräch mit dem Ausbilder stattfinden. Die zuständige Kammer kann beraten und vermitteln.",
+     "proFa": [
+      "شرکت آموزشی باید مربیان مناسب، وسایل کار و برنامه آموزش فراهم کند.",
+      "کارآموز باید منظم شرکت کند، با دقت کار کند و به مدرسه حرفه‌ای برود.",
+      "هر دو طرف باید محترمانه همکاری کنند و مقررات را رعایت کنند.",
+      "شرکت دستمزد مناسب کارآموزی می‌پردازد و مرخصی می‌دهد.",
+      "نباید از کارآموز فقط برای کارهای ساده کمکی استفاده شود.",
+      "هنگام اختلاف اول باید با مربی صحبت شود.",
+      "اتاق مسئول می‌تواند مشاوره دهد و میانجی‌گری کند."
+     ],
+     "mf": "شرکت آموزش و دستمزد می‌دهد؛ کارآموز یاد می‌گیرد، منظم است و مقررات را رعایت می‌کند.",
+     "trap": "Ausbildung ist Lernen und nicht nur billige Arbeit.",
+     "trapFa": [
+      "کارآموزی یادگیری است و فقط کار ارزان نیست."
+     ],
+     "c": [
+      "ausbildungsbetrieb|vermitteln|ausbilder",
+      "auszubildender|lernen|berufsschule",
+      "vertrag|einhalten",
+      "vergütung|urlaub",
+      "kammer|beratung|konflikt"
+     ],
+     "terms": [
+      [
+       "Arbeitsvertrag",
+       "قرارداد کار"
+      ],
+      [
+       "Arbeitgeber",
+       "کارفرما"
+      ],
+      [
+       "Arbeitnehmer",
+       "کارمند/کارگر"
+      ],
+      [
+       "Betriebsrat",
+       "شورای کارکنان"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kunde",
+   "number": 5,
+   "icon": "🤝",
+   "shortFa": "گفت‌وگوی مشتری",
+   "titleDe": "Sicherheitsorientiertes Kundengespräch",
+   "titleFa": "گفت‌وگوی مشتری با محوریت امنیت",
+   "partFa": "بخش 2 امتحان",
+   "minutes": 30,
+   "weight": 20,
+   "formDe": "Gesprächssimulation auf Grundlage des eigenen Konzepts.",
+   "formFa": "شبیه‌سازی گفت‌وگو بر اساس کانسپت خودت.",
+   "goalFa": "کانسپت را روشن معرفی کن، نیاز و اعتراض مشتری را بفهم، فایده و جایگزین را توضیح بده و قدم بعدی را توافق کن.",
+   "sourceFa": "برای این بخش نمونه‌سؤال واقعی فرستاده نشده است؛ تمرین‌ها شبیه‌سازی مشابه سبک امتحان‌اند، نه سؤال رسمی IHK، و متن جواب گفت‌وگو نوشته شده است.",
+   "structure": [
+    [
+     "Guten Tag, vielen Dank für Ihre Zeit.",
+     "روز بخیر، از وقتی که گذاشتید بسیار سپاسگزارم."
+    ],
+    [
+     "Ich verstehe Ihren Wunsch und Ihre Sorge.",
+     "خواسته و نگرانی شما را درک می‌کنم."
+    ],
+    [
+     "Unser Konzept schützt Menschen, Werte und den Ablauf.",
+     "کانسپت ما از انسان‌ها، ارزش‌ها و روند کار محافظت می‌کند."
+    ],
+    [
+     "Ich erkläre den Nutzen und eine passende Alternative.",
+     "فایده و یک جایگزین مناسب را توضیح می‌دهم."
+    ],
+    [
+     "Wir vereinbaren den nächsten Schritt und einen festen Termin.",
+     "قدم بعدی و یک زمان مشخص را توافق می‌کنیم."
+    ]
+   ],
+   "tasks": [
+    {
+     "id": "kunde-1",
+     "label": "Kundengespräch 1",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie stellen einem Kunden Ihr Sicherheitskonzept für ein Lager mit wertvollen Waren vor. Der Kunde findet zwei Sicherheitskräfte in der Nacht zu teuer.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ طرح امنیت انبار را معرفی می‌کنی و مشتری دو نیروی شب را گران می‌داند.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما طرح امنیتی خود برای یک انبار با کالاهای ارزشمند را به یک مشتری معرفی می‌کنید.",
+      "مشتری دو نیروی امنیتی در شب را بیش از حد گران می‌داند."
+     ],
+     "td": "Führen Sie ein sicherheitsorientiertes Kundengespräch und erklären Sie den Nutzen der Bewachung. Reagieren Sie ruhig auf den Kosteneinwand und vereinbaren Sie einen nächsten Schritt.",
+     "tf": "گفت‌وگوی امنیتی با مشتری انجام بده، فایدهٔ نگهبانی را توضیح بده، به اعتراض هزینه آرام پاسخ بده و قدم بعدی را توافق کن.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری‌محور با جهت‌گیری امنیتی انجام دهید و فایدهٔ نگهبانی را توضیح دهید.",
+      "به اعتراض مربوط به هزینه آرام واکنش نشان دهید و یک قدم بعدی را توافق کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag und vielen Dank für das Gespräch. Sicherheitskraft: Ich verstehe Ihre Sorge wegen der hohen Kosten. Sicherheitskraft: Zwei Kräfte schützen Ihre Waren und helfen im Notfall sofort. Sicherheitskraft: Wir können zuerst eine kurze Probephase vereinbaren. Kunde: Gut, damit bin ich einverstanden. Sicherheitskraft: Ich sende Ihnen heute den angepassten Plan zu.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر و از این گفت‌وگو بسیار سپاسگزارم.",
+      "نیروی امنیت: نگرانی شما دربارهٔ هزینه‌های بالا را درک می‌کنم.",
+      "نیروی امنیت: دو نیرو از کالاهای شما محافظت می‌کنند و در شرایط اضطراری فوراً کمک می‌کنند.",
+      "نیروی امنیت: ما می‌توانیم ابتدا یک دورهٔ آزمایشی کوتاه را توافق کنیم.",
+      "مشتری: خوب است، با این موضوع موافقم.",
+      "نیروی امنیت: امروز طرح اصلاح‌شده را برای شما می‌فرستم."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich stelle Ihnen unser Sicherheitskonzept für Ihr Lager vor. Kunde: Zwei Sicherheitskräfte in der Nacht sind mir zu teuer. Sicherheitskraft: Ich verstehe Ihre Sorge und wir prüfen die Kosten gemeinsam. Sicherheitskraft: Die Kräfte kontrollieren Tore und Zugänge und schrecken Täter ab. Sicherheitskraft: Eine Kraft allein kann bei einem Alarm nicht gleichzeitig das Tor sichern. Sicherheitskraft: Wir können mit einer Probephase von einem Monat beginnen. Sicherheitskraft: Danach werten wir Vorfälle und Kontrollen gemeinsam aus und passen das Konzept an. Kunde: Gut, die Probephase ist für mich eine faire Lösung. Sicherheitskraft: Ich sende Ihnen heute den Plan mit allen Kosten und wir vereinbaren morgen den Start.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، طرح امنیتی ما برای انبار شما را به شما معرفی می‌کنم.",
+      "مشتری: دو نیروی امنیتی در شب برای من بیش از حد گران است.",
+      "نیروی امنیت: نگرانی شما را درک می‌کنم و هزینه‌ها را با هم بررسی می‌کنیم.",
+      "نیروی امنیت: نیروها دروازه‌ها و ورودی‌ها را کنترل می‌کنند و مجرمان را می‌ترسانند و دور می‌کنند.",
+      "نیروی امنیت: یک نیرو به‌تنهایی نمی‌تواند هنگام هشدار هم‌زمان دروازه را هم امن نگه دارد.",
+      "نیروی امنیت: ما می‌توانیم با یک دورهٔ آزمایشی یک‌ماهه شروع کنیم.",
+      "نیروی امنیت: پس از آن، حوادث و کنترل‌ها را با هم ارزیابی می‌کنیم و طرح را اصلاح می‌کنیم.",
+      "مشتری: خوب است، دورهٔ آزمایشی برای من یک راه‌حل منصفانه است.",
+      "نیروی امنیت: امروز طرح را با همهٔ هزینه‌ها برای شما می‌فرستم و فردا زمان شروع را توافق می‌کنیم."
+     ],
+     "mf": "سلام و معرفی طرح، درک هزینه، فایدهٔ دو نیرو، دورهٔ آزمایشی، ارزیابی مشترک و توافق برای شروع.",
+     "trap": "Streichen Sie Personal nicht ohne eine neue Prüfung der Risiken. Versprechen Sie keine vollständige Sicherheit und sprechen Sie nicht nur über den Preis.",
+     "trapFa": [
+      "بدون بررسی تازهٔ خطرها، نیروها را حذف نکنید.",
+      "امنیت کامل را قول ندهید و فقط دربارهٔ قیمت صحبت نکنید."
+     ],
+     "c": [
+      "kosten|teuer|preis",
+      "verstehen|sorge",
+      "nutzen|schutz|waren",
+      "probephase|alternative",
+      "plan|start|vereinbaren"
+     ],
+     "terms": [
+      [
+       "Sicherheitskonzept",
+       "کانسپت/طرح امنیتی"
+      ],
+      [
+       "Kosteneinwand",
+       "اعتراض به هزینه"
+      ],
+      [
+       "Nutzen",
+       "فایده/مزیت"
+      ],
+      [
+       "Probephase",
+       "دوره آزمایشی اجرا"
+      ],
+      [
+       "Zugang",
+       "دسترسی/ورودی"
+      ],
+      [
+       "Alarm",
+       "هشدار/آژیر"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-2",
+     "label": "Kundengespräch 2",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie stellen einem Kunden Ihr Sicherheitskonzept für eine Veranstaltung mit achthundert Gästen vor. Der Kunde möchte statt sechs nur drei Sicherheitskräfte einsetzen.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ طرح امنیت یک مراسم با هشتصد مهمان را معرفی می‌کنی و مشتری به‌جای شش نیرو فقط سه نیرو می‌خواهد.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما طرح امنیتی خود برای یک مراسم با هشتصد مهمان را به یک مشتری معرفی می‌کنید.",
+      "مشتری می‌خواهد به‌جای شش نیروی امنیتی فقط سه نیرو به کار بگیرد."
+     ],
+     "td": "Führen Sie ein sicherheitsorientiertes Kundengespräch und erklären Sie die notwendige Personalstärke. Bieten Sie eine sichere Alternative an und vereinbaren Sie einen nächsten Schritt.",
+     "tf": "گفت‌وگوی امنیتی با مشتری انجام بده، تعداد لازم نیروها را توضیح بده، جایگزین امن پیشنهاد کن و قدم بعدی را توافق کن.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری‌محور با جهت‌گیری امنیتی انجام دهید و تعداد لازم نیروها را توضیح دهید.",
+      "یک جایگزین امن پیشنهاد کنید و یک قدم بعدی را توافق کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag und vielen Dank für Ihre Zeit. Sicherheitskraft: Ich verstehe, dass Sie Personal und Kosten sparen möchten. Sicherheitskraft: Genügend Kräfte sorgen für einen sicheren Einlass und freie Notausgänge. Sicherheitskraft: Wir können mehr Kräfte nur zu den Stoßzeiten einsetzen. Kunde: Das ist eine gute und sichere Lösung. Sicherheitskraft: Ich passe den Einsatzplan heute an und sende ihn Ihnen zu.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر و از وقتی که گذاشتید بسیار سپاسگزارم.",
+      "نیروی امنیت: درک می‌کنم که می‌خواهید در نیرو و هزینه صرفه‌جویی کنید.",
+      "نیروی امنیت: نیروهای کافی ورودی امن و خروجی‌های اضطراری آزاد را تضمین می‌کنند.",
+      "نیروی امنیت: ما می‌توانیم فقط در ساعت‌های شلوغ نیروهای بیشتری به کار بگیریم.",
+      "مشتری: این یک راه‌حل خوب و امن است.",
+      "نیروی امنیت: امروز برنامهٔ عملیات را اصلاح می‌کنم و برای شما می‌فرستم."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich stelle Ihnen unser Sicherheitskonzept für Ihre Veranstaltung vor. Kunde: Ich möchte statt sechs nur drei Sicherheitskräfte einsetzen. Sicherheitskraft: Ich verstehe Ihren Wunsch, aber die Sicherheit der Gäste hat Vorrang. Sicherheitskraft: Drei Kräfte können Einlass, Bühne und Notausgänge nicht gleichzeitig kontrollieren. Sicherheitskraft: Bei Gedränge oder einem Notfall wäre die Hilfe zu langsam. Sicherheitskraft: Wir setzen sechs Kräfte zu den Stoßzeiten und weniger Kräfte in ruhigen Zeiten ein. Sicherheitskraft: So bleiben alle wichtigen Bereiche besetzt und die Kosten sinken trotzdem. Kunde: Einverstanden, diese Lösung passt zu unserem Budget. Sicherheitskraft: Ich erstelle heute den neuen Einsatzplan und stimme ihn mit Ihnen ab.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، طرح امنیتی ما برای مراسم شما را به شما معرفی می‌کنم.",
+      "مشتری: می‌خواهم به‌جای شش نیروی امنیتی فقط سه نیرو به کار بگیرم.",
+      "نیروی امنیت: خواستهٔ شما را درک می‌کنم، اما امنیت مهمانان اولویت دارد.",
+      "نیروی امنیت: سه نیرو نمی‌توانند ورودی، صحنه و خروجی‌های اضطراری را هم‌زمان کنترل کنند.",
+      "نیروی امنیت: هنگام ازدحام یا یک شرایط اضطراری، کمک بیش از حد دیر می‌رسد.",
+      "نیروی امنیت: ما در ساعت‌های شلوغ شش نیرو و در زمان‌های آرام نیروهای کمتری به کار می‌گیریم.",
+      "نیروی امنیت: به این ترتیب همهٔ بخش‌های مهم پوشش داده می‌شوند و با این حال هزینه‌ها کم می‌شود.",
+      "مشتری: موافقم، این راه‌حل با بودجهٔ ما سازگار است.",
+      "نیروی امنیت: امروز برنامهٔ عملیات تازه را تهیه می‌کنم و آن را با شما هماهنگ می‌کنم."
+     ],
+     "mf": "امنیت مهمانان اول است؛ ورودی و خروجی اضطراری پوشش می‌خواهد و نیروی بیشتر در ساعت شلوغ هزینه را کنترل می‌کند.",
+     "trap": "Reduzieren Sie Personal nicht ohne eine neue Gefährdungsbeurteilung. Blockieren Sie Notausgänge niemals mit Absperrungen oder Material.",
+     "trapFa": [
+      "بدون ارزیابی تازهٔ خطرها، تعداد نیروها را کم نکنید.",
+      "خروجی‌های اضطراری را هرگز با موانع یا وسایل مسدود نکنید."
+     ],
+     "c": [
+      "personal|kosten",
+      "gaeste|sicherheit",
+      "einlass|notausgaenge",
+      "stosszeiten|alternative",
+      "einsatzplan|vereinbaren"
+     ],
+     "terms": [
+      [
+       "Veranstaltung",
+       "مراسم/رویداد"
+      ],
+      [
+       "Personalstärke",
+       "تعداد نیروها"
+      ],
+      [
+       "Einlass",
+       "ورود/پذیرش ورودی"
+      ],
+      [
+       "Notausgang",
+       "خروج اضطراری"
+      ],
+      [
+       "Stoßzeit",
+       "ساعت اوج شلوغی"
+      ],
+      [
+       "Einsatzplan",
+       "برنامه عملیات"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-3",
+     "label": "Kundengespräch 3",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie stellen einem Kunden Ihr Sicherheitskonzept für ein Einzelhandelsgeschäft vor. Der Kunde möchte Kameras in allen Räumen, auch in Umkleiden und Pausenräumen.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ طرح امنیت فروشگاه را معرفی می‌کنی و مشتری در همهٔ اتاق‌ها، حتی اتاق پرو و استراحت، دوربین می‌خواهد.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما طرح امنیتی خود برای یک فروشگاه خرده‌فروشی را به یک مشتری معرفی می‌کنید.",
+      "مشتری در همهٔ اتاق‌ها، حتی در اتاق‌های پرو و اتاق‌های استراحت، دوربین می‌خواهد."
+     ],
+     "td": "Führen Sie ein sicherheitsorientiertes Kundengespräch und erklären Sie Nutzen und Grenzen der Videoüberwachung. Schützen Sie die Privatsphäre und vereinbaren Sie einen nächsten Schritt.",
+     "tf": "گفت‌وگوی امنیتی با مشتری انجام بده، فایده و مرزهای نظارت تصویری را توضیح بده، از حریم خصوصی محافظت کن و قدم بعدی را توافق کن.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری‌محور با جهت‌گیری امنیتی انجام دهید و فایده و مرزهای نظارت تصویری را توضیح دهید.",
+      "از حریم خصوصی محافظت کنید و یک قدم بعدی را توافق کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag und vielen Dank für das Gespräch. Sicherheitskraft: Ich verstehe, dass Sie Diebstähle verhindern möchten. Sicherheitskraft: Kameras an Eingang und Kasse schützen Waren und Personal. Sicherheitskraft: Wir filmen nur Eingang und Kasse und nutzen zusätzlich Spiegel und Kontrollgänge. Kunde: Gut, so schützen wir Kunden und Personal. Sicherheitskraft: Ich sende Ihnen heute den Plan und wir lassen ihn vom Datenschutzbeauftragten prüfen.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر و از این گفت‌وگو بسیار سپاسگزارم.",
+      "نیروی امنیت: درک می‌کنم که می‌خواهید از دزدی‌ها جلوگیری کنید.",
+      "نیروی امنیت: دوربین‌ها در ورودی و صندوق از کالاها و کارکنان محافظت می‌کنند.",
+      "نیروی امنیت: ما فقط از ورودی و صندوق فیلم می‌گیریم و علاوه بر آن از آینه‌ها و گشت‌های کنترلی استفاده می‌کنیم.",
+      "مشتری: خوب است، به این ترتیب از مشتریان و کارکنان محافظت می‌کنیم.",
+      "نیروی امنیت: امروز طرح را برای شما می‌فرستم و می‌گذاریم مسئول حفاظت از داده‌ها آن را بررسی کند."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich stelle Ihnen unser Kamerakonzept für Ihr Geschäft vor. Kunde: Ich möchte Kameras in allen Räumen, auch in den Umkleiden. Sicherheitskraft: Ich verstehe Ihr Ziel, aber die Privatsphäre der Kunden müssen wir schützen. Sicherheitskraft: Kameras an Eingang, Kasse und Lager helfen gegen Diebstahl. Sicherheitskraft: Auf Schildern informieren wir alle Personen klar über die Videoüberwachung. Sicherheitskraft: Nur berechtigte Personen dürfen die Aufnahmen sehen. Sicherheitskraft: Wir speichern die Aufnahmen nur kurz und löschen sie danach sicher. Kunde: Einverstanden, wir filmen nur die öffentlichen Bereiche und das Lager. Sicherheitskraft: Ich erstelle den Plan und lasse ihn vor dem Start vom Datenschutzbeauftragten prüfen.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، طرح دوربین ما برای فروشگاه شما را به شما معرفی می‌کنم.",
+      "مشتری: من در همهٔ اتاق‌ها، حتی در اتاق‌های پرو، دوربین می‌خواهم.",
+      "نیروی امنیت: هدف شما را درک می‌کنم، اما باید از حریم خصوصی مشتریان محافظت کنیم.",
+      "نیروی امنیت: دوربین‌ها در ورودی، صندوق و انبار در برابر دزدی کمک می‌کنند.",
+      "نیروی امنیت: ما روی تابلوها همهٔ افراد را به‌روشنی دربارهٔ نظارت تصویری آگاه می‌کنیم.",
+      "نیروی امنیت: فقط افراد مجاز اجازه دارند فیلم‌ها را ببینند.",
+      "نیروی امنیت: ما فیلم‌ها را فقط مدت کوتاهی نگه می‌داریم و پس از آن به‌طور امن حذف می‌کنیم.",
+      "مشتری: موافقم، ما فقط از بخش‌های عمومی و انبار فیلم می‌گیریم.",
+      "نیروی امنیت: طرح را تهیه می‌کنم و پیش از شروع می‌گذارم مسئول حفاظت از داده‌ها آن را بررسی کند."
+     ],
+     "mf": "دوربین فقط در ورودی، صندوق و انبار؛ تابلو، دسترسی محدود، حذف سریع و هیچ دوربینی در جای خصوصی.",
+     "trap": "Filmen Sie niemals in Umkleiden, Toiletten oder Pausenräumen. Geben Sie Aufnahmen nicht ohne Berechtigung an andere Personen weiter.",
+     "trapFa": [
+      "هرگز در اتاق‌های پرو، توالت‌ها یا اتاق‌های استراحت فیلم نگیرید.",
+      "فیلم‌ها را بدون اجازه به افراد دیگر ندهید."
+     ],
+     "c": [
+      "diebstahl|schutz",
+      "kamera|eingang|kasse",
+      "privatsphaere|umkleide",
+      "schild|videoueberwachung",
+      "datenschutz|loeschen|berechtigt"
+     ],
+     "terms": [
+      [
+       "Einzelhandel",
+       "خرده‌فروشی"
+      ],
+      [
+       "Videoüberwachung",
+       "نظارت ویدئویی"
+      ],
+      [
+       "Privatsphäre",
+       "حریم خصوصی"
+      ],
+      [
+       "Umkleide",
+       "رختکن"
+      ],
+      [
+       "Datenschutzbeauftragter",
+       "مسئول حفاظت از داده‌ها"
+      ],
+      [
+       "Aufnahme",
+       "پذیرش"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-4",
+     "label": "Kundengespräch 4",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie sprechen in einer Notaufnahme mit einem Angehörigen einer Patientin. Er ist wegen der langen Wartezeit wütend und verlangt eine sofortige Behandlung.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ در اورژانس با همراه یک بیمار زن صحبت می‌کنی که به‌خاطر انتظار طولانی عصبانی است و درمان فوری می‌خواهد.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما در بخش اورژانس با همراه یک بیمار زن صحبت می‌کنید.",
+      "او به‌خاطر زمان انتظار طولانی عصبانی است و درمان فوری می‌خواهد."
+     ],
+     "td": "Führen Sie ein ruhiges Kundengespräch und erklären Sie die Reihenfolge der Behandlung. Bieten Sie konkrete Hilfe an und vereinbaren Sie eine regelmäßige Information.",
+     "tf": "گفت‌وگوی آرام انجام بده، ترتیب درمان را توضیح بده، کمک مشخص پیشنهاد کن و اطلاع‌رسانی منظم را توافق کن.",
+     "tdFa": [
+      "یک گفت‌وگوی آرام با مشتری انجام دهید و ترتیب درمان را توضیح دهید.",
+      "کمک مشخص پیشنهاد کنید و یک اطلاع‌رسانی منظم را توافق کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag, ich bin von der Sicherheit und helfe Ihnen gern. Sicherheitskraft: Ich verstehe Ihre Sorge und Ihre Wut wegen der langen Wartezeit. Sicherheitskraft: Eine ruhige Reihenfolge hilft dem medizinischen Team, allen Patienten zu helfen. Sicherheitskraft: Ich frage jetzt die Pflegekraft nach dem aktuellen Stand für Ihre Mutter. Angehöriger: Gut, bitte sagen Sie mir bald Bescheid. Sicherheitskraft: Ich komme in fünfzehn Minuten wieder und informiere Sie erneut.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر، من از بخش امنیت هستم و با کمال میل به شما کمک می‌کنم.",
+      "نیروی امنیت: نگرانی و خشم شما به‌خاطر زمان انتظار طولانی را درک می‌کنم.",
+      "نیروی امنیت: یک ترتیب آرام به تیم پزشکی کمک می‌کند به همهٔ بیماران کمک کند.",
+      "نیروی امنیت: اکنون از پرستار دربارهٔ وضعیت فعلی مادر شما می‌پرسم.",
+      "همراه بیمار: خوب است، لطفاً به‌زودی به من خبر بدهید.",
+      "نیروی امنیت: پانزده دقیقهٔ دیگر برمی‌گردم و دوباره به شما اطلاع می‌دهم."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich sehe, dass Sie sich große Sorgen um Ihre Mutter machen. Angehöriger: Wir warten seit drei Stunden und niemand hilft uns. Sicherheitskraft: Es tut mir leid, und ich nehme Ihre Beschwerde ernst. Sicherheitskraft: Die Reihenfolge entscheidet das medizinische Team nach der Dringlichkeit. Sicherheitskraft: Ich darf keine Behandlungszeit versprechen, aber ich frage sofort nach dem Stand. Sicherheitskraft: Wenn es Ihrer Mutter schlechter geht, melden Sie sich bitte sofort bei mir oder der Pflegekraft. Sicherheitskraft: Sie können hier in Ruhe sitzen und ich informiere Sie regelmäßig. Angehöriger: Gut, ich warte hier und bleibe ruhig. Sicherheitskraft: Vielen Dank, ich komme in fünfzehn Minuten mit einer neuen Information zurück.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، می‌بینم که برای مادرتان خیلی نگران هستید.",
+      "همراه بیمار: ما سه ساعت است منتظریم و هیچ‌کس به ما کمک نمی‌کند.",
+      "نیروی امنیت: متأسفم و شکایت شما را جدی می‌گیرم.",
+      "نیروی امنیت: تیم پزشکی ترتیب را بر اساس فوریت تعیین می‌کند.",
+      "نیروی امنیت: اجازه ندارم زمان درمان را قول بدهم، اما فوراً دربارهٔ وضعیت می‌پرسم.",
+      "نیروی امنیت: اگر حال مادرتان بدتر شد، لطفاً فوراً به من یا پرستار خبر بدهید.",
+      "نیروی امنیت: شما می‌توانید اینجا در آرامش بنشینید و من مرتب به شما اطلاع می‌دهم.",
+      "همراه بیمار: خوب است، اینجا منتظر می‌مانم و آرام می‌مانم.",
+      "نیروی امنیت: بسیار سپاسگزارم، پانزده دقیقهٔ دیگر با یک خبر تازه برمی‌گردم."
+     ],
+     "mf": "همدلی و عذرخواهی، ترتیب بر اساس فوریت پزشکی، قول ندادن زمان درمان، پرسیدن وضعیت و اطلاع‌رسانی منظم.",
+     "trap": "Versprechen Sie keine Behandlungszeit und treffen Sie keine medizinische Entscheidung. Werden Sie nicht laut und fassen Sie die Person nicht ohne Notwendigkeit an.",
+     "trapFa": [
+      "زمان درمان را قول ندهید و تصمیم پزشکی نگیرید.",
+      "صدایتان را بلند نکنید و بدون ضرورت به آن شخص دست نزنید."
+     ],
+     "c": [
+      "sorge|verstehen",
+      "wartezeit|beschwerde",
+      "medizinisches team|dringlichkeit",
+      "information|pflegekraft",
+      "ruhig|regelmaessig"
+     ],
+     "terms": [
+      [
+       "Notaufnahme",
+       "اورژانس بیمارستان"
+      ],
+      [
+       "Wartezeit",
+       "زمان انتظار"
+      ],
+      [
+       "Angehöriger",
+       "عضو خانواده/همراه بیمار"
+      ],
+      [
+       "Dringlichkeit",
+       "فوریت"
+      ],
+      [
+       "Pflegekraft",
+       "نیروی پرستاری/مراقبت"
+      ],
+      [
+       "Deeskalation",
+       "تنش‌زدایی"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-5",
+     "label": "Kundengespräch 5",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie stellen dem Leiter einer Flüchtlingsunterkunft Ihr Sicherheitskonzept vor. Er verlangt strenge Kontrollen und laute Anweisungen vor allen Bewohnern.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ طرح امنیت محل اسکان پناهندگان را به مدیر معرفی می‌کنی و او کنترل سخت و دستور با صدای بلند جلوی همهٔ ساکنان می‌خواهد.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما طرح امنیتی خود را به مدیر یک محل اسکان پناهندگان معرفی می‌کنید.",
+      "او کنترل‌های سخت و دستورهای با صدای بلند در برابر همهٔ ساکنان را می‌خواهد."
+     ],
+     "td": "Führen Sie ein sicherheitsorientiertes Kundengespräch und erklären Sie klare Regeln mit Würde und verständlicher Sprache. Bieten Sie eine respektvolle Alternative an und vereinbaren Sie den nächsten Schritt.",
+     "tf": "گفت‌وگوی امنیتی با مشتری انجام بده، قوانین روشن را با حفظ کرامت و زبان قابل فهم توضیح بده، جایگزین محترمانه پیشنهاد کن و قدم بعدی را توافق کن.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری‌محور با جهت‌گیری امنیتی انجام دهید و قوانین روشن را با کرامت و زبان قابل فهم توضیح دهید.",
+      "یک جایگزین محترمانه پیشنهاد کنید و قدم بعدی را توافق کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag und vielen Dank für das Gespräch. Sicherheitskraft: Ich verstehe, dass Sie klare Regeln und Ruhe im Haus brauchen. Sicherheitskraft: Respektvolle Sprache schafft Vertrauen und verhindert viele Konflikte. Sicherheitskraft: Wir erklären die Regeln einfach, mehrsprachig und in einem ruhigen Gespräch. Kunde: Gut, so bleiben die Regeln klar und fair. Sicherheitskraft: Ich erstelle heute ein Informationsblatt und plane eine feste Sprechstunde.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر و از این گفت‌وگو بسیار سپاسگزارم.",
+      "نیروی امنیت: درک می‌کنم که شما به قوانین روشن و آرامش در ساختمان نیاز دارید.",
+      "نیروی امنیت: زبان محترمانه اعتماد ایجاد می‌کند و از بسیاری از درگیری‌ها جلوگیری می‌کند.",
+      "نیروی امنیت: ما قوانین را ساده، چندزبانه و در یک گفت‌وگوی آرام توضیح می‌دهیم.",
+      "مشتری: خوب است، به این ترتیب قوانین روشن و منصفانه می‌مانند.",
+      "نیروی امنیت: امروز یک برگهٔ اطلاعات تهیه می‌کنم و یک ساعت مشاورهٔ ثابت برنامه‌ریزی می‌کنم."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich stelle Ihnen unser Sicherheitskonzept für die Unterkunft vor. Kunde: Die Bewohner müssen die Regeln sofort und ohne Diskussion befolgen. Sicherheitskraft: Klare Regeln sind wichtig, aber wir erklären sie respektvoll und verständlich. Sicherheitskraft: Wir sprechen Personen privat an und stellen niemanden vor anderen bloß. Sicherheitskraft: Einfache Sprache und Übersetzungen helfen allen, die Regeln zu verstehen. Sicherheitskraft: Bei Problemen hören wir zu, bleiben ruhig und suchen eine faire Lösung. Sicherheitskraft: Drohungen und Beleidigungen nutzen wir niemals. Kunde: Einverstanden, Ordnung und Würde gehören zusammen. Sicherheitskraft: Ich erstelle ein mehrsprachiges Informationsblatt und wir besprechen es morgen mit dem Team.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، طرح امنیتی ما برای محل اسکان را به شما معرفی می‌کنم.",
+      "مشتری: ساکنان باید قوانین را فوراً و بدون بحث رعایت کنند.",
+      "نیروی امنیت: قوانین روشن مهم هستند، اما ما آن‌ها را محترمانه و قابل فهم توضیح می‌دهیم.",
+      "نیروی امنیت: ما با افراد به‌صورت خصوصی صحبت می‌کنیم و هیچ‌کس را جلوی دیگران شرمنده نمی‌کنیم.",
+      "نیروی امنیت: زبان ساده و ترجمه‌ها به همه کمک می‌کند قوانین را بفهمند.",
+      "نیروی امنیت: هنگام مشکلات گوش می‌دهیم، آرام می‌مانیم و دنبال یک راه‌حل منصفانه می‌گردیم.",
+      "نیروی امنیت: ما هرگز از تهدید و توهین استفاده نمی‌کنیم.",
+      "مشتری: موافقم، نظم و کرامت با هم هستند.",
+      "نیروی امنیت: یک برگهٔ اطلاعات چندزبانه تهیه می‌کنم و فردا آن را با تیم بررسی می‌کنیم."
+     ],
+     "mf": "قوانین روشن با زبان ساده و چندزبانه، صحبت خصوصی، گوش دادن، بدون تهدید و توهین، با حفظ کرامت انسان.",
+     "trap": "Drohen Sie niemals mit Abschiebung und beleidigen Sie keine Person. Verurteilen Sie nicht alle Bewohner wegen des Verhaltens einer einzelnen Person.",
+     "trapFa": [
+      "هرگز به اخراج از کشور تهدید نکنید و به هیچ شخصی توهین نکنید.",
+      "همهٔ ساکنان را به‌خاطر رفتار یک شخص تنها محکوم نکنید."
+     ],
+     "c": [
+      "regeln|ordnung",
+      "wuerde|respekt",
+      "sprache|uebersetzung|mehrsprachig",
+      "privat|zuhoeren",
+      "informationsblatt|sprechstunde"
+     ],
+     "terms": [
+      [
+       "Flüchtlingsunterkunft",
+       "اقامتگاه پناهندگان"
+      ],
+      [
+       "Würde",
+       "کرامت انسانی"
+      ],
+      [
+       "respektvolle Sprache",
+       "زبان محترمانه"
+      ],
+      [
+       "Übersetzung",
+       "ترجمه"
+      ],
+      [
+       "Informationsblatt",
+       "برگه اطلاعات"
+      ],
+      [
+       "Sprechstunde",
+       "ساعت ملاقات/مشاوره"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-6",
+     "label": "Kundengespräch 6",
+     "points": 10,
+     "sd": "Dies ist eine Übungsaufgabe und keine offizielle Aufgabe der IHK. Sie stellen einem Kunden Ihr Konzept für die Zutrittskontrolle in einem Büro vor. Er möchte eine offene Tür und gemeinsame Ausweise für alle Mitarbeiter.",
+     "sf": "این یک تمرین شبیه‌سازی است و وظیفهٔ رسمی IHK نیست؛ طرح کنترل ورود دفتر را معرفی می‌کنی و مشتری درِ باز و کارت مشترک برای همهٔ کارکنان می‌خواهد.",
+     "sdFa": [
+      "این یک تمرین است و یک وظیفهٔ رسمی IHK نیست.",
+      "شما طرح خود برای کنترل ورود در یک دفتر را به یک مشتری معرفی می‌کنید.",
+      "او یک درِ باز و کارت‌های مشترک برای همهٔ کارکنان می‌خواهد."
+     ],
+     "td": "Führen Sie ein sicherheitsorientiertes Kundengespräch und erklären Sie den Nutzen der Zutrittskontrolle. Reagieren Sie auf den Wunsch nach Bequemlichkeit und schützen Sie personenbezogene Daten.",
+     "tf": "گفت‌وگوی امنیتی با مشتری انجام بده، فایدهٔ کنترل ورود را توضیح بده، به خواستهٔ راحتی پاسخ بده و از داده‌های شخصی محافظت کن.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری‌محور با جهت‌گیری امنیتی انجام دهید و فایدهٔ کنترل ورود را توضیح دهید.",
+      "به خواستهٔ راحتی واکنش نشان دهید و از داده‌های شخصی محافظت کنید."
+     ],
+     "simple": "Sicherheitskraft: Guten Tag und vielen Dank für Ihre Zeit. Sicherheitskraft: Ich verstehe, dass der Zugang für Ihre Mitarbeiter schnell und einfach sein muss. Sicherheitskraft: Eine Zutrittskontrolle schützt Mitarbeiter, Besucher und vertrauliche Daten. Sicherheitskraft: Mit persönlichen Ausweisen und einer schnellen Besucheranmeldung bleibt der Zugang bequem. Kunde: Gut, diese Lösung ist sicher und praktisch. Sicherheitskraft: Ich sende Ihnen heute den Plan und wir testen ihn nächste Woche.",
+     "simpleFa": [
+      "نیروی امنیت: روز بخیر و از وقتی که گذاشتید بسیار سپاسگزارم.",
+      "نیروی امنیت: درک می‌کنم که ورود برای کارکنان شما باید سریع و ساده باشد.",
+      "نیروی امنیت: یک کنترل ورود از کارکنان، بازدیدکنندگان و داده‌های محرمانه محافظت می‌کند.",
+      "نیروی امنیت: با کارت‌های شخصی و ثبت سریع بازدیدکننده، ورود راحت می‌ماند.",
+      "مشتری: خوب است، این راه‌حل امن و کاربردی است.",
+      "نیروی امنیت: امروز طرح را برای شما می‌فرستم و هفتهٔ آینده آن را آزمایش می‌کنیم."
+     ],
+     "pro": "Sicherheitskraft: Guten Tag, ich stelle Ihnen unser Konzept für die Zutrittskontrolle vor. Kunde: Unsere Tür soll offen bleiben, damit alle schnell hineinkommen. Sicherheitskraft: Ich verstehe diesen Wunsch, aber fremde Personen könnten unbemerkt eintreten. Sicherheitskraft: Jeder Mitarbeiter nutzt einen persönlichen Ausweis und gibt ihn nicht weiter. Sicherheitskraft: Besucher melden sich kurz an und erhalten einen Besucherausweis. Sicherheitskraft: Wir erheben nur notwendige Daten und löschen sie nach kurzer Zeit. Sicherheitskraft: Die Notausgänge bleiben immer frei und leicht zu öffnen. Kunde: Einverstanden, so bleibt der Zugang schnell und sicher. Sicherheitskraft: Ich erstelle heute den Plan und wir prüfen ihn gemeinsam mit dem Datenschutzbeauftragten.",
+     "proFa": [
+      "نیروی امنیت: روز بخیر، طرح ما برای کنترل ورود را به شما معرفی می‌کنم.",
+      "مشتری: درِ ما باید باز بماند تا همه سریع وارد شوند.",
+      "نیروی امنیت: این خواسته را درک می‌کنم، اما افراد غریبه می‌توانند بدون اینکه کسی متوجه شود وارد شوند.",
+      "نیروی امنیت: هر کارمند از یک کارت شخصی استفاده می‌کند و آن را به دیگری نمی‌دهد.",
+      "نیروی امنیت: بازدیدکنندگان به‌سرعت ثبت‌نام می‌کنند و یک کارت بازدیدکننده می‌گیرند.",
+      "نیروی امنیت: ما فقط داده‌های لازم را جمع‌آوری می‌کنیم و پس از مدت کوتاهی آن‌ها را حذف می‌کنیم.",
+      "نیروی امنیت: خروجی‌های اضطراری همیشه آزاد و به‌آسانی قابل باز کردن می‌مانند.",
+      "مشتری: موافقم، به این ترتیب ورود سریع و امن می‌ماند.",
+      "نیروی امنیت: امروز طرح را تهیه می‌کنم و آن را با هم و با مسئول حفاظت از داده‌ها بررسی می‌کنیم."
+     ],
+     "mf": "کارت شخصی برای هر نفر، ثبت سریع مهمان، دادهٔ کم و حذف سریع، خروجی اضطراری همیشه آزاد.",
+     "trap": "Lassen Sie Notausgänge niemals verschlossen oder blockiert. Legen Sie keine Liste mit privaten Daten offen am Empfang aus.",
+     "trapFa": [
+      "خروجی‌های اضطراری را هرگز قفل‌شده یا مسدود نگذارید.",
+      "هیچ فهرستی با داده‌های خصوصی را به‌صورت آشکار در بخش پذیرش نگذارید."
+     ],
+     "c": [
+      "zutrittskontrolle|zugang",
+      "ausweis|besucherausweis",
+      "daten|datenschutz|loeschen",
+      "notausgaenge|frei",
+      "plan|testen|pruefen"
+     ],
+     "terms": [
+      [
+       "Zutrittskontrolle",
+       "کنترل ورود"
+      ],
+      [
+       "persönlicher Ausweis",
+       "کارت شناسایی شخصی"
+      ],
+      [
+       "Besucherausweis",
+       "کارت شناسایی بازدیدکننده"
+      ],
+      [
+       "personenbezogene Daten",
+       "داده‌های شخصی"
+      ],
+      [
+       "Notausgang",
+       "خروج اضطراری"
+      ],
+      [
+       "Datenschutzbeauftragter",
+       "مسئول حفاظت از داده‌ها"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-7",
+     "label": "Kundengespräch 7",
+     "points": 10,
+     "sd": "Eine Schulleitung möchte mehr Sicherheit am Eingang. Eltern befürchten lange Wartezeiten und zu viel Kontrolle.",
+     "sf": "مدیریت یک مدرسه امنیت بیشتری در ورودی می‌خواهد. والدین از زمان انتظار طولانی و کنترل زیاد نگران‌اند.",
+     "sdFa": [
+      "مدیریت یک مدرسه امنیت بیشتری در ورودی می‌خواهد.",
+      "والدین از زمان انتظار طولانی و کنترل زیاد نگران‌اند."
+     ],
+     "td": "Führen Sie ein Kundengespräch und erklären Sie Ihr Konzept.",
+     "tf": "یک گفت‌وگوی مشتری انجام بده و کانسپت خود را توضیح بده.",
+     "tdFa": [
+      "یک گفت‌وگوی مشتری انجام بده و کانسپت خود را توضیح بده."
+     ],
+     "simple": "Guten Tag, vielen Dank für Ihre Zeit. Ich verstehe Ihre Sorge um Kinder und Eltern. Wir kontrollieren nur den Haupteingang und halten den Ablauf einfach. Besucher erhalten schnell einen Ausweis. So bleibt die Schule sicher und freundlich. Wir testen das Konzept zuerst zwei Wochen.",
+     "simpleFa": [
+      "روز بخیر، از وقتی که گذاشتید بسیار سپاسگزارم.",
+      "نگرانی شما درباره کودکان و والدین را درک می‌کنم.",
+      "ما فقط ورودی اصلی را کنترل می‌کنیم و روند را ساده نگه می‌داریم.",
+      "بازدیدکنندگان سریع کارت شناسایی می‌گیرند.",
+      "به این ترتیب مدرسه امن و دوستانه می‌ماند.",
+      "کانسپت را اول دو هفته آزمایش می‌کنیم."
+     ],
+     "pro": "Guten Tag, vielen Dank für das Gespräch. Ich verstehe, dass Sicherheit und ein ruhiger Schulbeginn wichtig sind. Unser Konzept nutzt einen kontrollierten Haupteingang und klare Abholregeln. Eltern erhalten kurze Informationen und Besucher einen sichtbaren Ausweis. Das Personal bleibt freundlich und kennt Kinderschutz und Deeskalation. In Stoßzeiten setzen wir eine zusätzliche Kraft ein. Nach einer Probephase prüfen wir Wartezeiten und Rückmeldungen gemeinsam. Danach entscheiden wir über die endgültige Lösung.",
+     "proFa": [
+      "روز بخیر، از گفت‌وگو بسیار سپاسگزارم.",
+      "درک می‌کنم که امنیت و شروع آرام مدرسه مهم‌اند.",
+      "کانسپت ما از یک ورودی اصلی کنترل‌شده و مقررات روشن تحویل کودک استفاده می‌کند.",
+      "والدین اطلاعات کوتاه و بازدیدکنندگان کارت شناسایی آشکار می‌گیرند.",
+      "کارکنان دوستانه می‌مانند و حفاظت از کودک و تنش‌زدایی را می‌شناسند.",
+      "در ساعت‌های اوج یک نیروی اضافی به کار می‌گیریم.",
+      "بعد از دوره آزمایشی زمان‌های انتظار و بازخوردها را با هم بررسی می‌کنیم.",
+      "بعد درباره راه‌حل نهایی تصمیم می‌گیریم."
+     ],
+     "mf": "امنیت کودک بدون صف طولانی؛ ورودی کنترل‌شده، کارت سریع، نیروی اضافی در اوج و دوره آزمایشی.",
+     "trap": "Eltern und Kinder nicht wie Verdächtige behandeln.",
+     "trapFa": [
+      "با والدین و کودکان مثل افراد مشکوک رفتار نکن."
+     ],
+     "c": [
+      "begrüßung|vielen dank",
+      "sorge|kinder|eltern",
+      "haupteingang|ausweis",
+      "freundlich|deeskalation",
+      "probephase|wartezeit"
+     ],
+     "terms": [
+      [
+       "Besucherausweis",
+       "کارت شناسایی بازدیدکننده"
+      ],
+      [
+       "Deeskalation",
+       "تنش‌زدایی"
+      ],
+      [
+       "Stoßzeit",
+       "ساعت اوج شلوغی"
+      ],
+      [
+       "Probephase",
+       "دوره آزمایشی اجرا"
+      ],
+      [
+       "Wartezeit",
+       "زمان انتظار"
+      ]
+     ]
+    },
+    {
+     "id": "kunde-8",
+     "label": "Kundengespräch 8",
+     "points": 10,
+     "sd": "Ein Bauunternehmen möchte weniger Diebstähle auf der Baustelle. Der Kunde findet eine Nachtwache zu teuer.",
+     "sf": "یک شرکت ساختمانی سرقت کمتر در کارگاه می‌خواهد. مشتری نگهبانی شبانه را خیلی گران می‌داند.",
+     "sdFa": [
+      "یک شرکت ساختمانی سرقت کمتر در کارگاه می‌خواهد.",
+      "مشتری نگهبانی شبانه را خیلی گران می‌داند."
+     ],
+     "td": "Führen Sie ein Kundengespräch über Nutzen, Kosten und eine Alternative.",
+     "tf": "درباره فایده، هزینه و یک جایگزین با مشتری گفت‌وگو کن.",
+     "tdFa": [
+      "درباره فایده، هزینه و یک جایگزین با مشتری گفت‌وگو کن."
+     ],
+     "simple": "Guten Tag, vielen Dank für Ihre Zeit. Ich verstehe Ihre Sorge wegen der Kosten. Eine Nachtwache verhindert Schäden und Diebstähle. Wir können mit Kontrollen in unregelmäßigen Abständen beginnen. Zusätzlich sichern wir Container, Licht und Alarm. Nach einem Monat vergleichen wir Kosten und Vorfälle.",
+     "simpleFa": [
+      "روز بخیر، از وقتی که گذاشتید بسیار سپاسگزارم.",
+      "نگرانی شما درباره هزینه را درک می‌کنم.",
+      "نگهبانی شبانه از خسارت و سرقت جلوگیری می‌کند.",
+      "می‌توانیم با کنترل در فاصله‌های نامنظم شروع کنیم.",
+      "علاوه بر آن کانتینر، روشنایی و هشدار را امن می‌کنیم.",
+      "بعد از یک ماه هزینه و اتفاق‌ها را مقایسه می‌کنیم."
+     ],
+     "pro": "Guten Tag, vielen Dank für das Gespräch. Ich verstehe, dass die Kosten für Ihr Unternehmen wichtig sind. Gleichzeitig verursachen gestohlene Werkzeuge, Stillstand und Reparaturen hohe Schäden. Unser Konzept verbindet gesicherte Container, Beleuchtung, Alarm und mobile Kontrollen. Die Kontrollen finden in unregelmäßigen Zeiten statt und sind schwer vorhersehbar. Bei einem Alarm fährt eine Kraft sofort zur Baustelle. Wir beginnen mit einer Probephase und dokumentieren jeden Vorfall. Danach entscheiden Sie mit klaren Zahlen über die weitere Lösung.",
+     "proFa": [
+      "روز بخیر، از گفت‌وگو بسیار سپاسگزارم.",
+      "درک می‌کنم که هزینه برای شرکت شما مهم است.",
+      "هم‌زمان ابزار دزدیده‌شده، توقف کار و تعمیرها خسارت زیادی ایجاد می‌کنند.",
+      "کانسپت ما کانتینر امن، روشنایی، هشدار و کنترل سیار را ترکیب می‌کند.",
+      "کنترل‌ها در زمان‌های نامنظم انجام می‌شوند و پیش‌بینی آن‌ها سخت است.",
+      "هنگام هشدار یک نیرو فوراً به کارگاه می‌رود.",
+      "با یک دوره آزمایشی شروع می‌کنیم و هر اتفاق را ثبت می‌کنیم.",
+      "بعد شما با عددهای روشن درباره ادامه راه‌حل تصمیم می‌گیرید."
+     ],
+     "mf": "هزینه را با خسارت سرقت مقایسه کن؛ کنترل سیار نامنظم، کانتینر/نور/هشدار و دوره آزمایشی.",
+     "trap": "Nicht nur den Preis, sondern auch Schaden und Stillstand erklären.",
+     "trapFa": [
+      "فقط قیمت را توضیح نده، خسارت و توقف کار را هم توضیح بده."
+     ],
+     "c": [
+      "begrüßung|vielen dank",
+      "kosten|sorge",
+      "diebstahl|schaden|stillstand",
+      "alternative|kontrollen|alarm",
+      "probephase|dokumentieren"
+     ],
+     "terms": [
+      [
+       "Kosteneinwand",
+       "اعتراض به هزینه"
+      ],
+      [
+       "Nutzen",
+       "فایده/مزیت"
+      ],
+      [
+       "Alarm",
+       "هشدار/آژیر"
+      ],
+      [
+       "Probephase",
+       "دوره آزمایشی اجرا"
+      ],
+      [
+       "Dokumentation",
+       "ثبت و مستندسازی"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
