@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "titleDe": "Fünf getrennte Prüfungsmodule",
  "titleFa": "پنج ماژول جداگانه امتحان",
  "modules": [
@@ -16,10 +16,14 @@
    "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
    "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
    "goalFa": "خطر و درگیری را تشخیص بده، با تیم و ارتباط درست آرام‌سازی کن، از خودت حفاظت کن و هنگام حادثه کمک را شروع کن.",
-   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2024، Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند. در Sommer 2026 پرونده 1 کامل است (50 امتیاز) و از پرونده 2 فقط 42 امتیاز دیده می‌شود؛ سؤال 5 با 8 امتیاز در عکس‌ها نیست و ساخته نشده است.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Winter 2023/24، Sommer 2024، Winter 2024/25، Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب ساده و حرفه‌ای نوشته شده است. فقط سؤال 2 مرکز خرید Winter 2024/25 با 7 امتیاز در عکس‌ها نیست و ساخته نشده است؛ سؤال 5 بیمه Sommer 2026 از پاسخ‌نامه بازسازی شده است.",
    "caseIds": [
+    "w2324vsport",
+    "w2324vubahn",
     "s24konzert",
     "s24shop",
+    "w2425vclub",
+    "w2425vshop",
     "s25werk",
     "s25festival",
     "wverhaltenkonzert",
@@ -67,8 +71,12 @@
    "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
    "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
    "goalFa": "جرم و خطر را تشخیص بده، قانون و شرط‌ها را بررسی کن، حق افراد و محل را رعایت کن و نتیجه و اقدام مجاز را بنویس.",
-   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند. حقوق Sommer 2026 با هر دو پرونده کامل است: نمایشگاه قایق 50 امتیاز و ایستگاه قطار 50 امتیاز.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Winter 2023/24، Winter 2024/25، Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند. استاندارد جواب: قانون و ماده، عناصر، تطبیق با پرونده و نتیجه. §127 بازداشت موقت در StPO است، نه StGB.",
    "caseIds": [
+    "w2324rauto",
+    "w2324rempfang",
+    "w2425rzoo",
+    "w2425rkrankenhaus",
     "s25rechtbar",
     "s25rechtpark",
     "wrechtpark",
@@ -116,7 +124,7 @@
    "formDe": "Schriftlich ein Sicherheitskonzept erarbeiten.",
    "formFa": "یک کانسپت امنیتی به‌صورت کتبی تهیه کن.",
    "goalFa": "هدف حفاظتی و خطرها را مشخص کن و اقدام‌های ساختمانی، فنی، سازمانی و نیروی انسانی را با کنترل و ثبت برنامه‌ریزی کن.",
-   "sourceFa": "برای این بخش نمونه‌سؤال واقعی فرستاده نشده است؛ سؤال‌ها تمرینی و مشابه سبک امتحان‌اند، نه سؤال رسمی IHK، و جواب کامل دارند.",
+   "sourceFa": "دو Konzept واقعی Sommer 2026 از پاسخ‌نامه نمونه کارشناس با بازنویسی آموزشی: موزه کامل و تورنمنت فوتبال زیر 15 سال که صفحه‌های 28 تا 31 پاسخش نیست و فقط ساختار و روش آن آموزش داده می‌شود؛ به‌علاوه 8 سؤال تمرینی مشابه سبک امتحان. پاسخ‌نامه، پاسخ رسمی IHK نیست.",
    "structure": [
     [
      "Zuerst nenne ich das Schutzziel.",
@@ -144,6 +152,128 @@
     ]
    ],
    "tasks": [
+    {
+     "id": "s26konzept-museum",
+     "label": "Konzept 1 Museum",
+     "points": 100,
+     "sd": "Ein Museum zeigt drei Jahre lang wertvolle und einzigartige Exponate in drei Hallen. Es gibt einen Zaun und eine Brandmeldeanlage, aber keine Einbruchmeldeanlage, und Einbruchdiebstähle in Museen nehmen zu.",
+     "sf": "یک موزه سه سال اشیای باارزش و یگانه را در سه سالن نشان می‌دهد. حصار و سیستم اعلام حریق وجود دارد، اما سیستم اعلام سرقت وجود ندارد و سرقت از موزه‌ها بیشتر شده است.",
+     "sdFa": [
+      "یک موزه سه سال اشیای باارزش و یگانه را در سه سالن نشان می‌دهد.",
+      "حصار و سیستم اعلام حریق وجود دارد، اما سیستم اعلام سرقت وجود ندارد و سرقت از موزه‌ها بیشتر شده است."
+     ],
+     "td": "Erstellen Sie ein schlüssiges Sicherheitskonzept für drei Jahre mit Begründung, Kosten einschließlich Mehrwertsteuer und Empfehlung an den Kunden.",
+     "tf": "یک طرح امنیت منطقی برای سه سال با دلیل، هزینه همراه با مالیات بر ارزش افزوده و پیشنهاد به مشتری بنویسید.",
+     "tdFa": [
+      "یک طرح امنیت منطقی برای سه سال با دلیل، هزینه همراه با مالیات بر ارزش افزوده و پیشنهاد به مشتری بنویسید."
+     ],
+     "c": [
+      "Informationssammlung",
+      "Risikoanalyse",
+      "Schutzziele",
+      "technische organisatorische personelle Maßnahmen",
+      "Kosten und Empfehlung"
+     ],
+     "simple": "Zuerst sammelt man Informationen und bewertet Risiken wie Einbruchdiebstahl, Diebstahl, Brand und Überfall. Dann plant man Technik, Organisation und Personal und berechnet die Kosten mit Mehrwertsteuer.",
+     "simpleFa": [
+      "اول اطلاعات جمع و خطرهایی مثل سرقت با ورود، دزدی، آتش و حمله ارزیابی می‌شود.",
+      "بعد تکنولوژی، سازمان و نیرو برنامه‌ریزی و هزینه با مالیات بر ارزش افزوده حساب می‌شود."
+     ],
+     "pro": "Die Informationssammlung nennt drei Hallen, Öffnungszeiten, Kasse und Café in Halle C, Aufsichten, Reinigungszeiten und fehlende Einbruchmeldeanlage. Die Risikoanalyse bewertet Einbruchdiebstahl als hoch wahrscheinlich mit sehr hohem Schaden und weitere Risiken an Türen, Fenstern, Kasse und Betrieb. Schutzziele sind Personen, Exponate, Früherkennung, störungsfreier Betrieb und schnelle Alarmierung. Technisch kommen Einbruchmeldeanlage, Video mit zehn Kameras, Videotürme, Überfallmelder und Aufschaltung auf eine Notruf- und Serviceleitstelle dazu, organisatorisch Dienstanweisung, Meldewege, Schlüsselregelung und Einweisung. Personell besetzt man Wachraum, Einsatzleitung und Streifendienst, berechnet Personal und Technik netto, addiert 19 Prozent Mehrwertsteuer und empfiehlt das Konzept wegen der wertvollen Exponate und der erhöhten Einbruchgefahr.",
+     "proFa": [
+      "جمع‌آوری اطلاعات سه سالن، ساعت باز بودن، صندوق و کافه در سالن سوم، ناظرها، زمان نظافت و نبود سیستم اعلام سرقت را می‌نویسد.",
+      "تحلیل خطر سرقت با ورود را با احتمال بالا و ضرر خیلی بالا و خطرهای دیگر در درها، پنجره‌ها، صندوق و کار موزه را ارزیابی می‌کند.",
+      "هدف‌های حفاظت انسان‌ها، اشیا، تشخیص زودهنگام، کار بدون اختلال و اعلام سریع خطر هستند.",
+      "از نظر فنی سیستم اعلام سرقت، ویدیو با ده دوربین، برج‌های ویدیویی، اعلام حمله و وصل شدن به مرکز تماس اضطراری و خدمات اضافه می‌شود و از نظر سازمانی دستور خدمت، راه اطلاع‌رسانی، قانون کلید و آموزش نوشته می‌شود.",
+      "از نظر نیرو اتاق نگهبانی، مدیریت عملیات و گشت پر می‌شود، هزینه نیرو و تکنولوژی خالص حساب، ۱۹ درصد مالیات بر ارزش افزوده اضافه و طرح به دلیل اشیای باارزش و خطر بیشتر سرقت پیشنهاد می‌شود."
+     ],
+     "mf": "ترتیب طرح همیشه این است: اطلاعات، خطر، هدف، اقدام، هزینه، پیشنهاد.",
+     "trap": "Eine vorhandene Brandmeldeanlage ersetzt keine Einbruchmeldeanlage.",
+     "trapFa": [
+      "سیستم اعلام حریق موجود جای سیستم اعلام سرقت را نمی‌گیرد."
+     ],
+     "terms": [
+      [
+       "das Exponat",
+       "شیء نمایشی"
+      ],
+      [
+       "die Risikoanalyse",
+       "تحلیل خطر"
+      ],
+      [
+       "das Schutzziel",
+       "هدف حفاظت"
+      ],
+      [
+       "die Einbruchmeldeanlage",
+       "سیستم اعلام سرقت"
+      ],
+      [
+       "die Empfehlung",
+       "پیشنهاد"
+      ]
+     ]
+    },
+    {
+     "id": "s26konzept-fussball",
+     "label": "Konzept 2 Fußballturnier U15",
+     "points": 100,
+     "sd": "Ein Traditionsfußballverein veranstaltet ein internationales Jugendfußballturnier für Spieler unter 15 Jahren mit zehn Mannschaften und etwa 240 Spielern, Trainern und Betreuern. Das Turnier läuft von Samstag bis Montag mit Eröffnungsfeier, Spielen, Siegerehrung und etwa 450 bis 600 Besuchern pro Tag bei höchstens 1000 erlaubten Besuchern.",
+     "sf": "یک باشگاه فوتبال قدیمی یک تورنمنت بین‌المللی جوانان برای بازیکنان زیر ۱۵ سال با ده تیم و حدود ۲۴۰ بازیکن، مربی و همراه برگزار می‌کند. تورنمنت از شنبه تا دوشنبه با مراسم افتتاحیه، بازی‌ها، اهدای جایزه و حدود ۴۵۰ تا ۶۰۰ بازدیدکننده در روز با حداکثر ۱۰۰۰ بازدیدکننده مجاز ادامه دارد.",
+     "sdFa": [
+      "یک باشگاه فوتبال قدیمی یک تورنمنت بین‌المللی جوانان برای بازیکنان زیر ۱۵ سال با ده تیم و حدود ۲۴۰ بازیکن، مربی و همراه برگزار می‌کند.",
+      "تورنمنت از شنبه تا دوشنبه با مراسم افتتاحیه، بازی‌ها، اهدای جایزه و حدود ۴۵۰ تا ۶۰۰ بازدیدکننده در روز با حداکثر ۱۰۰۰ بازدیدکننده مجاز ادامه دارد."
+     ],
+     "td": "Erstellen Sie ein Sicherheitskonzept für dieses Turnier mit Informationssammlung, Risikoanalyse, Schutzzielen, Maßnahmen, Kosten und Empfehlung.",
+     "tf": "برای این تورنمنت یک طرح امنیت با جمع‌آوری اطلاعات، تحلیل خطر، هدف‌های حفاظت، اقدام‌ها، هزینه و پیشنهاد بنویسید.",
+     "tdFa": [
+      "برای این تورنمنت یک طرح امنیت با جمع‌آوری اطلاعات، تحلیل خطر، هدف‌های حفاظت، اقدام‌ها، هزینه و پیشنهاد بنویسید."
+     ],
+     "c": [
+      "Informationssammlung",
+      "Risikoanalyse",
+      "Schutzziele",
+      "Maßnahmen",
+      "Kosten und Empfehlung"
+     ],
+     "simple": "Zuerst ordnet man Auftraggeber, Zeiten, Mannschaften, Teilnehmer und Besucherzahlen. Dann arbeitet man mit der festen Gliederung Risikoanalyse, Schutzziele, Maßnahmen, Kosten und Empfehlung.",
+     "simpleFa": [
+      "اول کارفرما، زمان‌ها، تیم‌ها، شرکت‌کننده‌ها و تعداد بازدیدکننده‌ها مرتب می‌شوند.",
+      "بعد با ترتیب ثابت تحلیل خطر، هدف‌های حفاظت، اقدام‌ها، هزینه و پیشنهاد کار می‌کنیم."
+     ],
+     "pro": "Die Informationssammlung nutzt nur die bekannten Angaben zu Verein, verantwortlicher Person, Ablauf von Samstag bis Montag und Besuchern. Danach bewertet die Risikoanalyse Eintrittswahrscheinlichkeit und Schadenhöhe für die erkannten Risiken. Aus den Risiken bildet man Schutzziele für Spieler, Betreuer, Besucher und den störungsfreien Ablauf. Die Maßnahmen trennt man in technische, organisatorische und personelle Maßnahmen und begründet jede Maßnahme. Die Kosten berechnet man aus Personal, Stunden, Stundensatz und Technik netto plus Mehrwertsteuer und begründet am Ende die Empfehlung an den Kunden.",
+     "proFa": [
+      "جمع‌آوری اطلاعات فقط از داده‌های معلوم باشگاه، شخص مسئول، برنامه شنبه تا دوشنبه و بازدیدکننده‌ها استفاده می‌کند.",
+      "بعد تحلیل خطر احتمال وقوع و مقدار ضرر خطرهای شناخته‌شده را ارزیابی می‌کند.",
+      "از خطرها هدف‌های حفاظت برای بازیکنان، همراهان، بازدیدکننده‌ها و برنامه بدون اختلال ساخته می‌شود.",
+      "اقدام‌ها به فنی، سازمانی و نیروی انسانی جدا و هر اقدام با دلیل نوشته می‌شود.",
+      "هزینه از نیرو، ساعت، نرخ ساعت و تکنولوژی به شکل خالص به اضافه مالیات بر ارزش افزوده حساب و در پایان پیشنهاد به مشتری با دلیل نوشته می‌شود."
+     ],
+     "mf": "توجه: فقط صفحه اول این طرح موجود است و صفحه‌های ۲۸ تا ۳۱ کتاب پاسخ نیستند، برای همین اینجا فقط روش و ساختار آمده است و جزئیات پاسخ ساخته نشده است.",
+     "trap": "Ohne die fehlenden Seiten darf man keine Zahlen oder Maßnahmen als Buchlösung behaupten.",
+     "trapFa": [
+      "بدون صفحه‌های گمشده نباید عدد یا اقدامی را به عنوان پاسخ کتاب ادعا کرد."
+     ],
+     "terms": [
+      [
+       "das Turnier",
+       "تورنمنت"
+      ],
+      [
+       "der Betreuer",
+       "همراه و سرپرست"
+      ],
+      [
+       "die Siegerehrung",
+       "اهدای جایزه"
+      ],
+      [
+       "der Auftraggeber",
+       "کارفرما"
+      ]
+     ]
+    },
     {
      "id": "konzept-1",
      "label": "Konzept 1",
@@ -892,7 +1022,82 @@
       ]
      ]
     }
-   ]
+   ],
+   "calc": {
+    "titleDe": "Kostenberechnung im Konzept",
+    "titleFa": "حساب هزینه در کانسپت",
+    "introFa": "این حساب فقط برای بخش هزینه در طرح امنیت است و فرمول‌های بازرگانی دیگر در آن نیست. اول نیرو و ساعت را می‌نویسیم، بعد مبلغ خالص، مالیات بر ارزش افزوده و مبلغ ناخالص را حساب می‌کنیم.",
+    "pairs": [
+     [
+      "Zuerst listen wir das Personal und die Stunden auf.",
+      "اول نیرو و ساعت‌ها را می‌نویسیم."
+     ],
+     [
+      "Dann addieren wir alle Stunden zu den Gesamtstunden.",
+      "بعد همه ساعت‌ها را جمع می‌کنیم تا ساعت کل به دست آید."
+     ],
+     [
+      "Jede Kraft hat einen eigenen Stundensatz.",
+      "هر نیرو نرخ ساعت خودش را دارد."
+     ],
+     [
+      "Wir rechnen Gesamtstunden mal Stundensatz.",
+      "ساعت کل ضرب در نرخ ساعت را حساب می‌کنیم."
+     ],
+     [
+      "Zuschläge rechnen wir nur, wenn sie in der Aufgabe gegeben sind.",
+      "مبلغ‌های اضافه را فقط وقتی حساب می‌کنیم که در سؤال داده شده باشند."
+     ],
+     [
+      "Material und Technik schreiben wir als eigene Positionen auf.",
+      "مواد و تکنولوژی را به عنوان ردیف جدا می‌نویسیم."
+     ],
+     [
+      "Personalkosten plus Material ergibt den Nettobetrag.",
+      "هزینه نیرو به اضافه مواد مبلغ خالص را می‌دهد."
+     ],
+     [
+      "Auf den Nettobetrag kommen 19 Prozent Mehrwertsteuer.",
+      "روی مبلغ خالص ۱۹ درصد مالیات بر ارزش افزوده می‌آید."
+     ],
+     [
+      "Nettobetrag plus Mehrwertsteuer ergibt den Bruttobetrag.",
+      "مبلغ خالص به اضافه مالیات بر ارزش افزوده مبلغ ناخالص را می‌دهد."
+     ],
+     [
+      "Am Ende begründen wir die Empfehlung an den Kunden.",
+      "در پایان پیشنهاد به مشتری را با دلیل می‌نویسیم."
+     ],
+     [
+      "Beispiel: 2 Kräfte arbeiten je 8 Stunden.",
+      "مثال: ۲ نیرو هر کدام ۸ ساعت کار می‌کنند."
+     ],
+     [
+      "2 Kräfte mal 8 Stunden mal 25 Euro ergibt 400,00 Euro Personalkosten.",
+      "۲ نیرو ضرب در ۸ ساعت ضرب در ۲۵ یورو می‌شود ۴۰۰٫۰۰ یورو هزینه نیرو."
+     ],
+     [
+      "Dazu kommen 50,00 Euro für Material.",
+      "به آن ۵۰٫۰۰ یورو برای مواد اضافه می‌شود."
+     ],
+     [
+      "400,00 Euro plus 50,00 Euro ergibt 450,00 Euro netto.",
+      "۴۰۰٫۰۰ یورو به اضافه ۵۰٫۰۰ یورو می‌شود ۴۵۰٫۰۰ یورو خالص."
+     ],
+     [
+      "19 Prozent Mehrwertsteuer von 450,00 Euro sind 85,50 Euro.",
+      "۱۹ درصد مالیات بر ارزش افزوده از ۴۵۰٫۰۰ یورو می‌شود ۸۵٫۵۰ یورو."
+     ],
+     [
+      "450,00 Euro plus 85,50 Euro ergibt 535,50 Euro brutto.",
+      "۴۵۰٫۰۰ یورو به اضافه ۸۵٫۵۰ یورو می‌شود ۵۳۵٫۵۰ یورو ناخالص."
+     ],
+     [
+      "Die Empfehlung erklärt, warum diese Kräfte und dieses Material nötig sind.",
+      "پیشنهاد توضیح می‌دهد چرا این نیروها و این مواد لازم هستند."
+     ]
+    ]
+   }
   },
   {
    "id": "wiso",
@@ -907,7 +1112,7 @@
    "formDe": "Schriftliche Aufgaben zu Wirtschaft und Arbeitswelt.",
    "formFa": "سؤال‌های کتبی درباره اقتصاد و دنیای کار.",
    "goalFa": "مفهوم را ساده توضیح بده، قانون یا قاعده را بنویس، مثال بزن و نتیجه را برای کارمند و کارفرما روشن کن.",
-   "sourceFa": "برای این بخش نمونه‌سؤال واقعی فرستاده نشده است؛ سؤال‌ها تمرینی و مشابه سبک امتحان‌اند، نه سؤال رسمی IHK، و جواب کامل دارند.",
+   "sourceFa": "25 سؤال WiSo Sommer 2026 از پاسخ‌نامه نمونه کارشناس با بازنویسی آموزشی و جواب درست؛ امتیاز هر سؤال در پاسخ‌نامه نبود و برای تمرین 4 امتیاز فرض شده است. به‌علاوه 8 سؤال تمرینی مشابه. پاسخ‌نامه، پاسخ رسمی IHK نیست.",
    "structure": [
     [
      "Zuerst erkläre ich den Begriff einfach.",
@@ -931,6 +1136,1381 @@
     ]
    ],
    "tasks": [
+    {
+     "id": "s26wiso-1",
+     "label": "WiSo 1",
+     "points": 4,
+     "sd": "Es geht um die Mitbestimmung des Betriebsrates bei der Arbeitszeit.",
+     "sf": "موضوع مشارکت شورای کارکنان در زمان کار است.",
+     "sdFa": [
+      "موضوع مشارکت شورای کارکنان در زمان کار است."
+     ],
+     "td": "Wobei hat der Betriebsrat ein Mitbestimmungsrecht nach Paragraf 87 des Betriebsverfassungsgesetzes?",
+     "tf": "شورای کارکنان طبق ماده ۸۷ قانون شوراهای کار در چه چیزی حق مشارکت دارد؟",
+     "tdFa": [
+      "شورای کارکنان طبق ماده ۸۷ قانون شوراهای کار در چه چیزی حق مشارکت دارد؟"
+     ],
+     "c": [
+      "Betriebsrat",
+      "Mitbestimmung",
+      "Beginn und Ende der Arbeitszeit",
+      "Pausen und Verteilung auf Wochentage"
+     ],
+     "simple": "Der Betriebsrat bestimmt bei Beginn und Ende der täglichen Arbeitszeit mit. Auch Pausen und die Verteilung der Arbeitszeit auf die Wochentage gehören dazu.",
+     "simpleFa": [
+      "شورای کارکنان در شروع و پایان زمان کار روزانه مشارکت می‌کند.",
+      "استراحت‌ها و تقسیم زمان کار روی روزهای هفته هم جزو آن است."
+     ],
+     "pro": "Paragraf 87 des Betriebsverfassungsgesetzes regelt dieses Mitbestimmungsrecht. Es betrifft Beginn und Ende der täglichen Arbeitszeit einschließlich der Pausen. Auch die Verteilung der Arbeitszeit auf die einzelnen Wochentage ist erfasst.",
+     "proFa": [
+      "ماده ۸۷ قانون شوراهای کار این حق مشارکت را تنظیم می‌کند.",
+      "این حق شروع و پایان زمان کار روزانه همراه با استراحت‌ها را شامل می‌شود.",
+      "تقسیم زمان کار روی روزهای هفته هم شامل آن است."
+     ],
+     "mf": "پاسخ درست گزینه ۴ است و کلمه کلیدی زمان کار روزانه و استراحت است.",
+     "trap": "Nicht jede Personalentscheidung ist Mitbestimmung bei der Arbeitszeit.",
+     "trapFa": [
+      "هر تصمیم پرسنلی مشارکت در زمان کار نیست."
+     ],
+     "terms": [
+      [
+       "der Betriebsrat",
+       "شورای کارکنان"
+      ],
+      [
+       "die Mitbestimmung",
+       "حق مشارکت"
+      ],
+      [
+       "die Arbeitszeit",
+       "زمان کار"
+      ],
+      [
+       "die Pause",
+       "استراحت"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-2",
+     "label": "WiSo 2",
+     "points": 4,
+     "sd": "Es geht um Betriebsvereinbarungen zwischen Arbeitgeber und Betriebsrat.",
+     "sf": "موضوع توافق‌های داخلی شرکت بین کارفرما و شورای کارکنان است.",
+     "sdFa": [
+      "موضوع توافق‌های داخلی شرکت بین کارفرما و شورای کارکنان است."
+     ],
+     "td": "Was gilt für Betriebsvereinbarungen nach Paragraf 77 des Betriebsverfassungsgesetzes?",
+     "tf": "برای توافق‌های داخلی شرکت طبق ماده ۷۷ قانون شوراهای کار چه چیزی درست است؟",
+     "tdFa": [
+      "برای توافق‌های داخلی شرکت طبق ماده ۷۷ قانون شوراهای کار چه چیزی درست است؟"
+     ],
+     "c": [
+      "Betriebsvereinbarung",
+      "Paragraf 77",
+      "höherwertige Normen",
+      "Normenhierarchie"
+     ],
+     "simple": "Betriebsvereinbarungen regeln Dinge im Betrieb. Sie dürfen nicht gegen höherwertige Normen verstoßen.",
+     "simpleFa": [
+      "توافق‌های داخلی مسائل داخل شرکت را تنظیم می‌کنند.",
+      "آن‌ها نباید برخلاف قانون‌های بالاتر باشند."
+     ],
+     "pro": "Paragraf 77 des Betriebsverfassungsgesetzes regelt die Betriebsvereinbarungen. Was im Betrieb vereinbart wird, darf keine höherwertige Norm verletzen. Das nennt man Normenhierarchie.",
+     "proFa": [
+      "ماده ۷۷ قانون شوراهای کار توافق‌های داخلی شرکت را تنظیم می‌کند.",
+      "آنچه در شرکت توافق می‌شود نباید قانون بالاتر را نقض کند.",
+      "به این ترتیب قانون‌ها سلسله‌مراتب قانون می‌گویند."
+     ],
+     "mf": "پاسخ درست گزینه ۵ است و کلمه کلیدی سلسله‌مراتب قانون است.",
+     "trap": "Eine Betriebsvereinbarung steht niemals über Gesetz oder Tarifvertrag.",
+     "trapFa": [
+      "توافق داخلی شرکت هیچ‌وقت بالاتر از قانون یا قرارداد تعرفه نیست."
+     ],
+     "terms": [
+      [
+       "die Betriebsvereinbarung",
+       "توافق داخلی شرکت"
+      ],
+      [
+       "die Norm",
+       "قانون و قاعده"
+      ],
+      [
+       "die Normenhierarchie",
+       "سلسله‌مراتب قانون"
+      ],
+      [
+       "der Betriebsrat",
+       "شورای کارکنان"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-3",
+     "label": "WiSo 3",
+     "points": 4,
+     "sd": "Ein Tarifvertrag kann für allgemeinverbindlich erklärt werden.",
+     "sf": "یک قرارداد تعرفه می‌تواند برای همه الزام‌آور اعلام شود.",
+     "sdFa": [
+      "یک قرارداد تعرفه می‌تواند برای همه الزام‌آور اعلام شود."
+     ],
+     "td": "Für wen gilt ein allgemeinverbindlicher Tarifvertrag?",
+     "tf": "قرارداد تعرفه الزام‌آور برای همه برای چه کسانی معتبر است؟",
+     "tdFa": [
+      "قرارداد تعرفه الزام‌آور برای همه برای چه کسانی معتبر است؟"
+     ],
+     "c": [
+      "Tarifvertrag",
+      "allgemeinverbindlich",
+      "alle Unternehmen der Branche",
+      "auch ohne Verband"
+     ],
+     "simple": "Er gilt auch für Unternehmen der Branche ohne Verbandsmitgliedschaft. Entscheidend ist die Erklärung der Allgemeinverbindlichkeit.",
+     "simpleFa": [
+      "این قرارداد برای شرکت‌های آن رشته بدون عضویت در اتحادیه هم معتبر است.",
+      "مهم اعلام الزام‌آور بودن برای همه است."
+     ],
+     "pro": "Allgemeinverbindliche Tarifverträge gelten in der ganzen Branche. Auch Unternehmen ohne Organisation in einem Verband müssen sie beachten. So werden gleiche Mindestbedingungen gesichert.",
+     "proFa": [
+      "قراردادهای تعرفه الزام‌آور در کل آن رشته معتبرند.",
+      "شرکت‌های بدون عضویت در اتحادیه هم باید آن را رعایت کنند.",
+      "این‌طور حداقل شرایط یکسان حفظ می‌شود."
+     ],
+     "mf": "پاسخ درست گزینه ۱ است و حتی شرکت بدون اتحادیه هم شامل آن می‌شود.",
+     "trap": "Nicht nur Verbandsmitglieder sind von diesem Tarifvertrag betroffen.",
+     "trapFa": [
+      "فقط اعضای اتحادیه شامل این قرارداد تعرفه نیستند."
+     ],
+     "terms": [
+      [
+       "der Tarifvertrag",
+       "قرارداد تعرفه"
+      ],
+      [
+       "allgemeinverbindlich",
+       "الزام‌آور برای همه"
+      ],
+      [
+       "die Branche",
+       "رشته کاری"
+      ],
+      [
+       "der Verband",
+       "اتحادیه"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-4",
+     "label": "WiSo 4",
+     "points": 4,
+     "sd": "Es geht um den Kündigungsschutz von Mitgliedern der Jugend- und Auszubildendenvertretung.",
+     "sf": "موضوع حمایت در برابر اخراج اعضای نمایندگی جوانان و کارآموزان است.",
+     "sdFa": [
+      "موضوع حمایت در برابر اخراج اعضای نمایندگی جوانان و کارآموزان است."
+     ],
+     "td": "Wie lange sind diese Mitglieder vor ordentlicher Kündigung geschützt?",
+     "tf": "این اعضا چه مدت در برابر اخراج عادی حمایت می‌شوند؟",
+     "tdFa": [
+      "این اعضا چه مدت در برابر اخراج عادی حمایت می‌شوند؟"
+     ],
+     "c": [
+      "Jugend- und Auszubildendenvertretung",
+      "Kündigungsschutz",
+      "Amtszeit",
+      "ein Jahr danach"
+     ],
+     "simple": "Sie sind während der Amtszeit vor ordentlicher Kündigung geschützt. Der Schutz gilt auch noch ein Jahr nach der Amtszeit.",
+     "simpleFa": [
+      "آن‌ها در دوران مسئولیت در برابر اخراج عادی حمایت می‌شوند.",
+      "این حمایت یک سال بعد از دوران مسئولیت هم ادامه دارد."
+     ],
+     "pro": "Paragraf 15 des Kündigungsschutzgesetzes regelt diesen besonderen Schutz. Er gilt während der Amtszeit und ein Jahr danach. Gemeint ist die ordentliche Kündigung.",
+     "proFa": [
+      "ماده ۱۵ قانون حمایت در برابر اخراج این حمایت ویژه را تنظیم می‌کند.",
+      "این حمایت در دوران مسئولیت و یک سال بعد از آن معتبر است.",
+      "منظور اخراج عادی است."
+     ],
+     "mf": "پاسخ درست گزینه ۳ است و عدد مهم یک سال بعد از پایان مسئولیت است.",
+     "trap": "Der Schutz endet nicht sofort mit dem Ende der Amtszeit.",
+     "trapFa": [
+      "حمایت بلافاصله با پایان مسئولیت تمام نمی‌شود."
+     ],
+     "terms": [
+      [
+       "der Kündigungsschutz",
+       "حمایت در برابر اخراج"
+      ],
+      [
+       "die Amtszeit",
+       "دوران مسئولیت"
+      ],
+      [
+       "die ordentliche Kündigung",
+       "اخراج عادی"
+      ],
+      [
+       "die Jugend- und Auszubildendenvertretung",
+       "نمایندگی جوانان و کارآموزان"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-5",
+     "label": "WiSo 5",
+     "points": 4,
+     "sd": "Die gesetzlichen Sozialversicherungen folgen mehreren Prinzipien.",
+     "sf": "بیمه‌های اجتماعی قانونی چند اصل دارند.",
+     "sdFa": [
+      "بیمه‌های اجتماعی قانونی چند اصل دارند."
+     ],
+     "td": "Welche Prinzipien gelten für Krankenversicherung, Rentenversicherung, Arbeitslosenversicherung, Pflegeversicherung und Unfallversicherung?",
+     "tf": "برای بیمه درمانی، بازنشستگی، بیکاری، مراقبت و حادثه چه اصل‌هایی معتبر است؟",
+     "tdFa": [
+      "برای بیمه درمانی، بازنشستگی، بیکاری، مراقبت و حادثه چه اصل‌هایی معتبر است؟"
+     ],
+     "c": [
+      "Solidarprinzip",
+      "Versicherungsprinzip",
+      "Äquivalenzprinzip",
+      "Beitragsfinanzierung"
+     ],
+     "simple": "Beim Solidarprinzip steht die Gemeinschaft der Versicherten füreinander ein. Leistungen gibt es in der Regel nur nach vorher gezahlten Beiträgen.",
+     "simpleFa": [
+      "در اصل همبستگی جامعه بیمه‌شدگان پشت هم می‌ایستند.",
+      "خدمات معمولاً فقط بعد از پرداخت حق بیمه داده می‌شود."
+     ],
+     "pro": "Wer mehr einzahlt, kann nach dem Äquivalenzprinzip mehr Leistung erhalten. Arbeitnehmer und Arbeitgeber finanzieren die Systeme grundsätzlich gemeinsam. Nur die Unfallversicherung zahlt allein der Arbeitgeber.",
+     "proFa": [
+      "کسی که بیشتر پرداخت می‌کند طبق اصل تناسب می‌تواند خدمات بیشتری بگیرد.",
+      "کارمند و کارفرما اصولاً سیستم‌ها را با هم تأمین مالی می‌کنند.",
+      "فقط بیمه حادثه را کارفرما به تنهایی پرداخت می‌کند."
+     ],
+     "mf": "پاسخ‌های درست گزینه ۲ و ۶ هستند و بیمه حادثه استثنای پرداخت مشترک است.",
+     "trap": "Die Unfallversicherung wird nicht gemeinsam von beiden Seiten bezahlt.",
+     "trapFa": [
+      "بیمه حادثه مشترک از هر دو طرف پرداخت نمی‌شود."
+     ],
+     "terms": [
+      [
+       "das Solidarprinzip",
+       "اصل همبستگی"
+      ],
+      [
+       "der Beitrag",
+       "حق بیمه"
+      ],
+      [
+       "die Leistung",
+       "خدمات بیمه"
+      ],
+      [
+       "paritätisch",
+       "مشترک و برابر"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-6",
+     "label": "WiSo 6",
+     "points": 4,
+     "sd": "Es geht um den Beitragssatz der gesetzlichen Pflegeversicherung.",
+     "sf": "موضوع نرخ حق بیمه مراقبت قانونی است.",
+     "sdFa": [
+      "موضوع نرخ حق بیمه مراقبت قانونی است."
+     ],
+     "td": "Wie hoch ist der reguläre Beitragssatz und der Zuschlag für Kinderlose?",
+     "tf": "نرخ عادی حق بیمه و مبلغ اضافه برای افراد بدون فرزند چقدر است؟",
+     "tdFa": [
+      "نرخ عادی حق بیمه و مبلغ اضافه برای افراد بدون فرزند چقدر است؟"
+     ],
+     "c": [
+      "Pflegeversicherung",
+      "3,6 Prozent",
+      "kinderlos ab 23 Jahren",
+      "0,6 Prozent Zuschlag"
+     ],
+     "simple": "Der reguläre Beitragssatz beträgt seit Januar 2025 genau 3,6 Prozent. Kinderlose zahlen ab dem vollendeten dreiundzwanzigsten Lebensjahr 0,6 Prozent Zuschlag.",
+     "simpleFa": [
+      "نرخ عادی از ژانویه ۲۰۲۵ دقیقاً ۳٫۶ درصد است.",
+      "افراد بدون فرزند از پایان ۲۳ سالگی ۰٫۶ درصد اضافه پرداخت می‌کنند."
+     ],
+     "pro": "Der Beitragszuschlag für Kinderlose gilt seit Juli 2023. Er beginnt nach Vollendung des dreiundzwanzigsten Lebensjahres. Der reguläre Satz der Pflegeversicherung liegt bei 3,6 Prozent.",
+     "proFa": [
+      "مبلغ اضافه افراد بدون فرزند از ژوئیه ۲۰۲۳ معتبر است.",
+      "این مبلغ بعد از پایان ۲۳ سالگی شروع می‌شود.",
+      "نرخ عادی بیمه مراقبت ۳٫۶ درصد است."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است و دو عدد ۳٫۶ و ۰٫۶ را حفظ کن.",
+     "trap": "Der Zuschlag gilt nicht für Eltern und nicht vor dem dreiundzwanzigsten Lebensjahr.",
+     "trapFa": [
+      "مبلغ اضافه برای والدین و قبل از ۲۳ سالگی نیست."
+     ],
+     "terms": [
+      [
+       "die Pflegeversicherung",
+       "بیمه مراقبت"
+      ],
+      [
+       "der Beitragssatz",
+       "نرخ حق بیمه"
+      ],
+      [
+       "der Zuschlag",
+       "مبلغ اضافه"
+      ],
+      [
+       "kinderlos",
+       "بدون فرزند"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-7",
+     "label": "WiSo 7",
+     "points": 4,
+     "sd": "Gesetzliche Krankenkassen übernehmen verschiedene Leistungen bei Krankheit und Vorsorge.",
+     "sf": "صندوق‌های درمانی قانونی خدمات مختلفی برای بیماری و پیشگیری می‌پردازند.",
+     "sdFa": [
+      "صندوق‌های درمانی قانونی خدمات مختلفی برای بیماری و پیشگیری می‌پردازند."
+     ],
+     "td": "Welche Leistungen gehören zur Vorsorge, Früherkennung und Behandlung?",
+     "tf": "چه خدماتی جزو پیشگیری، تشخیص زودهنگام و درمان است؟",
+     "tdFa": [
+      "چه خدماتی جزو پیشگیری، تشخیص زودهنگام و درمان است؟"
+     ],
+     "c": [
+      "Krankenkasse",
+      "Vorsorge und Früherkennung",
+      "Arztbesuche und Arzneimittel",
+      "Krankenhausbehandlung"
+     ],
+     "simple": "Dazu gehören Arztbesuche und Zahnarztbesuche. Auch Arzneimittel und Behandlung im Krankenhaus werden übernommen.",
+     "simpleFa": [
+      "ویزیت پزشک و دندان‌پزشک جزو آن است.",
+      "دارو و درمان در بیمارستان هم پرداخت می‌شود."
+     ],
+     "pro": "Paragraf 27 des Fünften Sozialgesetzbuches beschreibt Leistungen bei Krankheit. Vorsorge und Früherkennung gehören ebenfalls zum Schutz der Gesundheit. Arztbesuche, Zahnarztbesuche, Arzneimittel und Krankenhausbehandlung sind Beispiele.",
+     "proFa": [
+      "ماده ۲۷ کتاب پنجم قانون اجتماعی خدمات هنگام بیماری را توضیح می‌دهد.",
+      "پیشگیری و تشخیص زودهنگام هم جزو حفاظت از سلامت است.",
+      "ویزیت پزشک، دندان‌پزشک، دارو و درمان بیمارستانی مثال هستند."
+     ],
+     "mf": "پاسخ‌های درست گزینه ۱ و ۵ هستند.",
+     "trap": "Nicht jede private Zusatzleistung zahlt die gesetzliche Krankenkasse.",
+     "trapFa": [
+      "صندوق درمانی قانونی هر خدمات اضافه خصوصی را پرداخت نمی‌کند."
+     ],
+     "terms": [
+      [
+       "die Krankenkasse",
+       "صندوق درمانی"
+      ],
+      [
+       "die Vorsorge",
+       "پیشگیری"
+      ],
+      [
+       "die Früherkennung",
+       "تشخیص زودهنگام"
+      ],
+      [
+       "das Arzneimittel",
+       "دارو"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-8",
+     "label": "WiSo 8",
+     "points": 4,
+     "sd": "Bei einem Fernabsatzvertrag sind Unternehmer und Käufer nicht gleichzeitig am selben Ort.",
+     "sf": "در قرارداد از راه دور فروشنده و خریدار هم‌زمان در یک محل نیستند.",
+     "sdFa": [
+      "در قرارداد از راه دور فروشنده و خریدار هم‌زمان در یک محل نیستند."
+     ],
+     "td": "Was gilt für Widerruf und digitale Produkte bei einem Fernabsatzvertrag?",
+     "tf": "برای پس گرفتن قرارداد و محصولات دیجیتال در قرارداد از راه دور چه چیزی درست است؟",
+     "tdFa": [
+      "برای پس گرفتن قرارداد و محصولات دیجیتال در قرارداد از راه دور چه چیزی درست است؟"
+     ],
+     "c": [
+      "Fernabsatzvertrag",
+      "Onlineshop und Telefon",
+      "Widerruf 14 Tage",
+      "digitale Produkte mit Bestätigung"
+     ],
+     "simple": "Das Widerrufsrecht beträgt grundsätzlich 14 Tage. Bei digitalen Produkten kann es mit ausdrücklicher Bestätigung des Käufers erlöschen.",
+     "simpleFa": [
+      "حق پس گرفتن قرارداد اصولاً ۱۴ روز است.",
+      "در محصولات دیجیتال با تأیید روشن خریدار می‌تواند از بین برود."
+     ],
+     "pro": "Bestellungen im Onlineshop und telefonische Verträge sind Beispiele für Fernabsatz. Nach einem Widerruf wird der Vertrag rückabgewickelt. Bei digitalen Produkten muss der Käufer vorher ausdrücklich auf das Erlöschen hingewiesen werden.",
+     "proFa": [
+      "سفارش در فروشگاه اینترنتی و قرارداد تلفنی مثال قرارداد از راه دور هستند.",
+      "بعد از پس گرفتن، قرارداد برگردانده می‌شود.",
+      "در محصولات دیجیتال باید قبلاً روشن به خریدار گفته شود که حق او از بین می‌رود."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است و عدد مهم ۱۴ روز است.",
+     "trap": "Digitale Produkte sind nicht automatisch vom Widerrufsrecht ausgenommen.",
+     "trapFa": [
+      "محصولات دیجیتال خودکار از حق پس گرفتن حذف نمی‌شوند."
+     ],
+     "terms": [
+      [
+       "der Fernabsatzvertrag",
+       "قرارداد از راه دور"
+      ],
+      [
+       "der Widerruf",
+       "پس گرفتن قرارداد"
+      ],
+      [
+       "der Käufer",
+       "خریدار"
+      ],
+      [
+       "erlöschen",
+       "از بین رفتن حق"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-9",
+     "label": "WiSo 9",
+     "points": 4,
+     "sd": "Vier Beispiele müssen den passenden Vertragsarten zugeordnet werden.",
+     "sf": "چهار مثال باید به نوع قرارداد درست وصل شوند.",
+     "sdFa": [
+      "چهار مثال باید به نوع قرارداد درست وصل شوند."
+     ],
+     "td": "Welche Zuordnung gilt für Handschuhe, Umstrukturierung, Hallenbau und Fahrzeug?",
+     "tf": "برای دستکش، تغییر ساختار شرکت، ساخت سالن و خودرو چه اتصالی درست است؟",
+     "tdFa": [
+      "برای دستکش، تغییر ساختار شرکت، ساخت سالن و خودرو چه اتصالی درست است؟"
+     ],
+     "c": [
+      "Kaufvertrag Handschuhe",
+      "Dienstvertrag Umstrukturierung",
+      "Werkvertrag Halle",
+      "Mietvertrag Fahrzeug"
+     ],
+     "simple": "Der Kauf der Handschuhe ist ein Kaufvertrag und die Umstrukturierung ist ein Dienstvertrag. Der Bau der Halle ist ein Werkvertrag und das Fahrzeug gehört zum Mietvertrag.",
+     "simpleFa": [
+      "خرید دستکش قرارداد خرید است و تغییر ساختار قرارداد خدمات است.",
+      "ساخت سالن قرارداد انجام کار و نتیجه است و خودرو جزو قرارداد اجاره است."
+     ],
+     "pro": "Beim Kaufvertrag übergibt der Verkäufer die Sache und verschafft dem Käufer das Eigentum. Beim Dienstvertrag wird eine Tätigkeit wie die Umstrukturierung geschuldet. Beim Werkvertrag ist die fertige Halle das versprochene Werk und beim Mietvertrag ist das Fahrzeug die Mietsache.",
+     "proFa": [
+      "در قرارداد خرید فروشنده کالا را تحویل می‌دهد و مالکیت را به خریدار می‌دهد.",
+      "در قرارداد خدمات یک فعالیت مثل تغییر ساختار تعهد می‌شود.",
+      "در قرارداد انجام کار سالن آماده نتیجه وعده‌داده‌شده است و در قرارداد اجاره خودرو موضوع اجاره است."
+     ],
+     "mf": "ترتیب درست این است: دستکش خرید، تغییر ساختار خدمات، سالن انجام کار، خودرو اجاره.",
+     "trap": "Dienstvertrag und Werkvertrag sind nicht gleich, weil nur beim Werkvertrag ein Ergebnis geschuldet wird.",
+     "trapFa": [
+      "قرارداد خدمات و قرارداد انجام کار یکی نیستند، چون فقط در قرارداد انجام کار نتیجه تعهد می‌شود."
+     ],
+     "terms": [
+      [
+       "der Kaufvertrag",
+       "قرارداد خرید"
+      ],
+      [
+       "der Dienstvertrag",
+       "قرارداد خدمات"
+      ],
+      [
+       "der Werkvertrag",
+       "قرارداد انجام کار"
+      ],
+      [
+       "der Mietvertrag",
+       "قرارداد اجاره"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-10",
+     "label": "WiSo 10",
+     "points": 4,
+     "sd": "Ein Arbeitnehmer möchte sein Arbeitsverhältnis ordentlich kündigen.",
+     "sf": "یک کارمند می‌خواهد رابطه کاری خود را عادی پایان دهد.",
+     "sdFa": [
+      "یک کارمند می‌خواهد رابطه کاری خود را عادی پایان دهد."
+     ],
+     "td": "Welche Anforderungen gelten für die ordentliche Kündigung durch den Arbeitnehmer?",
+     "tf": "برای اخراج و استعفای عادی از طرف کارمند چه شرط‌هایی وجود دارد؟",
+     "tdFa": [
+      "برای اخراج و استعفای عادی از طرف کارمند چه شرط‌هایی وجود دارد؟"
+     ],
+     "c": [
+      "ordentliche Kündigung",
+      "schriftlich",
+      "gesetzliche Frist",
+      "beide Parteien"
+     ],
+     "simple": "Die Kündigung muss schriftlich erfolgen. Beide Parteien müssen die gesetzliche Frist einhalten.",
+     "simpleFa": [
+      "پایان دادن به کار باید کتبی باشد.",
+      "هر دو طرف باید مهلت قانونی را رعایت کنند."
+     ],
+     "pro": "Paragraf 622 des Bürgerlichen Gesetzbuches regelt die Kündigungsfristen. Paragraf 623 des Bürgerlichen Gesetzbuches verlangt die Schriftform. Eine mündliche Kündigung reicht deshalb nicht aus.",
+     "proFa": [
+      "ماده ۶۲۲ قانون مدنی مهلت‌های پایان کار را تنظیم می‌کند.",
+      "ماده ۶۲۳ قانون مدنی شکل کتبی را لازم می‌داند.",
+      "برای همین پایان دادن شفاهی کافی نیست."
+     ],
+     "mf": "پاسخ‌های درست گزینه ۲ و ۵ هستند و دو کلمه کتبی و مهلت مهم‌اند.",
+     "trap": "Eine Kündigung per einfacher Nachricht ersetzt die Schriftform nicht sicher.",
+     "trapFa": [
+      "پایان دادن با یک پیام ساده جای شکل کتبی را با اطمینان نمی‌گیرد."
+     ],
+     "terms": [
+      [
+       "die Kündigung",
+       "پایان دادن به کار"
+      ],
+      [
+       "schriftlich",
+       "کتبی"
+      ],
+      [
+       "die Frist",
+       "مهلت"
+      ],
+      [
+       "die Schriftform",
+       "شکل کتبی"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-11",
+     "label": "WiSo 11",
+     "points": 4,
+     "sd": "Gewerkschaften vertreten Arbeitnehmer in Tarifverhandlungen.",
+     "sf": "اتحادیه‌های کارگری در مذاکره تعرفه نماینده کارمندان هستند.",
+     "sdFa": [
+      "اتحادیه‌های کارگری در مذاکره تعرفه نماینده کارمندان هستند."
+     ],
+     "td": "Welche Rolle haben Gewerkschaften und der Streik?",
+     "tf": "اتحادیه‌های کارگری و اعتصاب چه نقشی دارند؟",
+     "tdFa": [
+      "اتحادیه‌های کارگری و اعتصاب چه نقشی دارند؟"
+     ],
+     "c": [
+      "Gewerkschaft",
+      "Interessenvertreter",
+      "bessere Bedingungen",
+      "Streik als Druckmittel"
+     ],
+     "simple": "Gewerkschaften wollen bessere Bedingungen für Arbeitnehmer durchsetzen. Der Streik ist ein Mittel, um Forderungen durchzusetzen.",
+     "simpleFa": [
+      "اتحادیه‌های کارگری می‌خواهند شرایط بهتر برای کارمندان بگیرند.",
+      "اعتصاب وسیله‌ای برای رسیدن به خواسته‌ها است."
+     ],
+     "pro": "Gewerkschaften sind Interessenvertreter der Arbeitnehmer. In Tarifverhandlungen vertreten sie deren Position gegenüber den Arbeitgebern. Ein Streik schafft Druck und eine Grundlage für weitere Verhandlungen.",
+     "proFa": [
+      "اتحادیه‌های کارگری نماینده منافع کارمندان هستند.",
+      "در مذاکره تعرفه موضع آن‌ها را در برابر کارفرماها نمایندگی می‌کنند.",
+      "اعتصاب فشار ایجاد می‌کند و پایه مذاکره بعدی می‌شود."
+     ],
+     "mf": "پاسخ درست گزینه ۴ است.",
+     "trap": "Die Gewerkschaft vertritt nicht die Interessen der Arbeitgeber.",
+     "trapFa": [
+      "اتحادیه کارگری نماینده منافع کارفرماها نیست."
+     ],
+     "terms": [
+      [
+       "die Gewerkschaft",
+       "اتحادیه کارگری"
+      ],
+      [
+       "der Streik",
+       "اعتصاب"
+      ],
+      [
+       "die Forderung",
+       "خواسته"
+      ],
+      [
+       "die Tarifverhandlung",
+       "مذاکره تعرفه"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-12",
+     "label": "WiSo 12",
+     "points": 4,
+     "sd": "Ein Tarifvertrag läuft noch und ist nicht gekündigt.",
+     "sf": "یک قرارداد تعرفه هنوز ادامه دارد و لغو نشده است.",
+     "sdFa": [
+      "یک قرارداد تعرفه هنوز ادامه دارد و لغو نشده است."
+     ],
+     "td": "Darf während der Laufzeit eines Tarifvertrages gestreikt werden?",
+     "tf": "در مدت قرارداد تعرفه می‌شود اعتصاب کرد؟",
+     "tdFa": [
+      "در مدت قرارداد تعرفه می‌شود اعتصاب کرد؟"
+     ],
+     "c": [
+      "Friedenspflicht",
+      "Tarifvertrag läuft",
+      "kein Streik",
+      "erst nach Ablauf oder Kündigung"
+     ],
+     "simple": "Während der Laufzeit darf grundsätzlich nicht gestreikt werden. Erst nach Ablauf oder Kündigung des Tarifvertrages ist ein Streik möglich.",
+     "simpleFa": [
+      "در مدت قرارداد اصولاً نمی‌شود اعتصاب کرد.",
+      "فقط بعد از پایان یا لغو قرارداد تعرفه اعتصاب ممکن است."
+     ],
+     "pro": "Diese Regel nennt man Friedenspflicht. Die Laufzeit kann je nach Branche verschieden sein. Der Tarifvertrag für das Bewachungsgewerbe wurde im Beispiel ab Januar 2025 erstmals zum Ende des Jahres 2026 kündbar genannt.",
+     "proFa": [
+      "به این قانون وظیفه صلح در مدت قرارداد می‌گویند.",
+      "مدت قرارداد می‌تواند در هر رشته فرق کند.",
+      "در مثال قرارداد تعرفه نگهبانی از ژانویه ۲۰۲۵ برای پایان سال ۲۰۲۶ قابل لغو گفته شد."
+     ],
+     "mf": "پاسخ درست گزینه ۵ است و کلمه کلیدی وظیفه صلح است.",
+     "trap": "Ein laufender Tarifvertrag erlaubt keinen Streik für dieselben Forderungen.",
+     "trapFa": [
+      "قرارداد تعرفه جاری برای همان خواسته‌ها اجازه اعتصاب نمی‌دهد."
+     ],
+     "terms": [
+      [
+       "die Friedenspflicht",
+       "وظیفه صلح در مدت قرارداد"
+      ],
+      [
+       "die Laufzeit",
+       "مدت قرارداد"
+      ],
+      [
+       "kündbar",
+       "قابل لغو"
+      ],
+      [
+       "der Tarifvertrag",
+       "قرارداد جمعی کار"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-13",
+     "label": "WiSo 13",
+     "points": 4,
+     "sd": "Tarifverträge regeln verschiedene Arbeitsbedingungen.",
+     "sf": "قراردادهای تعرفه شرایط کاری مختلف را تنظیم می‌کنند.",
+     "sdFa": [
+      "قراردادهای تعرفه شرایط کاری مختلف را تنظیم می‌کنند."
+     ],
+     "td": "Was regelt der Manteltarifvertrag und was regelt der Entgelttarifvertrag?",
+     "tf": "قرارداد تعرفه چارچوب چه چیزی و قرارداد تعرفه دستمزد چه چیزی را تنظیم می‌کند؟",
+     "tdFa": [
+      "قرارداد تعرفه چارچوب چه چیزی و قرارداد تعرفه دستمزد چه چیزی را تنظیم می‌کند؟"
+     ],
+     "c": [
+      "Manteltarifvertrag Rahmenbedingungen",
+      "Arbeitszeit und Zuschläge",
+      "Entgelttarifvertrag Lohn und Gehalt",
+      "Bonus in Betriebsvereinbarung"
+     ],
+     "simple": "Der Manteltarifvertrag regelt Rahmenbedingungen wie Arbeitszeit, Überstunden und Zuschläge. Löhne und Gehälter stehen im Entgelttarifvertrag.",
+     "simpleFa": [
+      "قرارداد تعرفه چارچوب شرایطی مثل زمان کار، اضافه‌کاری و مبلغ اضافه را تنظیم می‌کند.",
+      "دستمزد و حقوق در قرارداد تعرفه دستمزد نوشته می‌شود."
+     ],
+     "pro": "Bonuszahlungen und Gewinnbeteiligungen können in Betriebsvereinbarungen stehen. Urlaubsansprüche haben eine gesetzliche Grundlage. Darum muss man Manteltarifvertrag und Entgelttarifvertrag unterscheiden.",
+     "proFa": [
+      "پرداخت پاداش و سهم سود می‌تواند در توافق داخلی شرکت باشد.",
+      "حق مرخصی پایه قانونی دارد.",
+      "برای همین باید قرارداد چارچوب و قرارداد دستمزد را جدا کرد."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است.",
+     "trap": "Der Manteltarifvertrag ist nicht hauptsächlich der Vertrag für den Lohn.",
+     "trapFa": [
+      "قرارداد تعرفه چارچوب عمدتاً قرارداد دستمزد نیست."
+     ],
+     "terms": [
+      [
+       "der Manteltarifvertrag",
+       "قرارداد تعرفه چارچوب"
+      ],
+      [
+       "der Entgelttarifvertrag",
+       "قرارداد تعرفه دستمزد"
+      ],
+      [
+       "die Überstunden",
+       "اضافه‌کاری"
+      ],
+      [
+       "der Zuschlag",
+       "مبلغ اضافه"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-14",
+     "label": "WiSo 14",
+     "points": 4,
+     "sd": "Die Lohnsteuer beeinflusst das Nettoeinkommen eines Arbeitnehmers.",
+     "sf": "مالیات دستمزد روی درآمد خالص کارمند اثر می‌گذارد.",
+     "sdFa": [
+      "مالیات دستمزد روی درآمد خالص کارمند اثر می‌گذارد."
+     ],
+     "td": "Wovon hängt die Höhe der Lohnsteuer ab?",
+     "tf": "مقدار مالیات دستمزد به چه چیزی بستگی دارد؟",
+     "tdFa": [
+      "مقدار مالیات دستمزد به چه چیزی بستگی دارد؟"
+     ],
+     "c": [
+      "Lohnsteuer",
+      "zu versteuerndes Einkommen",
+      "Steuerklasse",
+      "Nettoeinkommen"
+     ],
+     "simple": "Die Lohnsteuer wird auf das gesamte zu versteuernde Einkommen gerechnet. Die Steuerklasse beeinflusst ihre Höhe und damit das Nettoeinkommen.",
+     "simpleFa": [
+      "مالیات دستمزد روی کل درآمد مشمول مالیات حساب می‌شود.",
+      "کلاس مالیاتی روی مقدار آن و در نتیجه درآمد خالص اثر می‌گذارد."
+     ],
+     "pro": "Ein höheres zu versteuerndes Einkommen kann mehr Lohnsteuer bedeuten. Auch die Steuerklasse verändert die Höhe der Lohnsteuer. Darum ist das Nettoeinkommen nicht nur vom Brutto abhängig.",
+     "proFa": [
+      "درآمد مشمول مالیات بیشتر می‌تواند مالیات دستمزد بیشتر باشد.",
+      "کلاس مالیاتی هم مقدار مالیات دستمزد را تغییر می‌دهد.",
+      "برای همین درآمد خالص فقط به حقوق ناخالص بستگی ندارد."
+     ],
+     "mf": "پاسخ‌های درست گزینه ۳ و ۶ هستند.",
+     "trap": "Die Steuerklasse ist für die Lohnsteuer nicht unwichtig.",
+     "trapFa": [
+      "کلاس مالیاتی برای مالیات دستمزد بی‌اهمیت نیست."
+     ],
+     "terms": [
+      [
+       "die Lohnsteuer",
+       "مالیات دستمزد"
+      ],
+      [
+       "die Steuerklasse",
+       "کلاس مالیاتی"
+      ],
+      [
+       "das Nettoeinkommen",
+       "درآمد خالص"
+      ],
+      [
+       "brutto",
+       "ناخالص"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-15",
+     "label": "WiSo 15",
+     "points": 4,
+     "sd": "Bürger der Europäischen Union haben Freizügigkeit.",
+     "sf": "شهروندان اتحادیه اروپا آزادی رفت‌وآمد و کار دارند.",
+     "sdFa": [
+      "شهروندان اتحادیه اروپا آزادی رفت‌وآمد و کار دارند."
+     ],
+     "td": "Wo darf ein Bürger der Europäischen Union arbeiten und wohnen?",
+     "tf": "یک شهروند اتحادیه اروپا کجا می‌تواند کار و زندگی کند؟",
+     "tdFa": [
+      "یک شهروند اتحادیه اروپا کجا می‌تواند کار و زندگی کند؟"
+     ],
+     "c": [
+      "Europäische Union",
+      "Arbeit aufnehmen",
+      "sich niederlassen",
+      "jedes Land der Europäischen Union"
+     ],
+     "simple": "Er darf in jedem Land der Europäischen Union Arbeit aufnehmen, wenn er sie bekommt. Er darf sich dort auch niederlassen, wo er möchte.",
+     "simpleFa": [
+      "او می‌تواند در هر کشور اتحادیه اروپا اگر کار بگیرد شروع به کار کند.",
+      "او می‌تواند همان‌جا هم زندگی کند که می‌خواهد."
+     ],
+     "pro": "Diese Freiheit nennt man Freizügigkeit. Sie gilt für Bürger der Mitgliedsländer der Europäischen Union. Arbeiten und Wohnen sind in den anderen Mitgliedsländern möglich.",
+     "proFa": [
+      "به این آزادی آزادی رفت‌وآمد و اقامت می‌گویند.",
+      "این آزادی برای شهروندان کشورهای عضو اتحادیه اروپا معتبر است.",
+      "کار و زندگی در کشورهای عضو دیگر ممکن است."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است.",
+     "trap": "Freizügigkeit bedeutet keinen garantierten Arbeitsplatz.",
+     "trapFa": [
+      "آزادی رفت‌وآمد به معنی کار تضمین‌شده نیست."
+     ],
+     "terms": [
+      [
+       "die Freizügigkeit",
+       "آزادی رفت‌وآمد و اقامت"
+      ],
+      [
+       "sich niederlassen",
+       "ساکن شدن"
+      ],
+      [
+       "das Mitgliedsland",
+       "کشور عضو"
+      ],
+      [
+       "die Europäische Union",
+       "اتحادیه اروپا"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-16",
+     "label": "WiSo 16",
+     "points": 4,
+     "sd": "Die Arbeitswelt verändert sich durch Technik immer schneller.",
+     "sf": "دنیای کار با تکنولوژی هر روز سریع‌تر تغییر می‌کند.",
+     "sdFa": [
+      "دنیای کار با تکنولوژی هر روز سریع‌تر تغییر می‌کند."
+     ],
+     "td": "Warum ist lebenslanges Lernen im Beruf wichtig?",
+     "tf": "چرا یادگیری مادام‌العمر در شغل مهم است؟",
+     "tdFa": [
+      "چرا یادگیری مادام‌العمر در شغل مهم است؟"
+     ],
+     "c": [
+      "lebenslanges Lernen",
+      "Fortbildung",
+      "technischer Wandel",
+      "kein Garant für Beförderung"
+     ],
+     "simple": "Fortbildung hilft, den Anschluss an neue Technik nicht zu verlieren. Sie ist aber kein Garant für mehr Geld oder eine Beförderung.",
+     "simpleFa": [
+      "آموزش ادامه‌دار کمک می‌کند از تکنولوژی جدید عقب نمانیم.",
+      "اما تضمین پول بیشتر یا ارتقا نیست."
+     ],
+     "pro": "Eine Weiterbildung gibt keinen automatischen Anspruch auf bessere Bezahlung. Sie gibt auch keinen automatischen Anspruch auf eine Beförderung. Trotzdem bleibt man durch lebenslanges Lernen auf dem aktuellen Stand.",
+     "proFa": [
+      "آموزش بیشتر حق خودکار برای حقوق بهتر نمی‌دهد.",
+      "حق خودکار برای ارتقا هم نمی‌دهد.",
+      "با این حال با یادگیری مادام‌العمر به‌روز می‌مانیم."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است.",
+     "trap": "Ein Zertifikat allein garantiert keine Beförderung.",
+     "trapFa": [
+      "یک گواهی به تنهایی ارتقا را تضمین نمی‌کند."
+     ],
+     "terms": [
+      [
+       "die Fortbildung",
+       "آموزش ادامه‌دار"
+      ],
+      [
+       "lebenslanges Lernen",
+       "یادگیری مادام‌العمر"
+      ],
+      [
+       "die Beförderung",
+       "ارتقا"
+      ],
+      [
+       "der Anspruch",
+       "حق"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-17",
+     "label": "WiSo 17",
+     "points": 4,
+     "sd": "Ein Minderjähriger möchte einen Handyvertrag mit monatlichen Kosten abschließen.",
+     "sf": "یک نوجوان زیر هجده سال می‌خواهد قرارداد موبایل با هزینه ماهانه ببندد.",
+     "sdFa": [
+      "یک نوجوان زیر هجده سال می‌خواهد قرارداد موبایل با هزینه ماهانه ببندد."
+     ],
+     "td": "Wann ist der Handyvertrag eines Minderjährigen wirksam?",
+     "tf": "قرارداد موبایل نوجوان زیر هجده سال چه وقت معتبر است؟",
+     "tdFa": [
+      "قرارداد موبایل نوجوان زیر هجده سال چه وقت معتبر است؟"
+     ],
+     "c": [
+      "7 bis 18 Jahre",
+      "beschränkt geschäftsfähig",
+      "Einwilligung der Eltern",
+      "rechtlicher Nachteil"
+     ],
+     "simple": "Zwischen 7 und 18 Jahren ist ein Minderjähriger beschränkt geschäftsfähig. Der Handyvertrag braucht die Einwilligung eines Erziehungsberechtigten.",
+     "simpleFa": [
+      "بین ۷ تا ۱۸ سالگی نوجوان ظرفیت محدود برای قرارداد دارد.",
+      "قرارداد موبایل به اجازه سرپرست نیاز دارد."
+     ],
+     "pro": "Die monatlichen Kosten sind ein rechtlicher Nachteil für den Minderjährigen. Darum wird der Vertrag erst mit der Zustimmung wirksam. Das regeln die Paragrafen ab 106 des Bürgerlichen Gesetzbuches.",
+     "proFa": [
+      "هزینه ماهانه برای نوجوان یک ضرر حقوقی است.",
+      "برای همین قرارداد فقط با اجازه معتبر می‌شود.",
+      "این موضوع را ماده‌های از ۱۰۶ قانون مدنی تنظیم می‌کنند."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است.",
+     "trap": "Ein Minderjähriger kann einen Handyvertrag nicht einfach allein wirksam abschließen.",
+     "trapFa": [
+      "نوجوان زیر هجده سال نمی‌تواند قرارداد موبایل را به سادگی به تنهایی معتبر ببندد."
+     ],
+     "terms": [
+      [
+       "minderjährig",
+       "زیر هجده سال"
+      ],
+      [
+       "beschränkt geschäftsfähig",
+       "ظرفیت محدود قرارداد"
+      ],
+      [
+       "die Einwilligung",
+       "اجازه"
+      ],
+      [
+       "der Erziehungsberechtigte",
+       "سرپرست"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-18",
+     "label": "WiSo 18",
+     "points": 4,
+     "sd": "Nachhaltigkeit betrifft Umwelt, Rohstoffe und Menschen.",
+     "sf": "پایداری به محیط زیست، مواد اولیه و انسان‌ها مربوط است.",
+     "sdFa": [
+      "پایداری به محیط زیست، مواد اولیه و انسان‌ها مربوط است."
+     ],
+     "td": "Was bedeutet Nachhaltigkeit im Unternehmen?",
+     "tf": "پایداری در شرکت یعنی چه؟",
+     "tdFa": [
+      "پایداری در شرکت یعنی چه؟"
+     ],
+     "c": [
+      "Wiederverwertung",
+      "Strom sparen",
+      "kein unnötiger Kraftstoff",
+      "menschliche Werte"
+     ],
+     "simple": "Nachhaltigkeit bedeutet Wiederverwertung und Strom sparen. Auch unnötiger Kraftstoffverbrauch soll vermieden werden.",
+     "simpleFa": [
+      "پایداری یعنی بازیافت و صرفه‌جویی در برق.",
+      "مصرف بیهوده سوخت هم باید کم شود."
+     ],
+     "pro": "Man achtet nicht nur auf Kosten von Material und Rohstoffen. Auch menschliche Werte sind wichtig. Nachhaltigkeit verbindet Umwelt und Verantwortung für Menschen.",
+     "proFa": [
+      "فقط به هزینه مواد و مواد اولیه توجه نمی‌شود.",
+      "ارزش‌های انسانی هم مهم هستند.",
+      "پایداری محیط زیست و مسئولیت برای انسان‌ها را وصل می‌کند."
+     ],
+     "mf": "پاسخ درست گزینه ۵ است.",
+     "trap": "Nachhaltigkeit ist nicht nur billiges Sparen bei Material.",
+     "trapFa": [
+      "پایداری فقط ارزان صرفه‌جویی کردن در مواد نیست."
+     ],
+     "terms": [
+      [
+       "die Nachhaltigkeit",
+       "پایداری"
+      ],
+      [
+       "die Wiederverwertung",
+       "بازیافت"
+      ],
+      [
+       "der Rohstoff",
+       "ماده اولیه"
+      ],
+      [
+       "der Kraftstoff",
+       "سوخت"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-19",
+     "label": "WiSo 19",
+     "points": 4,
+     "sd": "Produkte müssen transportiert werden und Unternehmen können Gütesiegel tragen.",
+     "sf": "محصولات باید حمل شوند و شرکت‌ها می‌توانند نشان کیفیت پایدار داشته باشند.",
+     "sdFa": [
+      "محصولات باید حمل شوند و شرکت‌ها می‌توانند نشان کیفیت پایدار داشته باشند."
+     ],
+     "td": "Wozu helfen nachhaltige Gütesiegel?",
+     "tf": "نشان‌های کیفیت پایدار به چه درد می‌خورند؟",
+     "tdFa": [
+      "نشان‌های کیفیت پایدار به چه درد می‌خورند؟"
+     ],
+     "c": [
+      "Gütesiegel",
+      "nachhaltige Produktion",
+      "Menschenrechte",
+      "internationale Standards"
+     ],
+     "simple": "Nachhaltige Gütesiegel zeigen Unternehmen mit nachhaltiger Produktion. Diese Unternehmen achten auf Menschenrechte und internationale Standards.",
+     "simpleFa": [
+      "نشان‌های کیفیت پایدار شرکت‌های با تولید پایدار را نشان می‌دهند.",
+      "این شرکت‌ها به حقوق بشر و استانداردهای بین‌المللی توجه می‌کنند."
+     ],
+     "pro": "Am Ende muss fast alles transportiert werden. Darum ist die Art der Produktion und der Standards wichtig. Ein Gütesiegel gibt dazu eine gute Übersicht.",
+     "proFa": [
+      "در پایان تقریباً همه چیز باید حمل شود.",
+      "برای همین نوع تولید و استانداردها مهم است.",
+      "نشان کیفیت برای این موضوع دید خوبی می‌دهد."
+     ],
+     "mf": "پاسخ درست گزینه ۴ است.",
+     "trap": "Ein Gütesiegel ersetzt nicht jede eigene Prüfung des Unternehmens.",
+     "trapFa": [
+      "نشان کیفیت جای هر بررسی شخصی شرکت را نمی‌گیرد."
+     ],
+     "terms": [
+      [
+       "das Gütesiegel",
+       "نشان کیفیت"
+      ],
+      [
+       "die Menschenrechte",
+       "حقوق بشر"
+      ],
+      [
+       "der Standard",
+       "استاندارد"
+      ],
+      [
+       "transportieren",
+       "حمل کردن"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-20",
+     "label": "WiSo 20",
+     "points": 4,
+     "sd": "Vier Beispiele müssen den Arten der Preisbildung zugeordnet werden.",
+     "sf": "چهار مثال باید به نوع‌های قیمت‌گذاری وصل شوند.",
+     "sdFa": [
+      "چهار مثال باید به نوع‌های قیمت‌گذاری وصل شوند."
+     ],
+     "td": "Welche Preisbildung passt zu Spritpreisen, niedrigen Löhnen der Wettbewerber, Angebot und Nachfrage und Rationalisierung?",
+     "tf": "چه قیمت‌گذاری برای قیمت سوخت، دستمزد پایین رقیب‌ها، عرضه و تقاضا و بهینه‌سازی درست است؟",
+     "tdFa": [
+      "چه قیمت‌گذاری برای قیمت سوخت، دستمزد پایین رقیب‌ها، عرضه و تقاضا و بهینه‌سازی درست است؟"
+     ],
+     "c": [
+      "kostenorientiert Spritpreise",
+      "wettbewerbsorientiert niedrige Löhne",
+      "Angebot und Nachfrage",
+      "Rationalisierung"
+     ],
+     "simple": "Spritpreise sind kostenorientiert und niedrige Löhne der Wettbewerber sind wettbewerbsorientiert. Angebot und Nachfrage ist ein eigenes Prinzip und Rationalisierung senkt Kosten durch bessere Abläufe.",
+     "simpleFa": [
+      "قیمت سوخت بر اساس هزینه است و دستمزد پایین رقیب‌ها بر اساس رقابت است.",
+      "عرضه و تقاضا یک اصل جدا است و بهینه‌سازی با روند بهتر هزینه را کم می‌کند."
+     ],
+     "pro": "Bei kostenorientierter Preisbildung stehen die eigenen Kosten im Mittelpunkt. Bei wettbewerbsorientierter Preisbildung schaut man auf die Wettbewerber. Angebot und Nachfrage sowie Rationalisierung sind weitere Wege zu einem Preis.",
+     "proFa": [
+      "در قیمت‌گذاری بر اساس هزینه، هزینه‌های خود شرکت مرکز است.",
+      "در قیمت‌گذاری بر اساس رقابت به رقیب‌ها نگاه می‌شود.",
+      "عرضه و تقاضا و بهینه‌سازی راه‌های دیگر رسیدن به قیمت هستند."
+     ],
+     "mf": "ترتیب مثال‌ها: سوخت هزینه‌ای، دستمزد رقیب رقابتی، عرضه و تقاضا، بهینه‌سازی.",
+     "trap": "Rationalisierung ist nicht dasselbe wie Angebot und Nachfrage.",
+     "trapFa": [
+      "بهینه‌سازی همان عرضه و تقاضا نیست."
+     ],
+     "terms": [
+      [
+       "die Preisbildung",
+       "قیمت‌گذاری"
+      ],
+      [
+       "der Wettbewerber",
+       "رقیب"
+      ],
+      [
+       "Angebot und Nachfrage",
+       "عرضه و تقاضا"
+      ],
+      [
+       "die Rationalisierung",
+       "بهینه‌سازی"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-21",
+     "label": "WiSo 21",
+     "points": 4,
+     "sd": "Der Beitrag zur Rentenversicherung beträgt insgesamt 18,6 Prozent von 3500 Euro Brutto.",
+     "sf": "حق بیمه بازنشستگی در مجموع ۱۸٫۶ درصد از ۳۵۰۰ یورو حقوق ناخالص است.",
+     "sdFa": [
+      "حق بیمه بازنشستگی در مجموع ۱۸٫۶ درصد از ۳۵۰۰ یورو حقوق ناخالص است."
+     ],
+     "td": "Wie hoch ist der Arbeitnehmeranteil zur Rentenversicherung?",
+     "tf": "سهم کارمند برای بیمه بازنشستگی چقدر است؟",
+     "tdFa": [
+      "سهم کارمند برای بیمه بازنشستگی چقدر است؟"
+     ],
+     "c": [
+      "18,6 Prozent durch 2",
+      "9,3 Prozent Arbeitnehmeranteil",
+      "3500 Euro mal 9,3 Prozent",
+      "325,50 Euro"
+     ],
+     "simple": "Arbeitnehmer und Arbeitgeber zahlen je die Hälfte, also 9,3 Prozent für den Arbeitnehmer. 3500 Euro mal 9,3 Prozent ergibt 325,50 Euro.",
+     "simpleFa": [
+      "کارمند و کارفرما هر کدام نصف را می‌پردازند، یعنی ۹٫۳ درصد برای کارمند.",
+      "۳۵۰۰ یورو ضرب در ۹٫۳ درصد می‌شود ۳۲۵٫۵۰ یورو."
+     ],
+     "pro": "Zuerst teilt man 18,6 Prozent durch 2 und erhält 9,3 Prozent. Dann rechnet man 3500 Euro mal 9,3 Prozent. Der Arbeitnehmeranteil zur Rentenversicherung beträgt 325,50 Euro.",
+     "proFa": [
+      "اول ۱۸٫۶ درصد را تقسیم بر ۲ می‌کنیم و ۹٫۳ درصد می‌گیریم.",
+      "بعد ۳۵۰۰ یورو ضرب در ۹٫۳ درصد را حساب می‌کنیم.",
+      "سهم کارمند برای بیمه بازنشستگی ۳۲۵٫۵۰ یورو است."
+     ],
+     "mf": "اول نصف کن، بعد درصد را از حقوق حساب کن.",
+     "trap": "Wer mit 18,6 Prozent rechnet, berechnet den Gesamtbeitrag und nicht den Arbeitnehmeranteil.",
+     "trapFa": [
+      "کسی که با ۱۸٫۶ درصد حساب کند، کل حق بیمه را حساب می‌کند نه سهم کارمند را."
+     ],
+     "terms": [
+      [
+       "die Rentenversicherung",
+       "بیمه بازنشستگی"
+      ],
+      [
+       "der Arbeitnehmeranteil",
+       "سهم کارمند"
+      ],
+      [
+       "der Arbeitgeberanteil",
+       "سهم کارفرما"
+      ],
+      [
+       "brutto",
+       "ناخالص"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-22",
+     "label": "WiSo 22",
+     "points": 4,
+     "sd": "Vermögenswirksame Leistungen sind ein Zuschuss des Arbeitgebers zum Sparen.",
+     "sf": "پرداخت‌های سازنده دارایی کمک کارفرما برای پس‌انداز است.",
+     "sdFa": [
+      "پرداخت‌های سازنده دارایی کمک کارفرما برای پس‌انداز است."
+     ],
+     "td": "Wie laufen vermögenswirksame Leistungen über Brutto und Netto?",
+     "tf": "پرداخت‌های سازنده دارایی چطور از حقوق ناخالص و خالص رد می‌شوند؟",
+     "tdFa": [
+      "پرداخت‌های سازنده دارایی چطور از حقوق ناخالص و خالص رد می‌شوند؟"
+     ],
+     "c": [
+      "Zuschuss des Arbeitgebers",
+      "Sparangebot",
+      "zuerst auf das Brutto",
+      "dann vom Netto zum Anbieter"
+     ],
+     "simple": "Der Arbeitgeberanteil wird zuerst auf das Brutto aufgeschlagen. Danach wird der Gesamtbetrag vom Netto abgezogen und an den Anbieter gezahlt.",
+     "simpleFa": [
+      "سهم کارفرما اول روی حقوق ناخالص اضافه می‌شود.",
+      "بعد کل مبلغ از حقوق خالص کم و به ارائه‌دهنده پرداخت می‌شود."
+     ],
+     "pro": "Es gibt Sparangebote, die für vermögenswirksame Leistungen geeignet sind. Vom erhöhten Brutto gehen Sozialabgaben ab. Der eigene Anteil und der Arbeitgeberanteil gehen zusammen an den Anbieter.",
+     "proFa": [
+      "پیشنهادهای پس‌اندازی وجود دارد که برای پرداخت‌های سازنده دارایی مناسب‌اند.",
+      "از حقوق ناخالص بیشتر، هزینه‌های اجتماعی کم می‌شود.",
+      "سهم خود شخص و سهم کارفرما با هم به ارائه‌دهنده می‌روند."
+     ],
+     "mf": "پاسخ درست گزینه ۳ است و ترتیب ناخالص بعد خالص مهم است.",
+     "trap": "Der Betrag wird nicht einfach steuerfrei und ohne Abgaben ausgezahlt.",
+     "trapFa": [
+      "مبلغ به سادگی بدون مالیات و بدون کسورات پرداخت نمی‌شود."
+     ],
+     "terms": [
+      [
+       "vermögenswirksame Leistungen",
+       "پرداخت‌های سازنده دارایی"
+      ],
+      [
+       "der Zuschuss",
+       "کمک مالی"
+      ],
+      [
+       "das Sparangebot",
+       "پیشنهاد پس‌انداز"
+      ],
+      [
+       "der Anbieter",
+       "ارائه‌دهنده"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-23",
+     "label": "WiSo 23",
+     "points": 4,
+     "sd": "Allgemeine Geschäftsbedingungen müssen wirksam in den Vertrag einbezogen werden.",
+     "sf": "شرایط عمومی قرارداد باید به شکل معتبر وارد قرارداد شوند.",
+     "sdFa": [
+      "شرایط عمومی قرارداد باید به شکل معتبر وارد قرارداد شوند."
+     ],
+     "td": "Welche drei Bedingungen verlangt Paragraf 305 des Bürgerlichen Gesetzbuches für Allgemeine Geschäftsbedingungen?",
+     "tf": "ماده ۳۰۵ قانون مدنی برای شرایط عمومی قرارداد چه سه شرطی می‌خواهد؟",
+     "tdFa": [
+      "ماده ۳۰۵ قانون مدنی برای شرایط عمومی قرارداد چه سه شرطی می‌خواهد؟"
+     ],
+     "c": [
+      "ausdrücklicher Hinweis",
+      "Möglichkeit zur Kenntnisnahme",
+      "Einverständnis des Kunden",
+      "wirksame Einbeziehung"
+     ],
+     "simple": "Der Kunde muss ausdrücklich auf die Allgemeinen Geschäftsbedingungen hingewiesen werden. Er muss sie zur Kenntnis nehmen können und mit ihrer Geltung einverstanden sein.",
+     "simpleFa": [
+      "باید روشن به مشتری درباره شرایط عمومی قرارداد گفته شود.",
+      "او باید بتواند آن‌ها را بخواند و با اعتبارشان موافق باشد."
+     ],
+     "pro": "Paragraf 305 des Bürgerlichen Gesetzbuches regelt die Einbeziehung. Ohne Hinweis und Möglichkeit zur Kenntnisnahme fehlt die Grundlage. Ohne Einverständnis des Kunden gelten sie nicht wirksam.",
+     "proFa": [
+      "ماده ۳۰۵ قانون مدنی وارد کردن شرایط را تنظیم می‌کند.",
+      "بدون اشاره و امکان خواندن، پایه آن وجود ندارد.",
+      "بدون موافقت مشتری آن‌ها به شکل معتبر حساب نمی‌شوند."
+     ],
+     "mf": "پاسخ درست گزینه ۳ است و سه شرط را با هم حفظ کن.",
+     "trap": "Versteckte Allgemeine Geschäftsbedingungen ohne Hinweis sind problematisch.",
+     "trapFa": [
+      "شرایط عمومی پنهان بدون اشاره مشکل‌ساز هستند."
+     ],
+     "terms": [
+      [
+       "Allgemeine Geschäftsbedingungen",
+       "شرایط عمومی قرارداد"
+      ],
+      [
+       "der Hinweis",
+       "اشاره و اطلاع"
+      ],
+      [
+       "die Kenntnisnahme",
+       "خواندن و اطلاع پیدا کردن"
+      ],
+      [
+       "einverstanden sein",
+       "موافق بودن"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-24",
+     "label": "WiSo 24",
+     "points": 4,
+     "sd": "Ein Arbeitnehmer hat einen Arbeitsvertrag mit einem Unternehmen.",
+     "sf": "یک کارمند با یک شرکت قرارداد کار دارد.",
+     "sdFa": [
+      "یک کارمند با یک شرکت قرارداد کار دارد."
+     ],
+     "td": "Darf der Arbeitnehmer gleichzeitig für einen Wettbewerber arbeiten?",
+     "tf": "کارمند می‌تواند هم‌زمان برای یک رقیب کار کند؟",
+     "tdFa": [
+      "کارمند می‌تواند هم‌زمان برای یک رقیب کار کند؟"
+     ],
+     "c": [
+      "Treuepflicht",
+      "keine konkurrierende Tätigkeit",
+      "während des Arbeitsvertrages",
+      "Wettbewerber"
+     ],
+     "simple": "Nein, der Arbeitnehmer hat eine Treuepflicht gegenüber seinem Arbeitgeber. Er darf während des Arbeitsvertrages keine konkurrierende Tätigkeit ausüben.",
+     "simpleFa": [
+      "نه، کارمند نسبت به کارفرمای خود وظیفه وفاداری دارد.",
+      "او در مدت قرارداد کار نمی‌تواند فعالیت رقیب انجام دهد."
+     ],
+     "pro": "Die Treuepflicht schützt die Interessen des Arbeitgebers. Konkurrierende Aufgaben für einen Wettbewerber sind deshalb verboten. Das gilt solange der Arbeitsvertrag besteht.",
+     "proFa": [
+      "وظیفه وفاداری از منافع کارفرما حفاظت می‌کند.",
+      "برای همین کارهای رقیب برای یک رقیب ممنوع است.",
+      "این قانون تا وقتی قرارداد کار وجود دارد معتبر است."
+     ],
+     "mf": "پاسخ درست گزینه ۲ است و کلمه کلیدی وظیفه وفاداری است.",
+     "trap": "Ein Nebenjob beim direkten Wettbewerber ist kein normaler Nebenjob.",
+     "trapFa": [
+      "کار دوم نزد رقیب مستقیم یک کار دوم عادی نیست."
+     ],
+     "terms": [
+      [
+       "die Treuepflicht",
+       "وظیفه وفاداری"
+      ],
+      [
+       "konkurrierend",
+       "رقیب"
+      ],
+      [
+       "der Arbeitsvertrag",
+       "قرارداد کار"
+      ],
+      [
+       "der Wettbewerber",
+       "رقیب"
+      ]
+     ]
+    },
+    {
+     "id": "s26wiso-25",
+     "label": "WiSo 25",
+     "points": 4,
+     "sd": "Eine Stab-Linien-Organisation verbindet Linie und beratende Stäbe.",
+     "sf": "سازمان خطی و ستادی خط فرمان و ستادهای مشاور را وصل می‌کند.",
+     "sdFa": [
+      "سازمان خطی و ستادی خط فرمان و ستادهای مشاور را وصل می‌کند."
+     ],
+     "td": "Was kennzeichnet eine Stab-Linien-Organisation?",
+     "tf": "نشانه سازمان خطی و ستادی چیست؟",
+     "tdFa": [
+      "نشانه سازمان خطی و ستادی چیست؟"
+     ],
+     "c": [
+      "Linie behält Weisungsbefugnis",
+      "Stäbe beraten mit Fachwissen",
+      "klare Hierarchie",
+      "Fachkompetenz"
+     ],
+     "simple": "Die Linie behält die Weisungsbefugnis. Die Stäbe beraten die Führungskräfte mit Fachwissen.",
+     "simpleFa": [
+      "خط فرمان حق دستور دادن را نگه می‌دارد.",
+      "ستادها با دانش تخصصی به مدیران مشاوره می‌دهند."
+     ],
+     "pro": "So werden Fachkompetenz und klare Hierarchien kombiniert. Die Stäbe entscheiden nicht an Stelle der Linie. Ihre Aufgabe ist Beratung und Unterstützung.",
+     "proFa": [
+      "این‌طور تخصص و سلسله‌مراتب روشن با هم ترکیب می‌شوند.",
+      "ستادها به جای خط فرمان تصمیم نمی‌گیرند.",
+      "وظیفه آن‌ها مشاوره و پشتیبانی است."
+     ],
+     "mf": "پاسخ درست گزینه ۳ است و ستاد مشاوره می‌دهد و خط فرمان دستور می‌دهد.",
+     "trap": "Stäbe haben in dieser Organisation keine eigene Weisungsbefugnis.",
+     "trapFa": [
+      "ستادها در این سازمان حق دستور دادن جدا ندارند."
+     ],
+     "terms": [
+      [
+       "die Stab-Linien-Organisation",
+       "سازمان خطی و ستادی"
+      ],
+      [
+       "die Weisungsbefugnis",
+       "حق دستور دادن"
+      ],
+      [
+       "der Stab",
+       "ستاد مشاور"
+      ],
+      [
+       "die Hierarchie",
+       "سلسله‌مراتب"
+      ]
+     ]
+    },
     {
      "c": [
       "arbeitsvertrag|arbeitsverhaeltnis",

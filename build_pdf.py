@@ -62,15 +62,22 @@ def split_de(text):
     return [x.strip() for x in re.split(r"(?<=[.!?])(?<!Abs\.)(?<!Nr\.)\s+(?=[A-ZÄÖÜ§0-9])", str(text or "").strip()) if x.strip()]
 
 def pair_table(rows):
-    """rows: list of (german, persian). German left, Persian right, sentence by sentence."""
-    data = [[Pde(de), Pfa(fa, width=225)] for de, fa in rows]
-    t = Table(data, colWidths=[doc.width*0.52, doc.width*0.48])
-    t.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,-1), HexColor("#FBF8EF")),
-                           ("BOX", (0,0), (-1,-1), 0.5, GOLD),
-                           ("INNERGRID", (0,0), (-1,-1), 0.3, HexColor("#E3D9BE")),
-                           ("VALIGN", (0,0), (-1,-1), "TOP"),
-                           ("LEFTPADDING", (0,0), (-1,-1), 6), ("RIGHTPADDING", (0,0), (-1,-1), 6),
-                           ("TOPPADDING", (0,0), (-1,-1), 4), ("BOTTOMPADDING", (0,0), (-1,-1), 4)]))
+    """rows: list of (german, persian). Persian directly underneath each German sentence."""
+    data = []
+    for de, fa in rows:
+        data.append([Pde(de)])
+        data.append([Pfa(fa, width=470)])
+    t = Table(data, colWidths=[doc.width])
+    style = [("BOX", (0,0), (-1,-1), 0.5, GOLD),
+             ("INNERGRID", (0,0), (-1,-1), 0.3, HexColor("#E3D9BE")),
+             ("VALIGN", (0,0), (-1,-1), "TOP"),
+             ("LEFTPADDING", (0,0), (-1,-1), 7), ("RIGHTPADDING", (0,0), (-1,-1), 7),
+             ("TOPPADDING", (0,0), (-1,-1), 3), ("BOTTOMPADDING", (0,0), (-1,-1), 3)]
+    for i in range(0, len(data), 2):
+        style.append(("BACKGROUND", (0,i), (-1,i), white))
+        if i+1 < len(data):
+            style.append(("BACKGROUND", (0,i+1), (-1,i+1), HexColor("#FBF3D9")))
+    t.setStyle(TableStyle(style))
     return t
 
 def pairs(de_text, fa_list):
@@ -148,6 +155,46 @@ def task_block(t, title, title_fa):
     out.append(HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4))
     return out
 
+
+# Prominent Persian chapter: key points to pass the written exam
+story += [PageBreak(), pair_table([("Die wichtigsten Punkte zum Bestehen der schriftlichen Prüfung",
+                                    "نکته‌های مهم قبولی در امتحان کتبی — این فصل را اول بخوان")]),
+          Pfa("قانون طلایی قبولی: ممتحن نکته‌ها را می‌شمارد، نه جمله زیبا را. هر امتیاز یعنی یک نکته جدا. جمله کوتاه، روشن و مربوط به همان پرونده بنویس؛ هر اقدام یا هر دلیل در یک جمله جدا. جواب کلی و حفظی بدون اسم خطر، شخص و مکان پرونده امتیاز کم می‌گیرد.", "fa-b"),
+          Pfa("استاندارد پاسخ‌نامه: اول امتیاز و کلمه دستوری و تعداد خواسته‌شده را ببین. بعد واقعیت‌های پرونده را مشخص کن: شخص، مکان، خطر، وسیله و زمان. بعد نکته‌ها را به تعداد امتیاز برنامه‌ریزی کن و شماره‌دار بنویس. در پایان بشمار و بررسی کن.", "fa-b")]
+pass_rows = [
+ ("Verhalten: 60 Minuten, 100 Punkte, zwei Fälle.", "رفتار: 60 دقیقه، 100 امتیاز، دو پرونده؛ برای هر پرونده حدود 30 دقیقه."),
+ ("Recht: 90 Minuten, 100 Punkte, zwei Fälle.", "حقوق: 90 دقیقه، 100 امتیاز، دو پرونده؛ برای هر پرونده حدود 45 دقیقه."),
+ ("Konzept: 90 Minuten, ein Konzept aus zwei Situationen wählen.", "کانسپت: 90 دقیقه؛ از دو موقعیت یکی را انتخاب کن و کانسپت کامل بنویس."),
+ ("WiSo: 60 Minuten, kurze Fragen kurz beantworten.", "WiSo: 60 دقیقه؛ سؤال کوتاه را کوتاه و دقیق جواب بده، وقت را روی یک سؤال تلف نکن."),
+ ("Kundengespräch: maximal 30 Minuten, Konzept vorstellen.", "گفت‌وگوی مشتری: حداکثر 30 دقیقه؛ کانسپت خودت را روشن معرفی کن."),
+ ("10 Punkte bedeuten etwa fünf getrennte Maßnahmen.", "10 امتیاز یعنی حدود پنج اقدام جدا؛ هر اقدام حدود 2 امتیاز."),
+ ("12 Punkte für vier Gründe bedeuten drei Punkte pro Grund.", "12 امتیاز برای چهار دلیل یعنی هر دلیل 3 امتیاز؛ دلیل را کامل بنویس."),
+ ("Beschreiben heißt: Maßnahmen nennen und begründen.", "Beschreiben یعنی اقدام‌ها را نام ببر و دلیل بیاور؛ فقط فهرست کافی نیست."),
+ ("Nennen heißt: nur aufzählen, kurz und vollständig.", "Nennen یعنی فقط نام ببر؛ کوتاه ولی کامل، بدون توضیح اضافه."),
+ ("Prüfen heißt: Gesetz, Voraussetzungen, Anwendung, Ergebnis.", "Prüfen یعنی قانون، شرط‌ها، تطبیق با پرونده و نتیجه؛ هر چهار قدم لازم است."),
+ ("Erläutern heißt: erklären, warum etwas so ist.", "Erläutern یعنی توضیح بده چرا؛ مثال پرونده را بیاور."),
+ ("Formulieren heißt: den echten Satz schreiben, den man sagt.", "Formulieren یعنی جمله واقعی را بنویس که در موقعیت گفته می‌شود."),
+ ("Ich halte Abstand und beachte den Eigenschutz.", "فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم؛ این جمله در رفتار تقریباً همیشه امتیاز دارد."),
+ ("Ich spreche ruhig, erkläre die Gefahr und deeskaliere.", "آرام صحبت می‌کنم، خطر را توضیح می‌دهم و تنش را کم می‌کنم."),
+ ("Ich hole Kollegen, den Einsatzleiter oder die Polizei.", "همکاران، رئیس عملیات یا پلیس را خبر می‌کنم؛ تنها قهرمان‌بازی نکن."),
+ ("Bei Gefahr für Leben rufe ich sofort 112.", "در خطر جانی فوراً 112؛ برای جرم و خطر پلیس 110."),
+ ("Ich dokumentiere den Vorfall mit Zeit und Zeugen.", "اتفاق را با ساعت و شاهد ثبت می‌کنم؛ ثبت‌نکردن امتیاز کم می‌کند."),
+ ("Im Recht prüfe ich Tatbestand, Rechtswidrigkeit und Schuld.", "در حقوق عناصر جرم، غیرقانونی‌بودن و مسئولیت را به ترتیب بررسی می‌کنم."),
+ ("Ein Verdacht ist noch keine Verurteilung.", "شک هنوز محکومیت نیست؛ مجازات را فقط دادگاه تعیین می‌کند."),
+ ("Notwehr nach § 32 StGB braucht einen gegenwärtigen rechtswidrigen Angriff.", "دفاع مشروع طبق §32 نیاز به حمله فعلی و غیرقانونی دارد؛ دفاع باید لازم و متناسب باشد."),
+ ("Die vorläufige Festnahme steht in § 127 StPO.", "بازداشت موقت در §127 StPO است، نه StGB؛ این اشتباه رایج را نکن."),
+ ("Das Hausrecht erlaubt Verweis und Hausverbot, aber keine Gewalt ohne Grund.", "حق صاحب‌خانه اجازه اخراج و ممنوعیت ورود می‌دهد، ولی خشونت بدون دلیل نه."),
+ ("Im Konzept: Informationen, Risikoanalyse, Schutzziele, Maßnahmen, Kosten, Empfehlung.", "در کانسپت ترتیب ثابت: اطلاعات، تحلیل ریسک، هدف حفاظت، اقدام‌ها، هزینه، توصیه."),
+ ("Maßnahmen sind technisch, organisatorisch und personell.", "اقدام‌ها سه دسته‌اند: فنی، سازمانی و نیروی انسانی؛ هر سه را بنویس."),
+ ("Kosten: Stunden mal Stundensatz, plus Material, netto, plus 19 Prozent, brutto.", "حساب کانسپت: ساعت × نرخ، به‌علاوه مواد، مبلغ خالص، به‌علاوه 19٪ مالیات، مبلغ ناخالص."),
+ ("Am Ende zähle ich die Punkte und prüfe Anzahl, Gesetz und Sicherheit.", "در پایان نکته‌ها را می‌شمارم و تعداد، قانون و امنیت را بررسی می‌کنم."),
+]
+story.append(pair_table(pass_rows))
+story += [Pfa("چه چیزهایی امتیاز کم می‌کند؟ جواب کلی بدون پرونده؛ تعداد کمتر از خواسته‌شده؛ فهرست خشک برای Erläutern؛ نتیجه حقوقی بدون شرط‌ها؛ خشونت و تهدید؛ فراموش‌کردن حفاظت از خود، کمک و ثبت؛ قانون اشتباه مثل §127 StGB؛ در کانسپت نبودن یکی از سه دسته اقدام یا نبودن حساب هزینه و توصیه.", "fa-b"),
+          Pfa("اولویت مطالعه بر اساس تکرار سال‌ها: اول ارتباط و صحبت‌کردن، نظریه و مدل‌ها، تنش‌زدایی و انگلیسی در رفتار؛ در حقوق سرقت و مالکیت، دفاع مشروع، آسیب بدنی، اخاذی و حق صاحب‌خانه؛ در کانسپت ساختار ثابت و حساب هزینه؛ در WiSo قرارداد کار، دستمزد، بیمه اجتماعی و حفاظت کار. این اولویت از نمونه‌های واقعی است، پیش‌بینی قطعی نیست.", "fa-b"),
+          Pfa("برنامه مطالعه ساده: هر روز یک ماژول جدا، سه سؤال از همان ماژول با نوشتن خودت، پنج فلش‌کارت. هفته‌ای یک بار یک پرونده کامل با زمان واقعی: رفتار 30 دقیقه، حقوق 45 دقیقه. سؤال اشتباه را همان هفته تکرار کن. شب امتحان فقط جمله‌های آماده و فصل نکته‌های قبولی را بخوان.", "fa-b"),
+          Pfa("بررسی نهایی هر جواب: تعداد نکته‌ها درست است؟ کلمه دستوری رعایت شده؟ اسم خطر و شخص پرونده آمده؟ حفاظت از خود و کمک و ثبت هست؟ در حقوق قانون و شرط و نتیجه هست؟ جمله‌ها کوتاه‌اند؟ اگر همه بله است، جواب آماده است.", "fa-b")]
+
 story += [PageBreak(), pair_table([("Antwortmethode für die schriftliche Prüfung", "روش جواب‌دادن در امتحان کتبی")]),
           Pfa(METHOD["introFa"]), Pfa(METHOD["sampleFa"]),
           pair_table([("Punkte", "امتیاز"), ("Operator", "کلمه دستوری"), ("Anzahl der Punkte", "تعداد نکته‌ها"),
@@ -203,12 +250,23 @@ for i, example in enumerate(METHOD["examples"], 1):
 story += [pair_table([("Fehler, die Punkte kosten", "دام‌هایی که امتیاز کم می‌کنند")]),
           pair_table([(trap["de"], trap["fa"]) for trap in METHOD["traps"]])]
 
+if METHOD.get("readySentences"):
+    story += [PageBreak(), pair_table([("Wichtige fertige Sätze für die Prüfung", "جمله‌های آماده و مهم امتحان — آلمانی، زیر هر جمله فارسی")]),
+              Pfa("این جمله‌ها را حفظ کن و با اسم خطر و شخص پرونده عوض کن؛ عیناً برای همه سؤال‌ها کپی نکن.")]
+    for i in range(0, len(METHOD["readySentences"]), 10):
+        story += [pair_table([tuple(row) for row in METHOD["readySentences"][i:i+10]]), Spacer(1, 4*mm)]
+
 story += [PageBreak(), pair_table([("Wichtige und wiederkehrende Themen der Jahre", "موضوع‌های مهم و پرتکرار در سال‌ها")]),
           Pfa(TOPICS["basisFa"]),
           Pfa("دقیقاً 40 داستان و سؤال مشابه متفاوت در برنامه هست: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری.")]
 if TOPICS.get("catalogue"):
     cat = TOPICS["catalogue"]
     story += [pair_table([(cat["titleDe"], cat["titleFa"])]), Pfa(cat["sourceFa"])]
+    if cat.get("validityFa"):
+        story.append(Pfa(cat["validityFa"], "fa-b"))
+    if cat.get("updates"):
+        story += [Pfa("قانون و فناوری به‌روز — این‌ها را با نسخه امروز یاد بگیر:", "fa-b"),
+                  pair_table([tuple(row) for row in cat["updates"]]), Spacer(1, 4*mm)]
     for module in cat["modules"]:
         story += [pair_table([(module["titleDe"], module["titleFa"]),
                               (module["formDe"], module["formFa"]),
@@ -238,6 +296,10 @@ for module in EXAM["modules"]:
     ]), Pfa("هدف این ماژول: " + module["goalFa"], "fa-b"), Pfa("منبع سؤال‌ها: " + module["sourceFa"]),
         Pfa(f"در این ماژول {len(module_tasks)} سؤال و {module_points} امتیاز تمرینی هست. فقط همین ماژول را بخوان و با ماژول دیگر قاطی نکن."),
         Pfa("ساختار جواب همین ماژول:", "fa-b"), pair_table([tuple(row) for row in module["structure"]])]
+    if module.get("calc"):
+        calc = module["calc"]
+        story += [pair_table([(calc["titleDe"], calc["titleFa"])]), Pfa(calc["introFa"]),
+                  pair_table([tuple(row) for row in calc["pairs"]]), Spacer(1, 4*mm)]
     if module.get("caseIds"):
         for case_id in module["caseIds"]:
             c = case_by_id[case_id]
@@ -260,7 +322,7 @@ for i, q in enumerate(SIM["mcq"], 1):
 story += [PageBreak(), pair_table([("Übung B: Flashcards – Wörter", "تمرین کمکی B: فلش‌کارت کلمات — ترجمه فارسی همیشه کنار جمله آلمانی است")])]
 rows = [[Pde("Deutsch", "de-b"), Pfa("فارسی", "fa-b")]]
 for t in TERMS:
-    rows.append([Pde(t["term"] + "\n" + t["defDe"] + "\n" + t["sentenceDe"]), Pfa(t["fa"] + " — " + t["defFa"] + " — " + t["sentenceFa"], width=230)])
+    rows.append([Pde(t["term"] + "\n" + t["defDe"] + "\n" + t["sentenceDe"]), Pfa(t["fa"] + " — " + t["defFa"] + " — " + t["sentenceFa"], width=225)])
 table = Table(rows, colWidths=[doc.width*0.52, doc.width*0.48], repeatRows=1)
 table.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,0), GREY), ("GRID", (0,0), (-1,-1), 0.4, HexColor("#CCCCCC")),
                            ("VALIGN", (0,0), (-1,-1), "TOP"), ("LEFTPADDING", (0,0), (-1,-1), 6), ("RIGHTPADDING", (0,0), (-1,-1), 6),

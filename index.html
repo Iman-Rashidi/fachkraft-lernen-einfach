@@ -20,7 +20,7 @@ input{width:100%;padding:12px;font-size:17px;border-radius:10px}.row{display:fle
 .method li{margin:8px 0;line-height:1.9}
 .pair{display:grid;grid-template-columns:1fr;gap:3px;margin:10px 0;padding:10px 12px;background:#202020;border:1px solid #3a3a3a;border-inline-start:4px solid #c9a227;border-radius:10px}
 .pair p{margin:0}.pair .tag{font-size:11px;opacity:.75;letter-spacing:.04em}
-@media(min-width:640px){.pair{grid-template-columns:1fr 1fr;gap:16px}}
+/* Persian directly underneath every German sentence, also on wide screens */
 .teach{background:#241f10;border:1px solid #c9a227;border-radius:12px;padding:12px 14px;margin:10px 0}
 .termrow{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #333}.termrow .de{font-size:16px}
 details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;color:#ffe9a8;padding:8px 2px}
@@ -32,7 +32,7 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.taskgrid button{text-align:left;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 8</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 9</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
@@ -90,7 +90,7 @@ ${pair('Ich schreibe zuerst selbst und prüfe danach die Musterantwort.','اول
 <div class="examgrid">${EXAM.modules.map(m=>{const x=c.exam[m.id]||{done:0,total:0};return `<div class="examcard">${pair(m.number+'. '+m.titleDe,m.number+'. '+m.titleFa,true)}<p class="fa">${esc(m.partFa)} · ${m.minutes} دقیقه · ${m.weight}% نمره<br>${esc(m.sourceFa)}<br>نمونه‌سؤال و جواب: ${x.done}/${x.total}</p><button onclick="show('exam-${m.id}')">${m.icon} باز کردن ماژول ${m.number}: ${esc(m.shortFa)}</button></div>`}).join('')}</div>
 <div class="teach"><p class="fa"><b>دقیقاً 40 داستان و سؤال مشابه متفاوت</b> با جواب نوشته‌شده: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری. این‌ها تمرینی‌اند، نه سؤال رسمی IHK.</p>
 <div class="row"><button onclick="show('writing')">✍️ 16 داستان نوشتاری</button><button onclick="show('exam-konzept')">3 کانسپت: 8</button><button onclick="show('exam-wiso')">4 WiSo: 8</button><button onclick="show('exam-kunde')">5 گفت‌وگوی مشتری: 8</button></div></div>
-<div class="teach"><p class="fa"><b>موضوع‌های پرتکرار سال‌ها:</b> با Sommer 2026 حالا 14 پرونده، 75 سؤال و 692 امتیاز تمرینی دیده‌شده داریم. ارتباط و صحبت‌کردن، نظریه و مدل‌ها، تنش‌زدایی و انگلیسی در هر چهار دوره رفتار آمده‌اند. در حقوق، سرقت/مالکیت، اخاذی/سرقت خشن و دلایل موجه در Sommer 2025، Winter 2025/26 و Sommer 2026 تکرار شده‌اند. فقط یک ناقص صادقانه مشخص است: رفتار Sommer 2026 پرونده 2 سؤال 5 (8 امتیاز) در عکس‌ها نیست؛ حقوق Sommer 2026 کامل است.</p>
+<div class="teach"><p class="fa"><b>موضوع‌های پرتکرار سال‌ها:</b> حالا 22 پرونده واقعی، 118 سؤال و 1093 امتیاز تمرینی از Winter 2023/24 تا Sommer 2026 داریم، به‌علاوه WiSo و Konzept Sommer 2026 از پاسخ‌نامه. ارتباط و صحبت‌کردن، نظریه و مدل‌ها، تنش‌زدایی و انگلیسی در رفتار هر سال تکرار شده‌اند. در حقوق، سرقت/مالکیت، دفاع مشروع و آسیب بدنی پرتکرارند. تحلیل کامل با تعداد سؤال و امتیاز هر موضوع در بخش روش جواب است؛ پیش‌بینی قطعی نیست.</p>
 <div class="row"><button onclick="show('method')">📊 تحلیل موضوع‌های پرتکرار</button></div></div>
 <div class="teach"><p class="fa"><b>روش جواب در همه ماژول‌ها:</b> امتیاز و کلمه دستوری را ببین، نکته‌ها را بشمار، هر نکته را در یک جمله کوتاه و مربوط به پرونده بنویس.</p>
 ${pair('Ich teile die Punkte durch die geforderte Anzahl.','امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم.')}
@@ -108,14 +108,14 @@ else{list=`<div class="card"><p class="fa"><b>نمونه‌سؤال‌های ا�
 box.innerHTML=`<div class="card"><p class="fa"><b>${m.icon} ماژول ${m.number} امتحان — جدا از ماژول‌های دیگر</b></p>${pair(m.titleDe,m.titleFa,true)}
 <div class="facts"><div class="fa"><b>بخش امتحان:</b> ${esc(m.partFa)}</div><div class="fa"><b>زمان:</b> ${m.minutes} دقیقه</div><div class="fa"><b>وزن در نمره:</b> ${m.weight}%</div><div class="fa"><b>پیشرفت:</b> ${done}/${tasks.length} سؤال</div></div>
 ${pair(m.formDe,m.formFa)}<p class="fa"><b>هدف این ماژول:</b> ${esc(m.goalFa)}</p><p class="fa"><b>منبع سؤال‌ها:</b> ${esc(m.sourceFa)} در این ماژول ${tasks.length} سؤال و ${points} امتیاز تمرینی هست.</p>
-<details open><summary>ساختار جواب همین ماژول</summary>${pairRows(m.structure)}</details>
+<details open><summary>ساختار جواب همین ماژول</summary>${pairRows(m.structure)}</details>${m.calc?`<details open><summary>🧮 ${esc(m.calc.titleFa)}</summary>${pair(m.calc.titleDe,m.calc.titleFa,true)}<p class="fa">${esc(m.calc.introFa)}</p>${pairRows(m.calc.pairs)}</details>`:''}
 <p class="fa">فقط سؤال‌های همین ماژول این‌جا هستند. یک سؤال را باز کن، اول خودت بنویس، بعد جواب ساده و حرفه‌ای را جمله‌به‌جمله با ترجمه فارسی بخوان.</p></div>${list}`})}
 function findExamTask(moduleId,taskId){const m=examModule(moduleId);if(!m)return null;if(m.caseIds){for(const cs of moduleCases(m)){const t=cs.tasks.find(x=>x.id===taskId);if(t)return{module:m,caseData:cs,task:t}}}else{const t=(m.tasks||[]).find(x=>x.id===taskId);if(t)return{module:m,task:t}}return null}
 function openExamTask(moduleId,taskId){const found=findExamTask(moduleId,taskId);if(!found)return;curExam=found.task;curExamModule=moduleId;cur=null;curWrite=null;EXAM.modules.forEach(m=>{if(m.id!==moduleId)document.getElementById('examTask-'+m.id).innerHTML=''});writeBox.innerHTML='';
 const rec=moduleId==='verhalten'||moduleId==='recht'?S.done[taskId]:(S.exam[moduleId]||{})[taskId];
 const title=found.caseData?lat(found.caseData.titleFa)+' · سؤال '+found.task.label:found.module.shortFa+' · '+found.task.label;
 document.getElementById('examTask-'+moduleId).innerHTML=taskHtml(found.task,title,rec,'exam-'+moduleId);document.getElementById('tb-exam-'+moduleId).scrollIntoView({behavior:'smooth'})}
-function renderTopics(){if(!TOPICS.topics.length)return'';const cat=TOPICS.catalogue?`<details open><summary>🗂️ ${esc(TOPICS.catalogue.titleFa)}</summary>${pair(TOPICS.catalogue.titleDe,TOPICS.catalogue.titleFa,true)}<p class="fa">${esc(TOPICS.catalogue.sourceFa)}</p>${TOPICS.catalogue.modules.map(m=>`<details><summary>${esc(m.titleFa)} · ${m.minutes} دقیقه</summary>${pair(m.titleDe,m.titleFa,true)}${pair(m.formDe,m.formFa)}${m.areas.map(a=>pair(a[0],a[1])).join('')}</details>`).join('')}</details>`:'';return `<div class="card"><p class="fa"><b>📊 موضوع‌های مهم و پرتکرار در سال‌ها</b></p><p class="fa">${esc(TOPICS.basisFa)}</p>${cat}
+function renderTopics(){if(!TOPICS.topics.length)return'';const cat=TOPICS.catalogue?`<details open><summary>🗂️ ${esc(TOPICS.catalogue.titleFa)}</summary>${pair(TOPICS.catalogue.titleDe,TOPICS.catalogue.titleFa,true)}<p class="fa">${esc(TOPICS.catalogue.sourceFa)}</p>${TOPICS.catalogue.validityFa?`<p class="fa"><b>${esc(TOPICS.catalogue.validityFa)}</b></p>`:''}${TOPICS.catalogue.updates?`<details open><summary>قانون و فناوری به‌روز</summary>${pairRows(TOPICS.catalogue.updates)}</details>`:''}${TOPICS.catalogue.modules.map(m=>`<details><summary>${esc(m.titleFa)} · ${m.minutes} دقیقه</summary>${pair(m.titleDe,m.titleFa,true)}${pair(m.formDe,m.formFa)}${m.areas.map(a=>pair(a[0],a[1])).join('')}</details>`).join('')}</details>`:'';return `<div class="card"><p class="fa"><b>📊 موضوع‌های مهم و پرتکرار در سال‌ها</b></p><p class="fa">${esc(TOPICS.basisFa)}</p>${cat}
 ${TOPICS.topics.map((t,i)=>`<details ${i<4?'open':''}><summary>${i+1}. ${esc(t.titleFa)} · ${esc(t.priorityFa)} · ${t.tasks} سؤال · ${t.points} امتیاز تمرینی</summary>${pair(t.titleDe,t.titleFa,true)}<p class="fa"><b>سال‌ها:</b> ${esc(t.years.join(' · '))}<br><b>ماژول:</b> ${esc(t.modules.join(' · '))}<br><b>چطور تمرین کنم؟</b> ${esc(t.adviceFa)}</p><div class="row"><button onclick="practiceExample('${t.taskIds[0]}')">✍️ تمرین یک سؤال این موضوع</button></div></details>`).join('')}</div>`}
 function renderMethod(){if(!METHOD.steps.length)return;const c=counts();
 methodBox.innerHTML=`<div class="card"><p class="fa"><b>🧭 روش جواب‌دادن در امتحان کتبی</b></p>${pair(METHOD.titleDe,METHOD.titleFa,true)}<p class="fa">${esc(METHOD.introFa)}</p><p class="fa">${esc(METHOD.sampleFa)}</p>
@@ -143,7 +143,8 @@ ${pair(cs.title,lat(cs.titleFa),true)}${pair(cs.exam,(FA.examFa||{})[cs.id]||'')
 <p class="fa"><b>دام امتحانی:</b></p>${pairs(t.trap,t.trapFa)}
 <p class="fa"><b>بررسی نهایی:</b></p><ul class="checklist fa">${e.checkFa.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 <div class="row"><button onclick="practiceExample('${t.id}')">✍️ همین سؤال را تمرین کن</button><button onclick="markMethodExample('${e.id}')">${S.method.examples[e.id]?'✅ مثال را یاد گرفتم':'✔ مثال را یاد گرفتم'}</button></div></details>`}).join('')}</div>
-<div class="card"><p class="fa"><b>دام‌هایی که امتیاز کم می‌کنند</b></p>${METHOD.traps.map(t=>pair(t.de,t.fa)).join('')}</div>`}
+<div class="card"><p class="fa"><b>دام‌هایی که امتیاز کم می‌کنند</b></p>${METHOD.traps.map(t=>pair(t.de,t.fa)).join('')}</div>
+${METHOD.readySentences?`<div class="card"><p class="fa"><b>⭐ جمله‌های آماده و مهم امتحان</b></p><p class="fa">هر جمله آلمانی با ترجمه فارسی دقیقاً زیر آن است. حفظ کن و با خطر و شخص پرونده عوض کن؛ عیناً کپی نکن.</p>${pairRows(METHOD.readySentences)}</div>`:''}`}
 function markMethodStep(id){S.method.steps[id]=true;save();renderMethod();renderHome()}
 function markMethodExample(id){S.method.examples[id]=true;save();renderMethod();renderHome()}
 const pairRows=rows=>(rows||[]).map(r=>pair(r[0],r[1])).join('');

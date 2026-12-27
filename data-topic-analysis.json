@@ -1,8 +1,10 @@
 {
- "version": 8,
- "basisFa": "تحلیل از 14 پرونده و 75 سؤال نمونه واقعی فرستاده‌شده در Sommer 2024، Sommer 2025، Winter 2025/26 و Sommer 2026 (692 امتیاز تمرینی دیده‌شده). فقط رفتار Sommer 2026 پرونده 2 سؤال 5 با 8 امتیاز در عکس‌ها نیست؛ حقوق Sommer 2026 کامل است. امتیاز موضوع‌ها هم‌پوشانی دارد، چون یک سؤال می‌تواند چند موضوع داشته باشد؛ پس جمع امتیاز موضوع‌ها از 692 بیشتر می‌شود و پیش‌بینی قطعی امتحان نیست.",
+ "version": 9,
+ "basisFa": "تحلیل از 22 پرونده و 118 سؤال نمونه واقعی فرستاده‌شده در Winter 2023/24، Sommer 2024، Winter 2024/25، Sommer 2025، Winter 2025/26 و Sommer 2026 (1093 امتیاز تمرینی دیده‌شده)، به‌علاوه 25 سؤال WiSo و 2 Konzept Sommer 2026 از پاسخ‌نامه نمونه کارشناس. فقط سؤال 2 مرکز خرید Winter 2024/25 با 7 امتیاز و صفحه‌های 28 تا 31 Konzept 2 نیست؛ سؤال 5 بیمه Sommer 2026 از پاسخ‌نامه بازسازی شده است. امتیاز موضوع‌ها هم‌پوشانی دارد، چون یک سؤال می‌تواند چند موضوع داشته باشد؛ پس جمع امتیاز موضوع‌ها از 1093 بیشتر می‌شود و این تحلیل پیش‌بینی قطعی امتحان نیست، فقط اولویت مطالعه است.",
  "years": [
+  "Winter 2023/24",
   "Sommer 2024",
+  "Winter 2024/25",
   "Sommer 2025",
   "Winter 2025/26",
   "Sommer 2026"
@@ -14,10 +16,12 @@
    "titleFa": "ارتباط و صحبت‌کردن",
    "priorityDe": "sehr hoch",
    "priorityFa": "خیلی مهم",
-   "tasks": 16,
-   "points": 146,
+   "tasks": 24,
+   "points": 241,
    "years": [
+    "Winter 2023/24",
     "Sommer 2024",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -41,9 +45,60 @@
     "s26sb2",
     "s26sb5",
     "s26vs1",
-    "s26vs2"
+    "s26vs2",
+    "w2324vs2",
+    "w2324vs3",
+    "w2324vs4",
+    "w2324vu2",
+    "w2425vc2",
+    "w2425vc4",
+    "w2425vs4",
+    "s26vs5"
    ],
    "adviceFa": "در هر چهار دوره رفتار آمده است؛ صحبت آرام، روشن، محترمانه و متناسب با پرونده امتیاز اصلی است. در Sommer 2026 هم تنش‌زدایی در قطار، صحبت انگلیسی، حل بدون درگیری در پذیرش و مدل چهار طرف پیام آمده است."
+  },
+  {
+   "id": "strafbarkeit",
+   "titleDe": "Strafbarkeit allgemein prüfen",
+   "titleFa": "بررسی کلی مسئولیت کیفری",
+   "priorityDe": "mittel",
+   "priorityFa": "متوسط",
+   "tasks": 22,
+   "points": 188,
+   "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
+    "Winter 2025/26",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "wp1",
+    "wp4",
+    "wp5",
+    "s26rb1",
+    "s26rb4",
+    "s26rb6",
+    "s26bh1",
+    "s26bh2",
+    "s26bh3",
+    "w2324ra1",
+    "w2324ra3",
+    "w2324ra4",
+    "w2324re1",
+    "w2324re2",
+    "w2324re3",
+    "w2425rz1",
+    "w2425rz2",
+    "w2425rz4",
+    "w2425rk1",
+    "w2425rk4",
+    "w2425rk5",
+    "w2425rk6"
+   ],
+   "adviceFa": "عناصر جرم، غیرقانونی‌بودن، مسئولیت و نتیجه را همیشه به ترتیب بنویس؛ در Sommer 2026 سرقت از کانتینر، حبس‌کردن همکار (§239) و پلیس جعلی (§132) آمده‌اند."
   },
   {
    "id": "theorie",
@@ -51,10 +106,12 @@
    "titleFa": "نظریه و مدل‌ها",
    "priorityDe": "sehr hoch",
    "priorityFa": "خیلی مهم",
-   "tasks": 11,
-   "points": 109,
+   "tasks": 16,
+   "points": 169,
    "years": [
+    "Winter 2023/24",
     "Sommer 2024",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -73,7 +130,12 @@
     "sf1",
     "s26sb3",
     "s26vs2",
-    "s26vs3"
+    "s26vs3",
+    "w2324vs4",
+    "w2324vu3",
+    "w2425vc3",
+    "w2425vc4",
+    "w2425vs5"
    ],
    "adviceFa": "Frustration/Aggression، Vier-Seiten-Modell، Johari، Distanzzonen، اثر لباس فرم و Panik/Paniksturm/Panikstarre را با مثال پرونده توضیح بده."
   },
@@ -83,10 +145,12 @@
    "titleFa": "تنش‌زدایی",
    "priorityDe": "sehr hoch",
    "priorityFa": "خیلی مهم",
-   "tasks": 7,
-   "points": 78,
+   "tasks": 11,
+   "points": 126,
    "years": [
+    "Winter 2023/24",
     "Sommer 2024",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -101,118 +165,13 @@
     "sf2",
     "sf2b",
     "s26sb2",
-    "s26vs1"
+    "s26vs1",
+    "w2324vs3",
+    "w2324vu2",
+    "w2425vc1",
+    "w2425vc2"
    ],
    "adviceFa": "کلامی و غیرکلامی جدا تمرین کن؛ فاصله، صدای آرام، گوش‌دادن و جایگزین مجاز."
-  },
-  {
-   "id": "englisch",
-   "titleDe": "Englisch formulieren und übersetzen",
-   "titleFa": "انگلیسی نوشتن و ترجمه",
-   "priorityDe": "sehr hoch",
-   "priorityFa": "خیلی مهم",
-   "tasks": 7,
-   "points": 57,
-   "years": [
-    "Sommer 2024",
-    "Sommer 2025",
-    "Winter 2025/26",
-    "Sommer 2026"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24s1",
-    "s24s2",
-    "cd1",
-    "cd4",
-    "sf3a",
-    "sf3b",
-    "s26sb5"
-   ],
-   "adviceFa": "در هر چهار دوره رفتار آمده است؛ جمله‌های کوتاه خدماتی و ترجمه معنی، نه کلمه‌به‌کلمه. در Sommer 2026 صحبت مستقیم انگلیسی با جوان‌های مست در قطار خواسته شده است."
-  },
-  {
-   "id": "diebstahl_eigentum",
-   "titleDe": "Diebstahl, Eigentum und Besitz",
-   "titleFa": "سرقت، مالکیت و تصرف",
-   "priorityDe": "sehr hoch",
-   "priorityFa": "خیلی مهم",
-   "tasks": 8,
-   "points": 73,
-   "years": [
-    "Sommer 2025",
-    "Winter 2025/26",
-    "Sommer 2026"
-   ],
-   "modules": [
-    "recht"
-   ],
-   "taskIds": [
-    "h2",
-    "wp1",
-    "wp2",
-    "wp3",
-    "rp2",
-    "rp5",
-    "s26rb1",
-    "s26rb2"
-   ],
-   "adviceFa": "عناصر جرم، مال غیر، قصد تصاحب، دفاع از مال و حقوق مدنی را جدا بررسی کن."
-  },
-  {
-   "id": "eigensicherung",
-   "titleDe": "Eigenschutz, Abstand und Position",
-   "titleFa": "حفاظت از خود، فاصله و محل ایستادن",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 6,
-   "points": 57,
-   "years": [
-    "Sommer 2024",
-    "Sommer 2025",
-    "Sommer 2026"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24k1a",
-    "sw1a",
-    "sw3a",
-    "sw3",
-    "sf2b",
-    "s26sb1"
-   ],
-   "adviceFa": "قبل از اقدام، فاصله، پوشش، راه فرار، همکار و ارتباط را بنویس."
-  },
-  {
-   "id": "panik",
-   "titleDe": "Panik und Menschenmenge",
-   "titleFa": "وحشت و جمعیت",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 7,
-   "points": 60,
-   "years": [
-    "Sommer 2024",
-    "Winter 2025/26",
-    "Sommer 2026"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24k2a",
-    "s24k2b",
-    "s24k2c",
-    "s24k3",
-    "wk3",
-    "wk4",
-    "s26vs3"
-   ],
-   "adviceFa": "تعریف‌ها، علت‌ها، اطلاع‌رسانی آرام، خروجی‌ها و آماده‌سازی تیم را بلد باش."
   },
   {
    "id": "hausrecht",
@@ -220,9 +179,10 @@
    "titleFa": "حق مدیریت محل و مقررات ورود",
    "priorityDe": "hoch",
    "priorityFa": "مهم",
-   "tasks": 7,
-   "points": 60,
+   "tasks": 10,
+   "points": 98,
    "years": [
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -238,86 +198,55 @@
     "rb2",
     "rb3",
     "s26vs2",
-    "s26bh1"
+    "s26bh1",
+    "w2425vc1",
+    "w2425vc2",
+    "w2425rz5"
    ],
    "adviceFa": "مرز محل، دستور صاحب محل، راه جایگزین و احترام به حقوق عمومی را جدا کن."
   },
   {
-   "id": "team",
-   "titleDe": "Teamarbeit und Vorbereitung",
-   "titleFa": "کار تیمی و آماده‌سازی",
+   "id": "eigensicherung",
+   "titleDe": "Eigenschutz, Abstand und Position",
+   "titleFa": "حفاظت از خود، فاصله و محل ایستادن",
    "priorityDe": "hoch",
    "priorityFa": "مهم",
-   "tasks": 4,
-   "points": 43,
+   "tasks": 9,
+   "points": 97,
    "years": [
+    "Winter 2023/24",
     "Sommer 2024",
-    "Sommer 2025"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24k2c",
-    "s24k3",
-    "sw3a",
-    "sw3"
-   ],
-   "adviceFa": "نقش هر همکار، ارتباط، پشتیبانی و تمرین قبل از حادثه را مشخص کن."
-  },
-  {
-   "id": "motive",
-   "titleDe": "Motive und Gründe für Verhalten",
-   "titleFa": "انگیزه و دلیل رفتار",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 3,
-   "points": 35,
-   "years": [
-    "Sommer 2024",
-    "Winter 2025/26"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24k1b",
-    "s24s4",
-    "cd2"
-   ],
-   "adviceFa": "چند دلیل متفاوت بنویس و هر دلیل را کوتاه توضیح بده؛ فقط یک حدس کافی نیست."
-  },
-  {
-   "id": "bgb",
-   "titleDe": "BGB: Besitz, Eigentum und Selbsthilfe",
-   "titleFa": "قانون مدنی: تصرف، مالکیت و دفاع از حق",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 3,
-   "points": 32,
-   "years": [
+    "Winter 2024/25",
     "Sommer 2025",
-    "Winter 2025/26"
+    "Sommer 2026"
    ],
    "modules": [
-    "recht"
+    "verhalten"
    ],
    "taskIds": [
-    "wp2",
-    "wp3",
-    "rb3"
+    "s24k1a",
+    "sw1a",
+    "sw3a",
+    "sw3",
+    "sf2b",
+    "s26sb1",
+    "w2324vu1",
+    "w2324vs2",
+    "w2425vc1"
    ],
-   "adviceFa": "حق صاحب محل/مالک، دفاع از تصرف و حد اقدام خصوصی را بنویس."
+   "adviceFa": "قبل از اقدام، فاصله، پوشش، راه فرار، همکار و ارتباط را بنویس."
   },
   {
-   "id": "erpressung_raub",
-   "titleDe": "Erpressung und Raub",
-   "titleFa": "اخاذی و سرقت با خشونت/تهدید",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 4,
-   "points": 39,
+   "id": "diebstahl_eigentum",
+   "titleDe": "Diebstahl, Eigentum und Besitz",
+   "titleFa": "سرقت، مالکیت و تصرف",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 10,
+   "points": 95,
    "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -327,11 +256,78 @@
    ],
    "taskIds": [
     "h2",
-    "rb1",
-    "rp6",
-    "s26rb2"
+    "wp1",
+    "wp2",
+    "wp3",
+    "rp2",
+    "rp5",
+    "s26rb1",
+    "s26rb2",
+    "w2324ra3",
+    "w2425rk4"
    ],
-   "adviceFa": "تهدید، اجبار، مال و تفاوت اخاذی با سرقت خشن و سرقت همراه خشونت برای نگه‌داشتن مال دزدی (§252) را جدا کن."
+   "adviceFa": "عناصر جرم، مال غیر، قصد تصاحب، دفاع از مال و حقوق مدنی را جدا بررسی کن."
+  },
+  {
+   "id": "team",
+   "titleDe": "Teamarbeit und Vorbereitung",
+   "titleFa": "کار تیمی و آماده‌سازی",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 8,
+   "points": 87,
+   "years": [
+    "Winter 2023/24",
+    "Sommer 2024",
+    "Winter 2024/25",
+    "Sommer 2025"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k2c",
+    "s24k3",
+    "sw3a",
+    "sw3",
+    "w2324vs1",
+    "w2425vs3",
+    "w2425vs4",
+    "w2425vs5"
+   ],
+   "adviceFa": "نقش هر همکار، ارتباط، پشتیبانی و تمرین قبل از حادثه را مشخص کن."
+  },
+  {
+   "id": "englisch",
+   "titleDe": "Englisch formulieren und übersetzen",
+   "titleFa": "انگلیسی نوشتن و ترجمه",
+   "priorityDe": "sehr hoch",
+   "priorityFa": "خیلی مهم",
+   "tasks": 9,
+   "points": 75,
+   "years": [
+    "Winter 2023/24",
+    "Sommer 2024",
+    "Winter 2024/25",
+    "Sommer 2025",
+    "Winter 2025/26",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24s1",
+    "s24s2",
+    "cd1",
+    "cd4",
+    "sf3a",
+    "sf3b",
+    "s26sb5",
+    "w2324vu5",
+    "w2425vs1"
+   ],
+   "adviceFa": "در هر چهار دوره رفتار آمده است؛ جمله‌های کوتاه خدماتی و ترجمه معنی، نه کلمه‌به‌کلمه. در Sommer 2026 صحبت مستقیم انگلیسی با جوان‌های مست در قطار خواسته شده است."
   },
   {
    "id": "rechtfertigung",
@@ -339,9 +335,11 @@
    "titleFa": "دفاع مشروع، کمک به دیگری و اضطرار",
    "priorityDe": "hoch",
    "priorityFa": "مهم",
-   "tasks": 6,
-   "points": 54,
+   "tasks": 9,
+   "points": 75,
    "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -355,33 +353,12 @@
     "rp4",
     "s26rb3",
     "s26rb5",
-    "s26bh5"
+    "s26bh5",
+    "w2324re5",
+    "w2425rz3",
+    "w2425rk3"
    ],
    "adviceFa": "حمله/خطر فعلی، ضرورت، تناسب و پایان خطر را شرط‌به‌شرط بررسی کن؛ بازداشت موقت §127 StPO، اضطرار موجه §34 StGB و دفاع مشروع §32 StGB با باتوم در Sommer 2026 آمده‌اند."
-  },
-  {
-   "id": "alkohol_drogen",
-   "titleDe": "Alkohol und Drogen",
-   "titleFa": "الکل و مواد",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 4,
-   "points": 44,
-   "years": [
-    "Sommer 2024",
-    "Winter 2025/26",
-    "Sommer 2026"
-   ],
-   "modules": [
-    "verhalten"
-   ],
-   "taskIds": [
-    "s24s5",
-    "wk2",
-    "s26sb4",
-    "s26bh4"
-   ],
-   "adviceFa": "آرام، بدون لمس و تحقیر؛ خطر پزشکی، همکار، اورژانس و پلیس را بررسی کن."
   },
   {
    "id": "koerperverletzung",
@@ -389,9 +366,11 @@
    "titleFa": "آسیب بدنی",
    "priorityDe": "hoch",
    "priorityFa": "مهم",
-   "tasks": 5,
-   "points": 49,
+   "tasks": 7,
+   "points": 71,
    "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
     "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
@@ -404,19 +383,133 @@
     "rb5",
     "s26rb2",
     "s26bh4",
-    "s26bh5"
+    "s26bh5",
+    "w2324re4",
+    "w2425rk2"
    ],
    "adviceFa": "نوع آسیب، وسیله خطرناک، عمد و نتیجه را دقیق از پرونده بگیر؛ بریدگی صورت با جای زخم ماندگار (§224 و §226) و ضربه موجه با باتوم در Sommer 2026 آمده‌اند."
   },
   {
-   "id": "strafbarkeit",
-   "titleDe": "Strafbarkeit allgemein prüfen",
-   "titleFa": "بررسی کلی مسئولیت کیفری",
-   "priorityDe": "mittel",
-   "priorityFa": "متوسط",
-   "tasks": 9,
-   "points": 77,
+   "id": "alkohol_drogen",
+   "titleDe": "Alkohol und Drogen",
+   "titleFa": "الکل و مواد",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 6,
+   "points": 68,
    "years": [
+    "Winter 2023/24",
+    "Sommer 2024",
+    "Winter 2024/25",
+    "Winter 2025/26",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24s5",
+    "wk2",
+    "s26sb4",
+    "s26bh4",
+    "w2324vu4",
+    "w2425vc1"
+   ],
+   "adviceFa": "آرام، بدون لمس و تحقیر؛ خطر پزشکی، همکار، اورژانس و پلیس را بررسی کن."
+  },
+  {
+   "id": "panik",
+   "titleDe": "Panik und Menschenmenge",
+   "titleFa": "وحشت و جمعیت",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 8,
+   "points": 63,
+   "years": [
+    "Winter 2023/24",
+    "Sommer 2024",
+    "Winter 2025/26",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k2a",
+    "s24k2b",
+    "s24k2c",
+    "s24k3",
+    "wk3",
+    "wk4",
+    "s26vs3",
+    "w2324vs5"
+   ],
+   "adviceFa": "تعریف‌ها، علت‌ها، اطلاع‌رسانی آرام، خروجی‌ها و آماده‌سازی تیم را بلد باش."
+  },
+  {
+   "id": "bgb",
+   "titleDe": "BGB: Besitz, Eigentum und Selbsthilfe",
+   "titleFa": "قانون مدنی: تصرف، مالکیت و دفاع از حق",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 6,
+   "points": 62,
+   "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
+    "Sommer 2025",
+    "Winter 2025/26"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "wp2",
+    "wp3",
+    "rb3",
+    "w2324ra1",
+    "w2425rz5",
+    "w2425rz3"
+   ],
+   "adviceFa": "حق صاحب محل/مالک، دفاع از تصرف و حد اقدام خصوصی را بنویس."
+  },
+  {
+   "id": "motive",
+   "titleDe": "Motive und Gründe für Verhalten",
+   "titleFa": "انگیزه و دلیل رفتار",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 5,
+   "points": 55,
+   "years": [
+    "Sommer 2024",
+    "Winter 2024/25",
+    "Winter 2025/26",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "verhalten"
+   ],
+   "taskIds": [
+    "s24k1b",
+    "s24s4",
+    "cd2",
+    "w2425vc3",
+    "s26vs5"
+   ],
+   "adviceFa": "چند دلیل متفاوت بنویس و هر دلیل را کوتاه توضیح بده؛ فقط یک حدس کافی نیست."
+  },
+  {
+   "id": "erpressung_raub",
+   "titleDe": "Erpressung und Raub",
+   "titleFa": "اخاذی و سرقت با خشونت/تهدید",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 5,
+   "points": 47,
+   "years": [
+    "Winter 2023/24",
+    "Sommer 2025",
     "Winter 2025/26",
     "Sommer 2026"
    ],
@@ -424,17 +517,36 @@
     "recht"
    ],
    "taskIds": [
-    "wp1",
-    "wp4",
-    "wp5",
-    "s26rb1",
-    "s26rb4",
-    "s26rb6",
-    "s26bh1",
-    "s26bh2",
-    "s26bh3"
+    "h2",
+    "rb1",
+    "rp6",
+    "s26rb2",
+    "w2324re3"
    ],
-   "adviceFa": "عناصر جرم، غیرقانونی‌بودن، مسئولیت و نتیجه را همیشه به ترتیب بنویس؛ در Sommer 2026 سرقت از کانتینر، حبس‌کردن همکار (§239) و پلیس جعلی (§132) آمده‌اند."
+   "adviceFa": "تهدید، اجبار، مال و تفاوت اخاذی با سرقت خشن و سرقت همراه خشونت برای نگه‌داشتن مال دزدی (§252) را جدا کن."
+  },
+  {
+   "id": "sachbeschaedigung",
+   "titleDe": "Sachbeschädigung und Graffiti",
+   "titleFa": "تخریب مال و گرافیتی",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 4,
+   "points": 36,
+   "years": [
+    "Winter 2024/25",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "s26rb5",
+    "s26bh3",
+    "w2425rz1",
+    "w2425rk5"
+   ],
+   "adviceFa": "تخریب مال §303 را با دلیل موجه §34 و با وظیفه حفاظت و خطر کمک از راه ترک فعل جدا بررسی کن؛ گرافیتی روی دستگاه بلیط در Sommer 2026 آمده است."
   },
   {
    "id": "erste_hilfe",
@@ -442,9 +554,10 @@
    "titleFa": "کمک‌های اولیه",
    "priorityDe": "mittel",
    "priorityFa": "متوسط",
-   "tasks": 2,
-   "points": 22,
+   "tasks": 3,
+   "points": 34,
    "years": [
+    "Winter 2024/25",
     "Winter 2025/26",
     "Sommer 2026"
    ],
@@ -453,7 +566,8 @@
    ],
    "taskIds": [
     "wk5",
-    "s26vs4"
+    "s26vs4",
+    "w2425rz4"
    ],
    "adviceFa": "حفاظت از خود، 112، راه تنفس/احیا/AED و تحویل به اورژانس را به ترتیب بنویس؛ اقدام در محل تصادف پارکینگ زیرزمینی در Sommer 2026 آمده است."
   },
@@ -463,9 +577,11 @@
    "titleFa": "بازداشت موقت و جازدن به‌جای مأمور",
    "priorityDe": "hoch",
    "priorityFa": "مهم",
-   "tasks": 2,
-   "points": 12,
+   "tasks": 5,
+   "points": 34,
    "years": [
+    "Winter 2023/24",
+    "Winter 2024/25",
     "Sommer 2026"
    ],
    "modules": [
@@ -473,9 +589,54 @@
    ],
    "taskIds": [
     "s26rb3",
-    "s26rb6"
+    "s26rb6",
+    "w2324ra2",
+    "w2324re6",
+    "w2425rk6"
    ],
    "adviceFa": "شرط‌های §127 StPO برای نگه‌داشتن تا رسیدن پلیس و جرم §132 StGB برای پلیس جعلی که کارت شناسایی می‌خواهد را جدا بلد باش."
+  },
+  {
+   "id": "urkunden_erschleichen",
+   "titleDe": "Urkundenfälschung und Erschleichen von Leistungen",
+   "titleFa": "جعل سند و استفاده بدون پرداخت",
+   "priorityDe": "hoch",
+   "priorityFa": "مهم",
+   "tasks": 2,
+   "points": 24,
+   "years": [
+    "Winter 2024/25",
+    "Sommer 2026"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "s26bh2",
+    "w2425rz2"
+   ],
+   "adviceFa": "بلیط دست‌کاری‌شده: جعل/تغییر سند و استفاده از آن (§267) را از سوارشدن بدون بلیط معتبر (§265a) جدا کن."
+  },
+  {
+   "id": "gewerbe_bewachv",
+   "titleDe": "§ 34a GewO und Bewachungsverordnung",
+   "titleFa": "ماده 34a قانون کسب‌وکار و آیین‌نامه نگهبانی",
+   "priorityDe": "mittel",
+   "priorityFa": "مهم",
+   "tasks": 3,
+   "points": 20,
+   "years": [
+    "Winter 2023/24"
+   ],
+   "modules": [
+    "recht"
+   ],
+   "taskIds": [
+    "w2324ra5",
+    "w2324ra6",
+    "w2324re7"
+   ],
+   "adviceFa": "شرایط نیروی نگهبان، قابلیت اعتماد، آموزش و آزمون تخصصی و حدود وسیله دفاعی مثل اسپری را یاد بگیر؛ اسپری را خودسرانه به خدمت نبر."
   },
   {
    "id": "unfallstelle",
@@ -495,263 +656,515 @@
     "s26vs4"
    ],
    "adviceFa": "محل را ایمن کن، مجروح را بررسی کن، کمک خبر کن، شاهد و خسارت را ثبت کن و راه را دوباره امن باز کن."
-  },
-  {
-   "id": "urkunden_erschleichen",
-   "titleDe": "Urkundenfälschung und Erschleichen von Leistungen",
-   "titleFa": "جعل سند و استفاده بدون پرداخت",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 1,
-   "points": 14,
-   "years": [
-    "Sommer 2026"
-   ],
-   "modules": [
-    "recht"
-   ],
-   "taskIds": [
-    "s26bh2"
-   ],
-   "adviceFa": "بلیط دست‌کاری‌شده: جعل/تغییر سند و استفاده از آن (§267) را از سوارشدن بدون بلیط معتبر (§265a) جدا کن."
-  },
-  {
-   "id": "sachbeschaedigung",
-   "titleDe": "Sachbeschädigung und Graffiti",
-   "titleFa": "تخریب مال و گرافیتی",
-   "priorityDe": "hoch",
-   "priorityFa": "مهم",
-   "tasks": 2,
-   "points": 20,
-   "years": [
-    "Sommer 2026"
-   ],
-   "modules": [
-    "recht"
-   ],
-   "taskIds": [
-    "s26rb5",
-    "s26bh3"
-   ],
-   "adviceFa": "تخریب مال §303 را با دلیل موجه §34 و با وظیفه حفاظت و خطر کمک از راه ترک فعل جدا بررسی کن؛ گرافیتی روی دستگاه بلیط در Sommer 2026 آمده است."
   }
  ],
  "catalogue": {
   "titleDe": "Prüfungskatalog: Themenkarte der fünf Module",
   "titleFa": "کاتالوگ موضوع‌های امتحان: نقشه موضوعی پنج ماژول",
-  "sourceFa": "بر اساس عکس‌های کاتالوگ موضوع‌های ZPA Nord-West، چاپ اول 2009 و چاپ دوباره بدون تغییر محتوایی در نوامبر 2014، بر پایه آیین‌نامه آموزشی 21 مه 2008. متن کاتالوگ کپی نشده و فقط با زبان آموزشی ساده و فارسی بازنویسی شده است. کاتالوگ قدیمی است؛ قانون‌ها را با نسخه معتبر روز امتحان بررسی کن. زمان‌ها در کاتالوگ آمده‌اند، اما وزن درصدی ماژول‌ها در صفحه‌های فرستاده‌شده نیست و از ساختار شناخته‌شده امتحان در برنامه نگه داشته شده است. گفت‌وگوی مشتری در این کاتالوگ نیست. چند عکس تکراری یا نزدیک از یک صفحه‌اند و لبه بعضی صفحه‌ها بریده یا تار است؛ از بخش خوانا استفاده شده و چیزی ساخته نشده است.",
+  "sourceFa": "بر اساس عکس‌های کاتالوگ موضوع‌های ZPA Nord-West، چاپ اول 2009 و چاپ دوباره بدون تغییر محتوایی در نوامبر 2014، بر پایه آیین‌نامه آموزشی 21 مه 2008. متن کاتالوگ کپی نشده و فقط با زبان آموزشی ساده و فارسی بازنویسی شده است. کاتالوگ قدیمی است؛ قانون‌ها را با نسخه معتبر روز امتحان بررسی کن. زمان‌ها در کاتالوگ آمده‌اند، اما وزن درصدی ماژول‌ها در صفحه‌های فرستاده‌شده نیست و از ساختار شناخته‌شده امتحان در برنامه نگه داشته شده است. گفت‌وگوی مشتری در این کاتالوگ نیست. چند عکس تکراری یا نزدیک از یک صفحه‌اند و لبه بعضی صفحه‌ها بریده یا تار است؛ از بخش خوانا استفاده شده و چیزی ساخته نشده است. صفحه‌های WiSo و Konzept کاتالوگ هم اضافه شد؛ نقشه موضوعی حالا کامل‌تر است. عکس‌های ۲۱ تا ۲۵ چند برش تکراری از یک صفحه حقوقی‌اند و عکس‌های ۲۶ تا ۲۸ نیز همان صفحه بعدی را تکرار می‌کنند. در عکس ۱۹ پایین ستون چپ و در عکس ۲۱ بالای صفحه بریده و تار است؛ موضوع‌ها از برش‌های تکراری کامل‌تر خوانده شد. صفحه اول بخش اقتصاد و علوم اجتماعی در بازه عکس‌های ۱۱ تا ۴۷ نیست؛ عکس ۲۹ از بخش دوم شروع می‌شود، پس موضوع‌های کار و تعرفه از جدول کلی کاتالوگ گرفته شد. کاتالوگ برای گفت‌وگوی با مشتری مطلب جداگانه ندارد؛ این بخش بر پایه طرح نوشته‌شده و ارتباط مشتری‌محور ساخته شد. در چند عکس سایه و خمیدگی صفحه خواندن لبه‌ها را سخت می‌کند، اما عنوان‌ها و موضوع‌های اصلی خوانا هستند.",
+  "validityFa": "کاتالوگ سال ۲۰۰۹ هنوز مبنای آزمون است، چون آیین‌نامه آموزش سال ۲۰۰۸ و ساختار، زمان و وزن بخش‌های آزمون هنوز معتبرند؛ اما قانون‌ها را باید با نسخه معتبر در روز آزمون یاد بگیری.",
+  "updates": [
+   [
+    "Heute gilt die DSGVO und das neue BDSG statt der alten BDSG-Paragraphen.",
+    "امروز مقررات اروپایی حفاظت از داده و قانون جدید فدرال به‌جای بندهای قدیمی معتبرند."
+   ],
+   [
+    "DGUV-Vorschriften ersetzen die alten BGV- und BGI-Bezeichnungen.",
+    "مقررات جدید بیمه حوادث جای نام‌های قدیمی مقررات ایمنی را گرفته‌اند."
+   ],
+   [
+    "Moderne Video-, Zutritts- und Alarmsysteme arbeiten digital und vernetzt.",
+    "سامانه‌های جدید دوربین، کنترل ورود و هشدار دیجیتال و شبکه‌ای‌اند."
+   ],
+   [
+    "IP-Kameras sind heute der Standard in der Videoüberwachung.",
+    "دوربین‌های تحت شبکه امروز استاندارد نظارت تصویری‌اند."
+   ],
+   [
+    "UMTS, ISDN und Fax sind veraltet und haben niedrige Priorität.",
+    "فناوری‌های قدیمی موبایل و تلفن و فکس منسوخ‌اند و اولویت کمی دارند."
+   ],
+   [
+    "StGB, BGB, GewO und BewachV immer in der aktuellen Fassung lernen.",
+    "قانون جزا، مدنی، اصناف و نگهبانی را همیشه با نسخه روز یاد بگیر."
+   ],
+   [
+    "Arbeitsschutz richtet sich nach ArbSchG und den DGUV-Vorschriften.",
+    "ایمنی کار بر اساس قانون ایمنی کار و مقررات بیمه حوادث است."
+   ],
+   [
+    "Brandschutzregeln und Löschmittel nach aktuellem Stand anwenden.",
+    "قواعد آتش‌نشانی و مواد خاموش‌کننده را طبق استاندارد روز به کار ببر."
+   ],
+   [
+    "Videoüberwachung braucht Datenschutz: DSGVO und § 4 BDSG neu beachten.",
+    "نظارت تصویری نیازمند حفاظت از داده است: مقررات اروپا و بند جدید قانون فدرال را رعایت کن."
+   ],
+   [
+    "Das Waffenrecht in der aktuellen Fassung prüfen.",
+    "قانون سلاح را با نسخه روز بررسی کن."
+   ],
+   [
+    "Notruf Polizei 110, Feuerwehr und Rettungsdienst 112.",
+    "شماره اضطراری پلیس ۱۱۰ و آتش‌نشانی و اورژانس ۱۱۲ است."
+   ],
+   [
+    "Digitale Dokumentation und Datenschutz gehören heute zum Dienst.",
+    "مستندسازی دیجیتال و حفاظت از داده امروز بخشی از خدمت است."
+   ]
+  ],
   "modules": [
    {
     "id": "verhalten",
-    "titleDe": "Teil 1: Situationsgerechtes Verhalten und Handeln",
-    "titleFa": "بخش 1: رفتار و اقدام متناسب با موقعیت",
+    "titleDe": "Situationsgerechtes Verhalten und Handeln",
+    "titleFa": "رفتار و اقدام متناسب با موقعیت",
     "minutes": 60,
-    "formDe": "Zwei Fälle mit Teilfragen",
-    "formFa": "دو پرونده با سؤال‌های فرعی",
+    "formDe": "Zwei Fälle mit Teilfragen schriftlich bearbeiten.",
+    "formFa": "دو پرونده با پرسش‌های فرعی را کتبی پاسخ بده.",
     "areas": [
      [
-      "Wirkung des eigenen Verhaltens, Dienstkleidung und Distanzzonen",
-      "اثر رفتار خود، لباس خدمتی و حریم فاصله"
+      "Erster Eindruck und Dienstkleidung",
+      "تأثیر اول و لباس فرم"
      ],
      [
-      "Konfliktpotenziale, Vier-Seiten-Modell und Ich-Botschaften",
-      "شناخت زمینه درگیری، مدل چهار وجه پیام و پیام من"
+      "Selbstbild und Fremdbild",
+      "تصویر از خود و تصویر دیگران از ما"
      ],
      [
-      "Methoden der Deeskalation",
-      "روش‌های آرام‌سازی و کاهش تنش"
+      "Nonverbale Signale und Distanzzonen",
+      "نشانه‌های غیرکلامی و فاصله‌های شخصی"
      ],
      [
-      "Eigensicherung und persönliche Schutzausrüstung",
-      "حفظ امنیت خود و تجهیزات حفاظت فردی"
+      "Sender-Empfänger-Modell",
+      "مدل فرستنده و گیرنده"
      ],
      [
-      "Anweisungen auch auf Englisch",
-      "دستور و راهنمایی حتی به زبان انگلیسی"
+      "Vier-Seiten-Modell der Kommunikation",
+      "مدل چهاروجهی ارتباط"
      ],
      [
-      "Erste Hilfe, Notruf und Verhalten im Brandfall",
-      "کمک اولیه، تماس اضطراری و رفتار هنگام آتش‌سوزی"
+      "Sach- und Beziehungsebene",
+      "سطح موضوع و سطح رابطه"
      ],
      [
-      "Unfälle melden mit den fünf W-Fragen",
-      "گزارش حادثه با پنج سؤال کلیدی"
+      "Aktives Zuhören und Ich-Botschaften",
+      "گوش‌دادن فعال و پیام «من»"
      ],
      [
-      "Panik, Angst, Gruppen und Jugendliche",
-      "وحشت، ترس، گروه‌ها و جوانان"
+      "Fragetechniken",
+      "تکنیک‌های پرسش‌کردن"
      ],
      [
-      "Tätermotive, Alkohol und Drogen",
-      "انگیزه مجرم، الکل و مواد مخدر"
+      "Konflikt erkennen und Eskalation",
+      "شناخت تعارض و تشدید آن"
      ],
      [
-      "Teamarbeit, Kooperation und Zeitmanagement",
-      "کار تیمی، همکاری و مدیریت زمان"
+      "Deeskalation und Stress",
+      "کاهش تنش و استرس"
      ],
      [
-      "Kundenorientierte Kommunikation, Datenschutz und Beschwerden",
-      "ارتباط مشتری‌محور، حفاظت داده و شکایت‌ها"
+      "Eigenschutz und Schutzausrüstung",
+      "حفاظت از خود و تجهیزات حفاظتی"
+     ],
+     [
+      "Anweisungen geben, auch auf Englisch",
+      "دستور دادن، حتی به انگلیسی"
+     ],
+     [
+      "Erste Hilfe und Rettungskette",
+      "کمک‌های اولیه و زنجیره نجات"
+     ],
+     [
+      "Verhalten im Brandfall",
+      "رفتار هنگام آتش‌سوزی"
+     ],
+     [
+      "Meldung mit den fünf W",
+      "گزارش با پنج پرسش اصلی"
+     ],
+     [
+      "Gruppen, Panik und Angst",
+      "گروه‌ها، وحشت و ترس"
+     ],
+     [
+      "Täterverhalten und Motive",
+      "رفتار و انگیزه مرتکب"
+     ],
+     [
+      "Teamarbeit und Kooperation",
+      "کار تیمی و همکاری"
+     ],
+     [
+      "Kundenorientierte Kommunikation",
+      "ارتباط مشتری‌محور"
+     ],
+     [
+      "Beschwerdemanagement",
+      "مدیریت شکایت"
      ]
     ]
    },
    {
     "id": "recht",
-    "titleDe": "Teil 1: Anwendung von Rechtsgrundlagen für Sicherheitsdienste",
-    "titleFa": "بخش 1: کاربرد مبانی حقوقی برای خدمات امنیتی",
+    "titleDe": "Anwendung von Rechtsgrundlagen für Sicherheitsdienste",
+    "titleFa": "کاربرد مبانی حقوقی برای خدمات امنیتی",
     "minutes": 90,
-    "formDe": "Zwei Fälle mit Teilfragen",
-    "formFa": "دو پرونده با سؤال‌های فرعی",
+    "formDe": "Zwei Fälle rechtlich prüfen: Tatbestand, Rechtswidrigkeit, Schuld.",
+    "formFa": "دو پرونده را حقوقی بررسی کن: عناصر جرم، غیرقانونی‌بودن و تقصیر.",
     "areas": [
      [
-      "Handlungsrahmen: StGB, Gewerbeordnung und Bewachungsverordnung",
-      "چارچوب اقدام: قانون جزا، قانون اصناف و آیین‌نامه نگهبانی"
+      "Grundgesetz und Grundrechte",
+      "قانون اساسی و حقوق بنیادین"
      ],
      [
-      "Grundrechte, Eigentum, Besitz und Hausrecht",
-      "حقوق اساسی، مالکیت، تصرف و حق صاحب مکان"
+      "Verhältnismäßigkeit",
+      "تناسب اقدام"
      ],
      [
-      "Bürgerliches Recht und Selbsthilferechte",
-      "حقوق مدنی و حقوق خودیاری قانونی"
+      "Gewerbeordnung und Bewachungsverordnung",
+      "قانون اصناف و آیین‌نامه نگهبانی"
      ],
      [
-      "Tatbestand, Rechtswidrigkeit und Schuld prüfen",
-      "بررسی عناصر جرم، غیرقانونی‌بودن و مسئولیت کیفری"
+      "Hausrecht und Hausfriedensbruch",
+      "حق صاحب مکان و ورود غیرمجاز"
      ],
      [
-      "Notwehr, Notstand und vorläufige Festnahme",
-      "دفاع مشروع، ضرورت و بازداشت موقت"
+      "Eigentum, Besitz und Besitzdiener",
+      "مالکیت، تصرف و متصرف به نیابت"
      ],
      [
-      "Irrtum, Schuldunfähigkeit und Notwehrexzess",
-      "اشتباه، نداشتن مسئولیت کیفری و زیاده‌روی در دفاع"
+      "Selbsthilfe und ihre Grenzen",
+      "خود‌یاری قانونی و مرزهای آن"
      ],
      [
-      "Versuch, Täterschaft, Anstiftung und Beihilfe",
-      "شروع به جرم، مباشرت، تحریک و معاونت"
+      "Notwehr",
+      "دفاع مشروع"
      ],
      [
-      "Hausfriedensbruch, Amtsanmaßung und Nichtanzeige",
-      "ورود غیرمجاز، جعل مقام رسمی و گزارش ندادن جرم برنامه‌ریزی‌شده"
+      "Rechtfertigender Notstand",
+      "اضطرار موجه‌کننده"
      ],
      [
-      "Beleidigung, üble Nachrede und Verleumdung",
-      "توهین، بدگویی و افترا"
+      "Defensiver und aggressiver Notstand",
+      "اضطرار دفاعی و تهاجمی"
      ],
      [
-      "Körperverletzung, Freiheitsberaubung, Nötigung und Bedrohung",
-      "صدمه بدنی، سلب آزادی، اجبار و تهدید"
+      "Einwilligung",
+      "رضایت"
      ],
      [
-      "Diebstahl, Raub, Erpressung, Hehlerei und Betrug",
-      "سرقت، راهزنی، اخاذی، مال‌خری و کلاهبرداری"
+      "Vorläufige Festnahme",
+      "بازداشت موقت توسط شهروند"
      ],
      [
-      "Erschleichen von Leistungen und Urkundenfälschung",
-      "استفاده بدون پرداخت از خدمت و جعل سند"
+      "Schuldausschluss und Entschuldigung",
+      "رفع تقصیر و عذر قانونی"
+     ],
+     [
+      "Vorsatz und Fahrlässigkeit",
+      "عمد و بی‌احتیاطی"
+     ],
+     [
+      "Versuch, Anstiftung und Beihilfe",
+      "شروع جرم، تحریک و معاونت"
+     ],
+     [
+      "Körperverletzung",
+      "آسیب بدنی"
+     ],
+     [
+      "Freiheitsberaubung, Nötigung, Bedrohung",
+      "سلب آزادی، اجبار و تهدید"
+     ],
+     [
+      "Diebstahl und Unterschlagung",
+      "سرقت و خیانت در امانت"
+     ],
+     [
+      "Raub und Erpressung",
+      "زورگیری و اخاذی"
+     ],
+     [
+      "Betrug und Urkundenfälschung",
+      "کلاهبرداری و جعل سند"
+     ],
+     [
+      "Sachbeschädigung und Brandstiftung",
+      "تخریب مال و آتش‌سوزی عمدی"
+     ],
+     [
+      "Unterlassene Hilfeleistung",
+      "ترک کمک‌رسانی"
+     ],
+     [
+      "Datenschutz",
+      "حفاظت از داده‌ها"
+     ],
+     [
+      "Waffenrecht",
+      "قانون سلاح"
+     ],
+     [
+      "Versammlungsrecht",
+      "حق تجمع"
+     ],
+     [
+      "Zeugenpflicht vor Gericht",
+      "وظیفه شاهد در دادگاه"
+     ],
+     [
+      "Arbeitsschutzrecht",
+      "حقوق ایمنی کار"
      ]
     ]
    },
    {
     "id": "wiso",
-    "titleDe": "Teil 2: Wirtschafts- und Sozialkunde",
-    "titleFa": "بخش 2: دانش اقتصادی و اجتماعی",
+    "titleDe": "Wirtschafts- und Sozialkunde",
+    "titleFa": "اقتصاد و علوم اجتماعی",
     "minutes": 60,
-    "formDe": "Gebundene und ungebundene Aufgaben",
-    "formFa": "سؤال‌های بسته و باز، قابل تصحیح ماشینی",
+    "formDe": "Gebundene und ungebundene Aufgaben, maschinell auswertbar.",
+    "formFa": "پرسش‌های چندگزینه‌ای و تشریحی کوتاه با تصحیح ماشینی.",
     "areas": [
      [
-      "Berufsbildung, Arbeitsrecht und Tarifrecht",
-      "آموزش حرفه‌ای، حقوق کار و قراردادهای جمعی"
+      "Berufsbildung und Ausbildungsvertrag",
+      "آموزش شغلی و قرارداد آموزش"
      ],
      [
-      "Aufbau und Organisation des Ausbildungsbetriebes",
-      "ساختار و سازمان شرکت آموزشی"
+      "Arbeitsvertrag und Arbeitsrecht",
+      "قرارداد کار و حقوق کار"
      ],
      [
-      "Sicherheitsbereiche",
-      "حوزه‌های امنیت"
+      "Tarifrecht und Tarifvertrag",
+      "حقوق تعرفه‌ای و قرارداد جمعی"
+     ],
+     [
+      "Lohn, Gehalt und Abzüge",
+      "دستمزد، حقوق و کسورات"
+     ],
+     [
+      "Sozialversicherung",
+      "بیمه اجتماعی"
+     ],
+     [
+      "Kündigung und Kündigungsschutz",
+      "فسخ قرارداد و حمایت در برابر اخراج"
+     ],
+     [
+      "Betriebsrat und Mitbestimmung",
+      "شورای کار و مشارکت کارکنان"
+     ],
+     [
+      "Jugend- und Auszubildendenvertretung",
+      "نمایندگی جوانان و کارآموزان"
+     ],
+     [
+      "Rechtsformen: Einzelunternehmen, OHG, GmbH",
+      "شکل‌های حقوقی شرکت"
+     ],
+     [
+      "Handelsregister und Vollmachten",
+      "ثبت تجاری و وکالت‌ها"
+     ],
+     [
+      "Beschaffung, Absatz und Verwaltung",
+      "خرید، فروش و اداره"
+     ],
+     [
+      "Unternehmensziele und Zielkonflikte",
+      "هدف‌های شرکت و تعارض هدف‌ها"
+     ],
+     [
+      "Bedarf, Nachfrage, Angebot und Preis",
+      "نیاز، تقاضا، عرضه و قیمت"
+     ],
+     [
+      "Wirtschaftskreislauf und Markt",
+      "چرخه اقتصادی و بازار"
+     ],
+     [
+      "Arbeitsteilung und Globalisierung",
+      "تقسیم کار و جهانی‌شدن"
+     ],
+     [
+      "Gewerkschaften und Verbände",
+      "سندیکاها و انجمن‌ها"
      ]
     ]
    },
    {
     "id": "konzept",
-    "titleDe": "Teil 2: Konzepte für Schutz und Sicherheit",
-    "titleFa": "بخش 2: کانسپت‌های حفاظت و امنیت",
+    "titleDe": "Konzepte für Schutz und Sicherheit",
+    "titleFa": "طرح‌های حفاظت و امنیت",
     "minutes": 90,
-    "formDe": "Eine von zwei Rahmensituationen wählen und ein Konzept erarbeiten",
-    "formFa": "انتخاب یکی از دو موقعیت چارچوبی و نوشتن یک کانسپت",
+    "formDe": "Eine von zwei Rahmensituationen wählen und ein Konzept erarbeiten.",
+    "formFa": "یکی از دو موقعیت کلی را انتخاب کن و یک طرح امنیتی بنویس.",
     "areas": [
      [
-      "Schutz und Sicherheit",
-      "حفاظت و امنیت"
+      "Schutzziel und Gefährdungsbeurteilung",
+      "هدف حفاظتی و ارزیابی خطر"
      ],
      [
-      "Arbeitsorganisation und Kommunikationstechnik",
-      "سازمان کار و فناوری ارتباطات"
+      "Risikomanagement und Bedrohungsmatrix",
+      "مدیریت ریسک و ماتریس تهدید"
      ],
      [
-      "Qualitätssichernde Maßnahmen",
-      "اقدام‌های تضمین کیفیت"
+      "Technische, organisatorische, personelle Maßnahmen",
+      "اقدام‌های فنی، سازمانی و نیروی انسانی"
      ],
      [
-      "Sicherheitstechnik und Hilfsmittel",
-      "تجهیزات فنی امنیتی و ابزار کمکی"
+      "Streifen-, Revier- und Pfortendienst",
+      "گشت، حوزه‌گردی و نگهبانی ورودی"
      ],
      [
-      "Ermittlung, Aufklärung und Dokumentation",
-      "تحقیق، روشن‌سازی و مستندسازی"
+      "Veranstaltungsschutz",
+      "امنیت مراسم"
+     ],
+     [
+      "Verkehrsdienste",
+      "خدمات ترافیکی"
+     ],
+     [
+      "Dokumentation, Melde- und Berichtswesen",
+      "مستندسازی و نظام گزارش‌دهی"
+     ],
+     [
+      "Qualitätsmanagement und Audit",
+      "مدیریت کیفیت و ممیزی"
+     ],
+     [
+      "Videoüberwachung und Kamerasysteme",
+      "نظارت تصویری و سامانه دوربین"
+     ],
+     [
+      "Einbruch-, Überfall- und Brandmeldeanlagen",
+      "سامانه اعلام سرقت، حمله و آتش"
+     ],
+     [
+      "Funk und Kommunikationstechnik",
+      "بی‌سیم و فناوری ارتباطات"
+     ],
+     [
+      "Zutrittskontrolle und Einfriedungen",
+      "کنترل ورود و حصارها"
+     ],
+     [
+      "Gepäckscanner und Metalldetektoren",
+      "اسکنر بار و فلزیاب"
+     ],
+     [
+      "Schlösser, Schließanlagen und Wertbehältnisse",
+      "قفل‌ها، سامانه قفل و گاوصندوق"
+     ],
+     [
+      "Biometrie, Transponder und Ausweissysteme",
+      "زیست‌سنجی، ترانسپوندر و کارت شناسایی"
+     ],
+     [
+      "Sensoren und Meldesysteme",
+      "حسگرها و سامانه‌های اعلام"
+     ],
+     [
+      "Löschanlagen und Feuerlöscher",
+      "سامانه اطفا و کپسول آتش‌نشانی"
+     ],
+     [
+      "Tatort, Spuren und Beweismittel",
+      "صحنه جرم، آثار و ادله"
+     ],
+     [
+      "Zeugen und Tatsachenfeststellung",
+      "شاهدان و ثبت واقعیت‌ها"
      ],
      [
       "Markt- und Kundenorientierung",
       "بازار و مشتری‌محوری"
      ],
      [
-      "Risikomanagement",
-      "مدیریت ریسک"
+      "Angebot, Preisbildung und Ausschreibung",
+      "پیشنهاد قیمت، قیمت‌گذاری و مناقصه"
      ],
      [
-      "Betriebliche Angebotserstellung",
-      "تهیه پیشنهاد و قیمت شرکت"
+      "Personalplanung, Kosten und Rechnung",
+      "برنامه‌ریزی نیرو، هزینه و صورت‌حساب"
      ],
      [
-      "Auftragsbearbeitung",
-      "پردازش و اجرای سفارش"
+      "Teamgestaltung und Konfliktlösung",
+      "شکل‌دهی تیم و حل تعارض"
      ],
      [
-      "Teamgestaltung",
-      "طراحی و ساخت تیم"
+      "Arbeitssicherheit und Gesundheitsschutz",
+      "ایمنی و سلامت کار"
      ],
      [
-      "Sicherheit und Gesundheitsschutz bei der Arbeit",
-      "ایمنی و حفاظت سلامت در کار"
+      "Brandschutz und Fluchtwege",
+      "حفاظت در برابر آتش و راه‌های فرار"
      ],
      [
-      "Umweltschutz",
-      "حفاظت محیط زیست"
+      "Umweltschutz und Abfall",
+      "حفاظت محیط زیست و پسماند"
+     ],
+     [
+      "Datensicherung und IT-Sicherheit",
+      "پشتیبان‌گیری و امنیت فناوری اطلاعات"
+     ],
+     [
+      "Großschadensereignisse und Evakuierung",
+      "حوادث بزرگ و تخلیه"
      ]
     ]
    },
    {
     "id": "kunde",
     "titleDe": "Sicherheitsorientiertes Kundengespräch",
-    "titleFa": "گفت‌وگوی مشتری با محور امنیت",
+    "titleFa": "گفت‌وگوی امنیتی با مشتری",
     "minutes": 30,
-    "formDe": "Mündlich auf Grundlage des erarbeiteten Konzepts",
-    "formFa": "شفاهی بر پایه کانسپت نوشته‌شده؛ در کاتالوگ فرستاده‌شده نیست",
+    "formDe": "Das erarbeitete Konzept mündlich vorstellen und Fragen beantworten.",
+    "formFa": "طرح نوشته‌شده را شفاهی ارائه کن و به پرسش‌ها پاسخ بده.",
     "areas": [
      [
-      "Konzept vorstellen und Nutzen erklären",
-      "معرفی کانسپت و توضیح فایده آن"
+      "Begrüßung und Vorstellung",
+      "سلام و معرفی خود"
      ],
      [
-      "Bedarf erfragen und Einwände beantworten",
-      "پرسیدن نیاز مشتری و پاسخ به اعتراض‌ها"
+      "Kundenbedarf erfragen",
+      "پرسیدن نیاز مشتری"
      ],
      [
-      "Kosten, Sicherheit und nächsten Schritt vereinbaren",
-      "توافق درباره هزینه، امنیت و قدم بعدی"
+      "Schutzziel erklären",
+      "توضیح هدف حفاظتی"
+     ],
+     [
+      "Maßnahmen und Nutzen darstellen",
+      "ارائه اقدام‌ها و فایده آن‌ها"
+     ],
+     [
+      "Kosten verständlich erklären",
+      "توضیح روشن هزینه‌ها"
+     ],
+     [
+      "Einwände ruhig beantworten",
+      "پاسخ آرام به اعتراض‌ها"
+     ],
+     [
+      "Beschwerden ernst nehmen",
+      "جدی‌گرفتن شکایت‌ها"
+     ],
+     [
+      "Vertrauliche Informationen schützen",
+      "حفظ اطلاعات محرمانه"
+     ],
+     [
+      "Angebot präsentieren",
+      "ارائه پیشنهاد"
+     ],
+     [
+      "Abschluss und nächste Schritte",
+      "جمع‌بندی و گام‌های بعدی"
+     ],
+     [
+      "Sicherheitsauskünfte, auch auf Englisch",
+      "اطلاعات امنیتی، حتی به انگلیسی"
      ]
     ]
    }

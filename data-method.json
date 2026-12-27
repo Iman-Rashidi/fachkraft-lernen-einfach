@@ -199,7 +199,7 @@
    "whyFa": "نمونه پرامتیاز: 24 امتیاز را به دو بخش کلامی و غیرکلامی تقسیم کن تا چیزی جا نماند."
   }
  ],
- "introFa": "این روش از نمونه‌سؤال‌های فرستاده‌شده ساخته شده است: 10 پرونده، 55 سؤال و 500 امتیاز تمرینی. اول امتیاز و کلمه دستوری را ببین، بعد نکته‌ها را بشمار و هر نکته را در یک جمله کوتاه و مربوط به همان پرونده بنویس.",
+ "introFa": "این روش از نمونه‌سؤال‌های واقعی ساخته شده است: 22 پرونده، 118 سؤال و 1093 امتیاز تمرینی از Winter 2023/24 تا Sommer 2026، به‌علاوه WiSo و Konzept Sommer 2026 از پاسخ‌نامه. استاندارد پاسخ‌نامه: امتیاز یعنی نکته جدا؛ کلمه دستوری و تعداد را ببین، واقعیت پرونده را بیاور، در حقوق قانون و عناصر و تطبیق و نتیجه را بنویس، در رفتار خطر و فاصله و تنش‌زدایی و کمک و ثبت را جا نینداز. جمله کوتاه و روشن، هر نکته در یک جمله جدا، با ترجمه فارسی زیر هر جمله آلمانی.",
  "operators": [
   {
    "id": "op-beschreiben",
@@ -413,7 +413,7 @@
    "verhaltenFa": "حدود 14 تا 15 دقیقه"
   }
  ],
- "sampleFa": "در نمونه‌ها، بخش رفتار معمولاً 60 دقیقه برای 100 امتیاز و بخش حقوق 90 دقیقه برای 100 امتیاز است. هر پرونده نمونه 50 امتیاز دارد؛ پس برای یک پرونده رفتار حدود 30 دقیقه و برای یک پرونده حقوق حدود 45 دقیقه برنامه بریز. صفحه‌های ناقص نمونه‌ها ساخته نشده‌اند.",
+ "sampleFa": "در نمونه‌ها رفتار 60 دقیقه برای 100 امتیاز و حقوق 90 دقیقه برای 100 امتیاز است؛ هر پرونده 50 امتیاز دارد، پس رفتار حدود 30 دقیقه و حقوق حدود 45 دقیقه برای هر پرونده. Konzept نود دقیقه و 30٪ نمره است و حساب هزینه آن فقط نیروی انسانی، ساعت، نرخ، مواد، مبلغ خالص، مالیات 19٪ و مبلغ ناخالص است. WiSo شصت دقیقه است؛ سؤال کوتاه را کوتاه جواب بده.",
  "steps": [
   {
    "goalFa": "در 2 دقیقه اول نقشه امتحان را ببین تا روی سؤال کم‌امتیاز وقت سؤال پرامتیاز را از دست ندهی.",
@@ -773,5 +773,151 @@
    "fa": "حدس را به‌عنوان واقعیت نمی‌نویسم."
   }
  ],
- "version": 6
+ "version": 6,
+ "readySentences": [
+  [
+   "Ich halte Abstand und achte auf meinen Eigenschutz.",
+   "فاصله را حفظ می‌کنم و به حفاظت از خودم توجه می‌کنم."
+  ],
+  [
+   "Ich bleibe ruhig und spreche freundlich und klar.",
+   "آرام می‌مانم و دوستانه و روشن صحبت می‌کنم."
+  ],
+  [
+   "Ich erkläre die Regel und den Grund dafür.",
+   "قانون و دلیل آن را توضیح می‌دهم."
+  ],
+  [
+   "Ich rufe Hilfe und informiere die Leitstelle.",
+   "کمک می‌خواهم و مرکز کنترل را خبر می‌کنم."
+  ],
+  [
+   "Ich leiste Erste Hilfe, ohne mich selbst zu gefährden.",
+   "بدون به‌خطر انداختن خودم کمک اولیه می‌دهم."
+  ],
+  [
+   "Ich dokumentiere den Vorfall genau und zeitnah.",
+   "حادثه را دقیق و به‌موقع مستند می‌کنم."
+  ],
+  [
+   "Zuerst prüfe ich den Tatbestand, dann Rechtswidrigkeit und Schuld.",
+   "اول عناصر جرم، بعد غیرقانونی‌بودن و تقصیر را بررسی می‌کنم."
+  ],
+  [
+   "Notwehr nach § 32 StGB muss erforderlich und verhältnismäßig sein.",
+   "دفاع مشروع طبق بند ۳۲ قانون جزا باید لازم و متناسب باشد."
+  ],
+  [
+   "Eine vorläufige Festnahme ist nach § 127 StPO nur unter engen Voraussetzungen möglich.",
+   "بازداشت موقت طبق بند ۱۲۷ آیین دادرسی کیفری فقط با شرایط محدود ممکن است."
+  ],
+  [
+   "Ich übe das Hausrecht ruhig und bestimmt aus.",
+   "حق صاحب مکان را آرام و قاطع اجرا می‌کنم."
+  ],
+  [
+   "Bei Gefahr rufe ich sofort die Polizei unter 110.",
+   "هنگام خطر فوراً با پلیس با شماره ۱۱۰ تماس می‌گیرم."
+  ],
+  [
+   "Ich wende keine Gewalt an, wenn es nicht unbedingt nötig ist.",
+   "اگر کاملاً لازم نباشد، از زور استفاده نمی‌کنم."
+  ],
+  [
+   "Zuerst mache ich eine Risikoanalyse für das Objekt.",
+   "اول برای محل یک تحلیل ریسک انجام می‌دهم."
+  ],
+  [
+   "Das Schutzziel ist der Schutz von Personen und Sachwerten.",
+   "هدف حفاظتی، حفاظت از اشخاص و اموال است."
+  ],
+  [
+   "Ich plane technische, organisatorische und personelle Maßnahmen.",
+   "اقدام‌های فنی، سازمانی و نیروی انسانی را برنامه‌ریزی می‌کنم."
+  ],
+  [
+   "Die Kosten zeige ich netto, mit Mehrwertsteuer und brutto.",
+   "هزینه‌ها را خالص، با مالیات بر ارزش افزوده و ناخالص نشان می‌دهم."
+  ],
+  [
+   "Ich empfehle diese Maßnahme, weil sie das Risiko deutlich senkt.",
+   "این اقدام را پیشنهاد می‌کنم، چون ریسک را به‌وضوح کم می‌کند."
+  ],
+  [
+   "Danach kontrolliere ich, ob die Maßnahme wirkt.",
+   "بعد بررسی می‌کنم که اقدام مؤثر است یا نه."
+  ],
+  [
+   "Der Arbeitsvertrag regelt Rechte und Pflichten beider Seiten.",
+   "قرارداد کار حقوق و وظایف هر دو طرف را مشخص می‌کند."
+  ],
+  [
+   "Vom Bruttolohn werden Steuern und Sozialabgaben abgezogen.",
+   "از دستمزد ناخالص مالیات و کسورات اجتماعی کم می‌شود."
+  ],
+  [
+   "Die Sozialversicherung schützt bei Krankheit, Alter und Arbeitslosigkeit.",
+   "بیمه اجتماعی هنگام بیماری، پیری و بیکاری حمایت می‌کند."
+  ],
+  [
+   "Der Betriebsrat vertritt die Interessen der Arbeitnehmer.",
+   "شورای کار نماینده منافع کارکنان است."
+  ],
+  [
+   "Der Kündigungsschutz schützt vor ungerechtfertigter Kündigung.",
+   "حمایت در برابر اخراج از فسخ ناعادلانه جلوگیری می‌کند."
+  ],
+  [
+   "Ein Tarifvertrag wird zwischen Gewerkschaft und Arbeitgeberverband geschlossen.",
+   "قرارداد جمعی میان سندیکا و انجمن کارفرمایان بسته می‌شود."
+  ],
+  [
+   "Guten Tag, mein Name ist Iman Rashidi, ich stelle Ihnen unser Konzept vor.",
+   "روز بخیر، نام من ایمان رشیدی است و طرحمان را به شما ارائه می‌کنم."
+  ],
+  [
+   "Darf ich fragen, was Ihnen besonders wichtig ist?",
+   "اجازه هست بپرسم چه چیزی برای شما مهم‌تر است؟"
+  ],
+  [
+   "Der Nutzen für Sie ist mehr Sicherheit und weniger Risiko.",
+   "فایده آن برای شما امنیت بیشتر و ریسک کمتر است."
+  ],
+  [
+   "Ich verstehe Ihren Einwand und erkläre es Ihnen gern genauer.",
+   "اعتراض شما را درک می‌کنم و با کمال میل دقیق‌تر توضیح می‌دهم."
+  ],
+  [
+   "Ihre Beschwerde nehme ich ernst und prüfe sie sofort.",
+   "شکایت شما را جدی می‌گیرم و فوراً بررسی می‌کنم."
+  ],
+  [
+   "Sind Sie mit diesem Vorschlag einverstanden?",
+   "آیا با این پیشنهاد موافقید؟"
+  ],
+  [
+   "Vielen Dank für Ihr Vertrauen, wir bleiben in Kontakt.",
+   "از اعتماد شما بسیار ممنونم، در تماس می‌مانیم."
+  ],
+  [
+   "Bei einem Brand gilt: melden, retten, bekämpfen.",
+   "هنگام آتش‌سوزی: خبر بده، نجات بده، خاموش کن."
+  ],
+  [
+   "Ich sichere den Tatort und verändere keine Spuren.",
+   "صحنه جرم را حفظ می‌کنم و هیچ اثری را تغییر نمی‌دهم."
+  ],
+  [
+   "Ich trenne die Zeugen und notiere ihre Aussagen getrennt.",
+   "شاهدان را جدا می‌کنم و گفته‌هایشان را جداگانه یادداشت می‌کنم."
+  ],
+  [
+   "Datenschutz bedeutet: nur nötige Daten erheben und sicher speichern.",
+   "حفاظت از داده یعنی فقط داده لازم را بگیر و امن نگه دار."
+  ],
+  [
+   "Gute Teamarbeit braucht klare Aufgaben und offene Kommunikation.",
+   "کار تیمی خوب به وظایف روشن و ارتباط باز نیاز دارد."
+  ]
+ ]
 }
