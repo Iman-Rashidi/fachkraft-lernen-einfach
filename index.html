@@ -32,7 +32,7 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.taskgrid button{text-align:left;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 7</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 8</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
@@ -90,7 +90,7 @@ ${pair('Ich schreibe zuerst selbst und prüfe danach die Musterantwort.','اول
 <div class="examgrid">${EXAM.modules.map(m=>{const x=c.exam[m.id]||{done:0,total:0};return `<div class="examcard">${pair(m.number+'. '+m.titleDe,m.number+'. '+m.titleFa,true)}<p class="fa">${esc(m.partFa)} · ${m.minutes} دقیقه · ${m.weight}% نمره<br>${esc(m.sourceFa)}<br>نمونه‌سؤال و جواب: ${x.done}/${x.total}</p><button onclick="show('exam-${m.id}')">${m.icon} باز کردن ماژول ${m.number}: ${esc(m.shortFa)}</button></div>`}).join('')}</div>
 <div class="teach"><p class="fa"><b>دقیقاً 40 داستان و سؤال مشابه متفاوت</b> با جواب نوشته‌شده: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری. این‌ها تمرینی‌اند، نه سؤال رسمی IHK.</p>
 <div class="row"><button onclick="show('writing')">✍️ 16 داستان نوشتاری</button><button onclick="show('exam-konzept')">3 کانسپت: 8</button><button onclick="show('exam-wiso')">4 WiSo: 8</button><button onclick="show('exam-kunde')">5 گفت‌وگوی مشتری: 8</button></div></div>
-<div class="teach"><p class="fa"><b>موضوع‌های پرتکرار سال‌ها:</b> ارتباط و صحبت‌کردن، نظریه و مدل‌ها، تنش‌زدایی و انگلیسی در هر سه دوره رفتار آمده‌اند. در حقوق، سرقت/مالکیت، BGB، اخاذی/سرقت خشن و دلایل موجه در Sommer 2025 و Winter 2025/26 تکرار شده‌اند.</p>
+<div class="teach"><p class="fa"><b>موضوع‌های پرتکرار سال‌ها:</b> با Sommer 2026 حالا 14 پرونده، 75 سؤال و 692 امتیاز تمرینی دیده‌شده داریم. ارتباط و صحبت‌کردن، نظریه و مدل‌ها، تنش‌زدایی و انگلیسی در هر چهار دوره رفتار آمده‌اند. در حقوق، سرقت/مالکیت، اخاذی/سرقت خشن و دلایل موجه در Sommer 2025، Winter 2025/26 و Sommer 2026 تکرار شده‌اند. فقط یک ناقص صادقانه مشخص است: رفتار Sommer 2026 پرونده 2 سؤال 5 (8 امتیاز) در عکس‌ها نیست؛ حقوق Sommer 2026 کامل است.</p>
 <div class="row"><button onclick="show('method')">📊 تحلیل موضوع‌های پرتکرار</button></div></div>
 <div class="teach"><p class="fa"><b>روش جواب در همه ماژول‌ها:</b> امتیاز و کلمه دستوری را ببین، نکته‌ها را بشمار، هر نکته را در یک جمله کوتاه و مربوط به پرونده بنویس.</p>
 ${pair('Ich teile die Punkte durch die geforderte Anzahl.','امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم.')}
@@ -115,7 +115,7 @@ function openExamTask(moduleId,taskId){const found=findExamTask(moduleId,taskId)
 const rec=moduleId==='verhalten'||moduleId==='recht'?S.done[taskId]:(S.exam[moduleId]||{})[taskId];
 const title=found.caseData?lat(found.caseData.titleFa)+' · سؤال '+found.task.label:found.module.shortFa+' · '+found.task.label;
 document.getElementById('examTask-'+moduleId).innerHTML=taskHtml(found.task,title,rec,'exam-'+moduleId);document.getElementById('tb-exam-'+moduleId).scrollIntoView({behavior:'smooth'})}
-function renderTopics(){if(!TOPICS.topics.length)return'';return `<div class="card"><p class="fa"><b>📊 موضوع‌های مهم و پرتکرار در سال‌ها</b></p><p class="fa">${esc(TOPICS.basisFa)}</p>
+function renderTopics(){if(!TOPICS.topics.length)return'';const cat=TOPICS.catalogue?`<details open><summary>🗂️ ${esc(TOPICS.catalogue.titleFa)}</summary>${pair(TOPICS.catalogue.titleDe,TOPICS.catalogue.titleFa,true)}<p class="fa">${esc(TOPICS.catalogue.sourceFa)}</p>${TOPICS.catalogue.modules.map(m=>`<details><summary>${esc(m.titleFa)} · ${m.minutes} دقیقه</summary>${pair(m.titleDe,m.titleFa,true)}${pair(m.formDe,m.formFa)}${m.areas.map(a=>pair(a[0],a[1])).join('')}</details>`).join('')}</details>`:'';return `<div class="card"><p class="fa"><b>📊 موضوع‌های مهم و پرتکرار در سال‌ها</b></p><p class="fa">${esc(TOPICS.basisFa)}</p>${cat}
 ${TOPICS.topics.map((t,i)=>`<details ${i<4?'open':''}><summary>${i+1}. ${esc(t.titleFa)} · ${esc(t.priorityFa)} · ${t.tasks} سؤال · ${t.points} امتیاز تمرینی</summary>${pair(t.titleDe,t.titleFa,true)}<p class="fa"><b>سال‌ها:</b> ${esc(t.years.join(' · '))}<br><b>ماژول:</b> ${esc(t.modules.join(' · '))}<br><b>چطور تمرین کنم؟</b> ${esc(t.adviceFa)}</p><div class="row"><button onclick="practiceExample('${t.taskIds[0]}')">✍️ تمرین یک سؤال این موضوع</button></div></details>`).join('')}</div>`}
 function renderMethod(){if(!METHOD.steps.length)return;const c=counts();
 methodBox.innerHTML=`<div class="card"><p class="fa"><b>🧭 روش جواب‌دادن در امتحان کتبی</b></p>${pair(METHOD.titleDe,METHOD.titleFa,true)}<p class="fa">${esc(METHOD.introFa)}</p><p class="fa">${esc(METHOD.sampleFa)}</p>

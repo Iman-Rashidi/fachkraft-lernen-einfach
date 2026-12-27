@@ -2535,9 +2535,1066 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s26sbahn",
+   "exam": "Sommer 2026 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte · Fall 1 S-Bahn 50 Punkte",
+   "title": "Fall 1: S-Bahn und Jugendliche",
+   "titleFa": "پرونده 1: قطار شهری و جوان‌ها",
+   "tasks": [
+    {
+     "c": [
+      "abstand|distanz",
+      "rueckzugsweg|fluchtweg",
+      "kollege|rueckendeckung|sich gegenseitig sichern",
+      "funk|leitstelle|hilfe rufen",
+      "beobachten|haende sehen|lage einschaetzen",
+      "nicht beruehren|nicht einkreisen"
+     ],
+     "id": "s26sb1",
+     "label": "1",
+     "mf": "اول امنیت خودت: فاصله، راه برگشت آزاد، همکار در دیدرس و امکان خبر کردن کمک با بی‌سیم.",
+     "points": 8,
+     "pro": "Vor der Ansprache schätze ich die Lage ein und spreche mich kurz mit meinem Kollegen ab. Ich halte genügend Abstand, stehe seitlich statt frontal und lasse mir einen freien Rückzugsweg. Mein Kollege bleibt in Sichtweite, gibt mir Rückendeckung und behält die übrigen Jugendlichen im Blick. Ich achte auf Hände, Flaschen und plötzliche Bewegungen und berühre niemanden. Bei einer Eskalation breche ich ab, ziehe mich zurück und fordere über Funk Unterstützung an.",
+     "proFa": [
+      "پیش از صحبت کردن وضعیت را ارزیابی می‌کنم و کوتاه با همکارم هماهنگ می‌شوم.",
+      "فاصله کافی حفظ می‌کنم، به جای روبه‌رو از پهلو می‌ایستم و راه برگشت را برای خودم آزاد می‌گذارم.",
+      "همکارم در دیدرس می‌ماند، پشتیبانی‌ام می‌کند و بقیه جوان‌ها را زیر نظر می‌گیرد.",
+      "به دست‌ها، بطری‌ها و حرکت‌های ناگهانی توجه می‌کنم و به کسی دست نمی‌زنم.",
+      "اگر تنش بالا رفت صحبت را قطع می‌کنم، عقب می‌کشم و با بی‌سیم نیروی کمکی می‌خواهم."
+     ],
+     "sd": "Am frühen Sonntagmorgen sitzen drei betrunkene Jugendliche in der S-Bahn und legen ihre schmutzigen Schuhe auf die Sitze gegenüber. Sie und Ihr Kollege tragen Dienstkleidung mit signalgelben Schultern.",
+     "sdFa": [
+      "صبح زود یکشنبه سه جوان مست در قطار شهری نشسته‌اند و کفش‌های کثیفشان را روی صندلی‌های روبه‌رو گذاشته‌اند.",
+      "شما و همکارتان لباس فرم با شانه‌های زرد شب‌رنگ پوشیده‌اید."
+     ],
+     "sf": "صبح زود یکشنبه سه جوان مست در قطار شهری نشسته‌اند و کفش‌های کثیفشان را روی صندلی‌های روبه‌رو گذاشته‌اند. شما و همکارتان لباس فرم با شانه‌های زرد شب‌رنگ پوشیده‌اید.",
+     "simple": "Ich halte Abstand und lasse hinter mir einen freien Rückzugsweg. Mein Kollege bleibt in Sichtweite und wir beobachten die Jugendlichen und ihre Hände. Bei Gefahr rufe ich über Funk Hilfe und ziehe mich zurück.",
+     "simpleFa": [
+      "فاصله را حفظ می‌کنم و پشت سرم راه برگشت را آزاد می‌گذارم.",
+      "همکارم در دیدرس می‌ماند و ما جوان‌ها و دست‌هایشان را زیر نظر می‌گیریم.",
+      "هنگام خطر با بی‌سیم کمک می‌خواهم و عقب می‌کشم."
+     ],
+     "td": "Beschreiben Sie vier Maßnahmen der Eigensicherung vor und während der Ansprache.",
+     "tdFa": [
+      "چهار اقدام برای حفظ امنیت خودتان پیش از صحبت کردن و هنگام آن را شرح دهید."
+     ],
+     "terms": [
+      "Eigensicherung",
+      "Abstand",
+      "Rückzugsweg",
+      "Rückendeckung",
+      "Leitstelle",
+      "Eskalation"
+     ],
+     "tf": "چهار اقدام برای حفظ امنیت خودتان پیش از صحبت کردن و هنگام آن را شرح دهید.",
+     "trap": "Sich allein dicht vor die Gruppe zu stellen und den eigenen Rückzugsweg versperren zu lassen, ist gefährlich.",
+     "trapFa": [
+      "تنها و خیلی نزدیک جلوی گروه ایستادن و بسته شدن راه برگشت خودت خطرناک است."
+     ]
+    },
+    {
+     "c": [
+      "ruhig bleiben|nicht provozieren lassen",
+      "ich-botschaft|respektvoll|hoeflich",
+      "zuhoeren|ausreden lassen",
+      "auswahl|alternative|gesicht wahren",
+      "abstand|nicht anfassen|nicht drohen",
+      "nur einer spricht|kollege im hintergrund"
+     ],
+     "id": "s26sb2",
+     "label": "2",
+     "mf": "آرام بمان، تحریک نشو، محترمانه و کوتاه حرف بزن و راهی بده که جوان‌ها بدون از دست دادن آبرو عقب بکشند.",
+     "points": 12,
+     "pro": "Ich lasse mich nicht provozieren, bleibe ruhig und nur einer von uns führt das Gespräch. Mit einer Ich-Botschaft beschreibe ich die Störung, ohne die Jugendlichen zu beschuldigen oder zu beleidigen. Ich höre kurz zu, halte Abstand und vermeide Drohungen, Berührungen und einen Machtkampf vor Publikum. Danach nenne ich eine klare und einfache Alternative, etwa die Füße herunterzunehmen und leiser zu sein. So können die Jugendlichen nachgeben, ohne vor ihren Freunden das Gesicht zu verlieren.",
+     "proFa": [
+      "خودم را تحریک نمی‌کنم، آرام می‌مانم و فقط یکی از ما گفت‌وگو را پیش می‌برد.",
+      "با پیام من، مزاحمت را شرح می‌دهم بدون اینکه جوان‌ها را متهم یا توهین کنم.",
+      "کوتاه گوش می‌دهم، فاصله را حفظ می‌کنم و از تهدید، تماس بدنی و قدرت‌نمایی جلوی تماشاگران پرهیز می‌کنم.",
+      "سپس گزینه روشن و ساده‌ای می‌گویم، مثلاً پاها را پایین بگذارند و آرام‌تر باشند.",
+      "این‌طور جوان‌ها می‌توانند عقب بکشند بدون اینکه جلوی دوستانشان آبرویشان برود."
+     ],
+     "sd": "Zwei der Jugendlichen provozieren Sie laut auf Englisch und lachen über Ihre Dienstkleidung. Die anderen Fahrgäste schauen zu und die Stimmung wird angespannter.",
+     "sdFa": [
+      "دو نفر از جوان‌ها با صدای بلند به انگلیسی شما را تحریک می‌کنند و به لباس فرمتان می‌خندند.",
+      "مسافران دیگر نگاه می‌کنند و فضا پرتنش‌تر می‌شود."
+     ],
+     "sf": "دو نفر از جوان‌ها با صدای بلند به انگلیسی شما را تحریک می‌کنند و به لباس فرمتان می‌خندند. مسافران دیگر نگاه می‌کنند و فضا پرتنش‌تر می‌شود.",
+     "simple": "Ich bleibe ruhig und antworte nicht auf Beleidigungen oder Spott. Ich spreche langsam und respektvoll und erkläre kurz, welches Verhalten ich mir wünsche. Ich lasse die Jugendlichen ausreden und gebe ihnen eine einfache Wahl, damit sie ihr Gesicht wahren können.",
+     "simpleFa": [
+      "آرام می‌مانم و به توهین یا مسخره کردن پاسخ نمی‌دهم.",
+      "آهسته و محترمانه صحبت می‌کنم و کوتاه توضیح می‌دهم چه رفتاری می‌خواهم.",
+      "می‌گذارم جوان‌ها حرفشان را تمام کنند و انتخاب ساده‌ای به آن‌ها می‌دهم تا آبرویشان حفظ شود."
+     ],
+     "td": "Erläutern Sie drei Maßnahmen, um eine Verschärfung des Konflikts zu vermeiden.",
+     "tdFa": [
+      "سه اقدام برای جلوگیری از شدیدتر شدن درگیری را توضیح دهید."
+     ],
+     "terms": [
+      "Deeskalation",
+      "Provokation",
+      "Ich-Botschaft",
+      "Gesicht wahren",
+      "Machtkampf",
+      "Alternative"
+     ],
+     "tf": "سه اقدام برای جلوگیری از شدیدتر شدن درگیری را توضیح دهید.",
+     "trap": "Zurückzuspötteln oder vor den anderen Fahrgästen mit Strafen zu drohen, verschärft den Konflikt.",
+     "trapFa": [
+      "مسخره کردن متقابل یا تهدید به مجازات جلوی مسافران دیگر درگیری را شدیدتر می‌کند."
+     ]
+    },
+    {
+     "c": [
+      "autoritaet|respekt|ordnung",
+      "abschreckung|erkannt werden|kontrolle",
+      "spott|laecherlich|gruppe",
+      "provokation|herausforderung|machtkampf",
+      "vertrauen|ansprechpartner|hilfe",
+      "angst|polizei|strafe"
+     ],
+     "id": "s26sb3",
+     "label": "3",
+     "mf": "لباس فرم هم می‌تواند احترام و بازدارندگی بیاورد، هم در گروه جوان‌ها مسخره و قدرت‌نمایی ایجاد کند و هم برای مسافر نشانه کمک باشد.",
+     "points": 12,
+     "pro": "Eine gepflegte Uniform kann Autorität und Ordnung zeigen und manche Jugendliche von Regelverstößen abschrecken. Auffällige Farben wie Signalgelb machen die Sicherheitskraft gut erkennbar und geben Fahrgästen Vertrauen und einen Ansprechpartner. In einer Gruppe kann dieselbe Kleidung jedoch Spott auslösen, weil Witzigkeit vor Freunden Anerkennung bringt. Sie kann auch als Herausforderung wirken und einen Machtkampf auslösen, wenn Jugendliche sich kontrolliert oder bevormundet fühlen. Deshalb entscheidet das ruhige Verhalten der Person mit, ob die Kleidung beruhigt oder provoziert.",
+     "proFa": [
+      "لباس فرم مرتب می‌تواند اقتدار و نظم را نشان دهد و بعضی جوان‌ها را از شکستن قوانین بازدارد.",
+      "رنگ‌های چشمگیر مثل زرد شب‌رنگ نیروی امنیتی را خوب قابل شناسایی می‌کند و به مسافران اعتماد و یک طرف صحبت می‌دهد.",
+      "اما همان لباس در یک گروه می‌تواند مسخره کردن را تحریک کند، چون بامزه بودن جلوی دوستان تحسین می‌آورد.",
+      "همچنین می‌تواند مثل یک چالش عمل کند و قدرت‌نمایی راه بیندازد، وقتی جوان‌ها احساس کنترل شدن یا تحقیر شدن می‌کنند.",
+      "برای همین رفتار آرام خود فرد هم تعیین می‌کند که لباس آرام‌کننده باشد یا تحریک‌کننده."
+     ],
+     "sd": "Die Jugendlichen machen sich über Ihre Uniform und besonders über die signalgelben Schultern lustig. Sie rufen laut und suchen die Aufmerksamkeit der anderen Fahrgäste.",
+     "sdFa": [
+      "جوان‌ها لباس فرم شما و به‌ویژه شانه‌های زرد شب‌رنگ را مسخره می‌کنند.",
+      "با صدای بلند داد می‌زنند و دنبال توجه مسافران دیگر هستند."
+     ],
+     "sf": "جوان‌ها لباس فرم شما و به‌ویژه شانه‌های زرد شب‌رنگ را مسخره می‌کنند. با صدای بلند داد می‌زنند و دنبال توجه مسافران دیگر هستند.",
+     "simple": "Dienstkleidung kann Respekt und Autorität ausstrahlen und abschreckend wirken. In der Gruppe kann sie aber auch Spott auslösen, weil ein Jugendlicher sich vor den Freunden beweisen will. Für andere Fahrgäste zeigt sie zugleich einen erkennbaren Ansprechpartner für Hilfe.",
+     "simpleFa": [
+      "لباس فرم می‌تواند احترام و اقتدار نشان دهد و اثر بازدارنده داشته باشد.",
+      "اما در گروه می‌تواند مسخره کردن را هم تحریک کند، چون یک جوان می‌خواهد جلوی دوستانش خودش را ثابت کند.",
+      "برای مسافران دیگر هم‌زمان یک فرد مشخص برای کمک گرفتن را نشان می‌دهد."
+     ],
+     "td": "Erläutern Sie anhand von vier Beispielen, wie Dienstkleidung auf Jugendliche wirken kann.",
+     "tdFa": [
+      "با چهار مثال توضیح دهید لباس فرم چه اثری می‌تواند روی جوان‌ها بگذارد."
+     ],
+     "terms": [
+      "Dienstkleidung",
+      "Autorität",
+      "Abschreckung",
+      "Signalgelb",
+      "Anerkennung",
+      "Ansprechpartner"
+     ],
+     "tf": "با چهار مثال توضیح دهید لباس فرم چه اثری می‌تواند روی جوان‌ها بگذارد.",
+     "trap": "Dienstkleidung allein schafft keine Autorität, wenn die Person unsicher, laut oder respektlos auftritt.",
+     "trapFa": [
+      "لباس فرم به‌تنهایی اقتدار نمی‌سازد، اگر خود فرد نامطمئن، پرصدا یا بی‌احترام رفتار کند."
+     ]
+    },
+    {
+     "c": [
+      "kurze saetze|langsam|deutlich sprechen",
+      "geduld|wiederholen|ruhig bleiben",
+      "abstand|nicht anfassen",
+      "nicht diskutieren|nicht belehren|keine vorwuerfe",
+      "eine anweisung|einfache wahl",
+      "gesundheit|uebelkeit|hilfe|notruf"
+     ],
+     "id": "s26sb4",
+     "label": "4",
+     "mf": "با مست‌ها آهسته و با جمله کوتاه حرف بزن، صبور باش، بحث و سرزنش نکن، فاصله بگیر و حال جسمی‌شان را زیر نظر داشته باش.",
+     "points": 8,
+     "pro": "Ich spreche langsam und deutlich und gebe immer nur eine einfache Anweisung auf einmal. Ich bleibe geduldig und wiederhole die Bitte ruhig, statt zu belehren oder Vorwürfe zu machen. Ich halte Abstand, berühre die Jugendlichen nicht und vermeide lange Diskussionen über Regeln. Ich beobachte, ob jemand blass wird, schwankt oder sich übergeben muss. Bei gesundheitlicher Gefahr oder Gewalt hole ich Hilfe und rufe bei Bedarf den Notruf.",
+     "proFa": [
+      "آهسته و واضح صحبت می‌کنم و هر بار فقط یک دستور ساده می‌دهم.",
+      "صبور می‌مانم و خواسته را آرام تکرار می‌کنم، به جای نصیحت کردن یا سرزنش کردن.",
+      "فاصله را حفظ می‌کنم، به جوان‌ها دست نمی‌زنم و از بحث طولانی درباره قوانین پرهیز می‌کنم.",
+      "زیر نظر می‌گیرم که آیا کسی رنگ‌پریده می‌شود، تلوتلو می‌خورد یا باید بالا بیاورد.",
+      "هنگام خطر جسمی یا خشونت کمک می‌خواهم و در صورت نیاز با شماره اضطراری تماس می‌گیرم."
+     ],
+     "sd": "Die drei Jugendlichen sind deutlich alkoholisiert, sprechen laut und reagieren nur langsam. Ihre Stimmung wechselt schnell zwischen Lachen und Gereiztheit.",
+     "sdFa": [
+      "هر سه جوان آشکارا مست‌اند، بلند حرف می‌زنند و فقط آهسته واکنش نشان می‌دهند.",
+      "حالشـان سریع بین خنده و عصبانیت عوض می‌شود."
+     ],
+     "sf": "هر سه جوان آشکارا مست‌اند، بلند حرف می‌زنند و فقط آهسته واکنش نشان می‌دهند. حالشان سریع بین خنده و عصبانیت عوض می‌شود.",
+     "simple": "Ich spreche langsam, deutlich und in kurzen Sätzen. Ich bleibe geduldig, wiederhole eine einfache Bitte und diskutiere nicht lange. Ich halte Abstand, fasse niemanden an und achte auf Übelkeit oder plötzliche Aggression.",
+     "simpleFa": [
+      "آهسته، واضح و با جمله‌های کوتاه صحبت می‌کنم.",
+      "صبور می‌مانم، یک خواسته ساده را تکرار می‌کنم و طولانی بحث نمی‌کنم.",
+      "فاصله را حفظ می‌کنم، به کسی دست نمی‌زنم و مراقب حالت تهوع یا پرخاشگری ناگهانی هستم."
+     ],
+     "td": "Beschreiben Sie vier Verhaltensweisen bei alkoholisierten Jugendlichen.",
+     "tdFa": [
+      "چهار شیوه رفتار در برابر جوان‌های مست را شرح دهید."
+     ],
+     "terms": [
+      "alkoholisiert",
+      "Geduld",
+      "Anweisung",
+      "Übelkeit",
+      "Aggression",
+      "Notruf"
+     ],
+     "tf": "چهار شیوه رفتار در برابر جوان‌های مست را شرح دهید.",
+     "trap": "Lange Erklärungen, Ironie und moralische Vorwürfe verstehen alkoholisierte Jugendliche oft falsch und reagieren gereizt.",
+     "trapFa": [
+      "جوان‌های مست توضیح طولانی، کنایه و سرزنش اخلاقی را اغلب اشتباه می‌فهمند و عصبی واکنش نشان می‌دهند."
+     ]
+    },
+    {
+     "c": [
+      "security service|security staff",
+      "feet off the seats|take your feet down",
+      "sing more quietly|stop singing so loudly",
+      "other passengers|disturbed|need some quiet",
+      "thank you|nice journey|have a good trip"
+     ],
+     "id": "s26sb5",
+     "label": "5",
+     "mf": "به انگلیسی خودت و وظیفه‌ات را معرفی کن، مؤدبانه پا از روی صندلی و آواز آرام‌تر بخواه، دلیل مزاحمت مسافران را بگو و سفر خوبی آرزو کن.",
+     "points": 10,
+     "pro": "\"Hello, my name is Iman Rashidi and I work for the security service on this train. My task is to keep all passengers safe and comfortable. Please take your feet off the seats and stop singing so loudly or sing much more quietly. Other passengers feel disturbed and need some quiet. Thank you for your understanding and I wish you a nice journey.\"",
+     "proFa": [
+      "سلام، اسم من ایمان رشیدی است و برای بخش امنیت در این قطار کار می‌کنم.",
+      "وظیفه من این است که همه مسافران امن و راحت باشند.",
+      "لطفاً پاهایتان را از روی صندلی‌ها بردارید و این‌قدر بلند نخوانید یا خیلی آرام‌تر بخوانید.",
+      "مسافران دیگر احساس مزاحمت می‌کنند و به کمی آرامش نیاز دارند.",
+      "از درک شما ممنونم و سفر خوبی برایتان آرزو می‌کنم."
+     ],
+     "sd": "Die Jugendlichen verstehen Deutsch nur schlecht und sprechen Englisch. Sie sollen ihre Füße von den Sitzen nehmen und leiser singen, damit andere Fahrgäste nicht gestört werden.",
+     "sdFa": [
+      "جوان‌ها آلمانی را فقط بد می‌فهمند و انگلیسی صحبت می‌کنند.",
+      "باید پاهایشان را از روی صندلی‌ها بردارند و آرام‌تر بخوانند تا مزاحم مسافران دیگر نشوند."
+     ],
+     "sf": "جوان‌ها آلمانی را فقط بد می‌فهمند و انگلیسی صحبت می‌کنند. باید پاهایشان را از روی صندلی‌ها بردارند و آرام‌تر بخوانند تا مزاحم مسافران دیگر نشوند.",
+     "simple": "\"Hello, I am Iman Rashidi from the security service and I look after safety on this train. Please take your feet off the seats and sing more quietly because other passengers feel disturbed. Thank you and have a nice journey.\"",
+     "simpleFa": [
+      "سلام، من ایمان رشیدی از بخش امنیت هستم و مراقب امنیت این قطارم.",
+      "لطفاً پاهایتان را از روی صندلی‌ها بردارید و آرام‌تر بخوانید، چون مسافران دیگر احساس مزاحمت می‌کنند.",
+      "ممنون و سفر خوبی داشته باشید."
+     ],
+     "td": "Formulieren Sie Ihre Ansprache auf Englisch in wörtlicher Rede und stellen Sie sich und Ihre Aufgabe vor.",
+     "tdFa": [
+      "صحبتتان را به انگلیسی و به صورت نقل‌قول مستقیم بنویسید و خودتان و وظیفه‌تان را معرفی کنید."
+     ],
+     "terms": [
+      "security service",
+      "passengers",
+      "disturbed",
+      "more quietly",
+      "nice journey"
+     ],
+     "tf": "صحبتتان را به انگلیسی و به صورت نقل‌قول مستقیم بنویسید و خودتان و وظیفه‌تان را معرفی کنید.",
+     "trap": "Befehle ohne Begrüßung, Vorstellung und Bitte wirken auf Englisch schnell unhöflich und provozierend.",
+     "trapFa": [
+      "دستور دادن بدون سلام، معرفی و خواهش مؤدبانه به انگلیسی سریع بی‌ادبانه و تحریک‌کننده به نظر می‌رسد."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s26versicherung",
+   "exam": "Sommer 2026 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte · Fall 2 Versicherung 42 von 50 Punkten sichtbar",
+   "title": "Fall 2: Versicherung, Empfang und Alarm",
+   "titleFa": "پرونده 2: شرکت بیمه، پذیرش و آلارم",
+   "tasks": [
+    {
+     "c": [
+      "ruhe bewahren|freundlich ansprechen",
+      "ursache pruefen|lage klaeren",
+      "tuer schliessen|sichern",
+      "leitstelle informieren|alarm zuruecksetzen",
+      "raucherbereich|hinweis ohne vorwurf",
+      "dokumentieren|bericht schreiben"
+     ],
+     "id": "s26vs1",
+     "label": "1",
+     "mf": "آرام علت آژیر را بررسی کن، کارمندها را بدون سرزنش صدا بزن، در را ببند، محل مجاز سیگار را نشان بده، مرکز کنترل را خبر کن و گزارش بنویس.",
+     "points": 10,
+     "pro": "Ich gehe ruhig zur alarmierten Tür und prüfe zuerst, ob eine echte Gefahr oder nur die geöffnete Tür die Ursache ist. Dann stelle ich mich vor und spreche die beiden Mitarbeiter freundlich und ohne Vorwurf an. Ich erkläre kurz, dass die gesicherte Notausgangstür geschlossen bleiben muss, und bitte sie, sie zu schließen. Ich zeige ihnen den erlaubten Raucherbereich und informiere die Leitstelle, damit der Alarm ordnungsgemäß zurückgesetzt wird. Zum Schluss prüfe ich die Tür erneut und dokumentiere Zeit, Ort, Personen und Ursache im Bericht.",
+     "proFa": [
+      "آرام به طرف دری که آژیر زده می‌روم و اول بررسی می‌کنم که خطر واقعی وجود دارد یا فقط در باز علت است.",
+      "بعد خودم را معرفی می‌کنم و با هر دو کارمند دوستانه و بدون سرزنش صحبت می‌کنم.",
+      "کوتاه توضیح می‌دهم که در خروجی اضطراری محافظت‌شده باید بسته بماند و از آن‌ها می‌خواهم آن را ببندند.",
+      "محل مجاز سیگار کشیدن را به آن‌ها نشان می‌دهم و مرکز کنترل را خبر می‌کنم تا آژیر درست بازنشانی شود.",
+      "در پایان در را دوباره بررسی می‌کنم و زمان، مکان، افراد و علت را در گزارش ثبت می‌کنم."
+     ],
+     "sd": "Um 7 Uhr löst eine gesicherte Notausgangstür in einem Versicherungsgebäude Alarm aus. Zwei Mitarbeiter haben die Tür zum Rauchen geöffnet und stehen noch dort.",
+     "sdFa": [
+      "ساعت ۷ یک در خروجی اضطراری محافظت‌شده در ساختمان یک بیمه آژیر را به صدا درمی‌آورد.",
+      "دو کارمند در را برای سیگار کشیدن باز کرده‌اند و هنوز آنجا ایستاده‌اند."
+     ],
+     "sf": "ساعت ۷ یک در خروجی اضطراری محافظت‌شده در ساختمان یک بیمه آژیر را به صدا درمی‌آورد. دو کارمند در را برای سیگار کشیدن باز کرده‌اند و هنوز آنجا ایستاده‌اند.",
+     "simple": "Ich gehe ruhig zur Tür, prüfe die Ursache und spreche die Mitarbeiter freundlich an. Ich bitte sie, die Tür zu schließen, und weise ohne Vorwurf auf den Raucherbereich hin. Danach informiere ich die Leitstelle, lasse den Alarm zurücksetzen und dokumentiere den Vorfall.",
+     "simpleFa": [
+      "آرام به طرف در می‌روم، علت را بررسی می‌کنم و با کارمندها دوستانه صحبت می‌کنم.",
+      "از آن‌ها می‌خواهم در را ببندند و بدون سرزنش محل سیگار کشیدن را نشان می‌دهم.",
+      "بعد مرکز کنترل را خبر می‌کنم، می‌گذارم آژیر بازنشانی شود و حادثه را ثبت می‌کنم."
+     ],
+     "td": "Erläutern Sie Ihr Vorgehen in fünf Handlungsschritten möglichst konfliktfrei.",
+     "tdFa": [
+      "روش کارتان را در پنج گام عملی و تا حد امکان بدون درگیری توضیح دهید."
+     ],
+     "terms": [
+      "Notausgangstür",
+      "Alarm",
+      "Leitstelle",
+      "Raucherbereich",
+      "dokumentieren",
+      "konfliktfrei"
+     ],
+     "tf": "روش کارتان را در پنج گام عملی و تا حد امکان بدون درگیری توضیح دهید.",
+     "trap": "Die Mitarbeiter laut zu beschuldigen oder den Alarm ohne Ursachenprüfung einfach zurückzusetzen, wäre falsch.",
+     "trapFa": [
+      "با صدای بلند کارمندها را متهم کردن یا بدون بررسی علت، آژیر را ساده بازنشانی کردن اشتباه است."
+     ]
+    },
+    {
+     "c": [
+      "sachinhalt|zutrittsberechtigung pruefen",
+      "selbstoffenbarung|meine aufgabe|ich muss",
+      "beziehung|respekt|augenhoehe|nicht verdaechtigen",
+      "appell|ausweis zeigen|bitte warten",
+      "freundlich|vorstellen|begruessung"
+     ],
+     "id": "s26vs2",
+     "label": "2",
+     "mf": "چهار سو: موضوع بررسی مجوز، نشان دادن وظیفه خودت، رابطه محترمانه بدون متهم کردن و خواسته روشن برای نشان دادن کارت یا صبر کردن.",
+     "points": 8,
+     "pro": "Ich begrüße die Person freundlich, stelle mich vor und bleibe auf Augenhöhe. Der Sachinhalt meiner Nachricht ist, dass ich die Zutrittsberechtigung für den Vorstandsbereich prüfen muss. In der Selbstoffenbarung zeige ich, dass dies meine Aufgabe ist und ich niemanden persönlich verdächtige. Auf der Beziehungsebene vermittle ich Respekt und Hilfsbereitschaft statt Misstrauen. Mein Appell lautet, mir bitte den Ausweis oder die Besucheranmeldung zu zeigen oder kurz am Empfang zu warten.",
+     "proFa": [
+      "با فرد دوستانه سلام می‌کنم، خودم را معرفی می‌کنم و هم‌سطح او می‌مانم.",
+      "محتوای موضوعی پیامم این است که باید مجوز ورود به بخش هیئت‌مدیره را بررسی کنم.",
+      "در خودافشایی نشان می‌دهم که این وظیفه من است و شخصاً به کسی مشکوک نیستم.",
+      "در سطح رابطه به جای بی‌اعتمادی، احترام و آمادگی برای کمک را منتقل می‌کنم.",
+      "درخواستم این است که لطفاً کارت شناسایی یا ثبت ملاقات را نشان دهد یا کوتاه در پذیرش صبر کند."
+     ],
+     "sd": "Im Bereich des Vorstands steht eine unbekannte Person ohne sichtbares Besucherschild. Sie müssen freundlich ihre Zutrittsberechtigung prüfen.",
+     "sdFa": [
+      "در بخش هیئت‌مدیره یک فرد ناشناس بدون کارت ملاقات‌کننده قابل مشاهده ایستاده است.",
+      "باید مؤدبانه مجوز ورود او را بررسی کنید."
+     ],
+     "sf": "در بخش هیئت‌مدیره یک فرد ناشناس بدون کارت ملاقات‌کننده قابل مشاهده ایستاده است. باید مؤدبانه مجوز ورود او را بررسی کنید.",
+     "simple": "Der Sachinhalt ist die Prüfung der Zutrittsberechtigung und die Selbstoffenbarung ist meine Pflicht für die Sicherheit. Auf der Beziehungsebene bleibe ich respektvoll und behandle die Person nicht wie einen Verdächtigen. Mein Appell ist die freundliche Bitte, den Ausweis zu zeigen oder kurz zu warten.",
+     "simpleFa": [
+      "محتوای موضوعی بررسی مجوز ورود است و خودافشایی، وظیفه من برای امنیت است.",
+      "در سطح رابطه محترمانه می‌مانم و با فرد مثل یک مظنون رفتار نمی‌کنم.",
+      "درخواست من خواهش مؤدبانه برای نشان دادن کارت شناسایی یا کمی صبر کردن است."
+     ],
+     "td": "Erläutern Sie Ihre Ansprache anhand des Kommunikationsmodells Vier Seiten einer Nachricht.",
+     "tdFa": [
+      "صحبتتان را بر اساس مدل ارتباطی چهار سوی یک پیام توضیح دهید."
+     ],
+     "terms": [
+      "Sachinhalt",
+      "Selbstoffenbarung",
+      "Beziehungsebene",
+      "Appell",
+      "Zutrittsberechtigung",
+      "Augenhöhe"
+     ],
+     "tf": "صحبتتان را بر اساس مدل ارتباطی چهار سوی یک پیام توضیح دهید.",
+     "trap": "Nur den Appell laut zu sagen und die Person wie einen Eindringling zu behandeln, zerstört die Beziehungsebene.",
+     "trapFa": [
+      "فقط درخواست را با صدای بلند گفتن و با فرد مثل یک متجاوز رفتار کردن، سطح رابطه را خراب می‌کند."
+     ]
+    },
+    {
+     "c": [
+      "panik|angst|kontrollverlust",
+      "paniksturm|kopflose flucht|menge",
+      "panikstarre|erstarrt|handlungsunfaehig",
+      "kontakt halten|sprechanlage|nicht allein lassen",
+      "ruhig sprechen|name|langsam atmen",
+      "hilfe unterwegs|techniker|kleine anweisungen|informationen geben"
+     ],
+     "id": "s26vs3",
+     "label": "3",
+     "mf": "وحشت یعنی ترس شدید و از دست دادن کنترل، هجوم وحشت‌زده فرار بی‌فکر جمعیت است و بی‌حرکتی وحشت یعنی خشک شدن و ناتوانی از عمل؛ با تماس دائم، صدای آرام، تنفس و خبر کمک فرد را آرام کن.",
+     "points": 14,
+     "pro": "Panik bedeutet starke Angst, bei der klares Denken und Kontrolle weitgehend verloren gehen. Beim Paniksturm flieht eine Menge kopflos in eine Richtung und kann Menschen niedertrampeln. Bei der Panikstarre erstarrt eine Person und kann trotz Gefahr kaum handeln oder antworten. Ich halte ständig Kontakt über die Sprechanlage, nenne meinen Namen, spreche langsam und bitte die Person, ruhig zu atmen und sich zu setzen. Ich informiere sie ehrlich über die alarmierte Hilfe, gebe nur kleine klare Anweisungen und lasse sie bis zur Befreiung nicht allein.",
+     "proFa": [
+      "وحشت یعنی ترس شدید که در آن فکر روشن و کنترل تا حد زیادی از دست می‌رود.",
+      "در هجوم وحشت‌زده یک جمعیت بی‌فکر به یک سمت فرار می‌کند و می‌تواند مردم را زیر پا له کند.",
+      "در بی‌حرکتی وحشت فرد خشکش می‌زند و با وجود خطر به‌سختی می‌تواند عمل کند یا پاسخ دهد.",
+      "دائم از طریق تلفن اضطراری تماس را حفظ می‌کنم، اسمم را می‌گویم، آهسته صحبت می‌کنم و از فرد می‌خواهم آرام نفس بکشد و بنشیند.",
+      "صادقانه او را از کمک خبرشده آگاه می‌کنم، فقط دستورهای کوچک و روشن می‌دهم و تا آزاد شدن تنهایش نمی‌گذارم."
+     ],
+     "sd": "Ein Aufzug bleibt stecken und eine eingeschlossene Person gerät in Panik. Sie rufen laut über die Notrufsprechanlage und schlagen gegen die Tür.",
+     "sdFa": [
+      "یک آسانسور گیر می‌کند و فرد گرفتار دچار وحشت می‌شود.",
+      "با صدای بلند از طریق تلفن اضطراری داد می‌زند و به در می‌کوبد."
+     ],
+     "sf": "یک آسانسور گیر می‌کند و فرد گرفتار دچار وحشت می‌شود. با صدای بلند از طریق تلفن اضطراری داد می‌زند و به در می‌کوبد.",
+     "simple": "Panik ist starke Angst mit Kontrollverlust, ein Paniksturm ist kopflose Flucht einer Menge und Panikstarre ist erstarrtes, handlungsunfähiges Verhalten. Ich halte über die Sprechanlage Kontakt, spreche ruhig und lasse die Person langsam atmen. Ich erkläre, dass Hilfe unterwegs ist, gebe kleine Anweisungen und bleibe bis zur Befreiung im Gespräch.",
+     "simpleFa": [
+      "وحشت ترس شدید همراه با از دست دادن کنترل است، هجوم وحشت‌زده فرار بی‌فکر یک جمعیت است و بی‌حرکتی وحشت رفتار خشک‌شده و ناتوان از عمل است.",
+      "از طریق تلفن اضطراری تماس را حفظ می‌کنم، آرام صحبت می‌کنم و می‌گذارم فرد آهسته نفس بکشد.",
+      "توضیح می‌دهم که کمک در راه است، دستورهای کوچک می‌دهم و تا آزاد شدن در گفت‌وگو می‌مانم."
+     ],
+     "td": "Erklären Sie Panik, Paniksturm und Panikstarre. Beschreiben Sie danach fünf Schritte zur Beruhigung der Person.",
+     "tdFa": [
+      "وحشت، هجوم وحشت‌زده و بی‌حرکتی ناشی از وحشت را توضیح دهید.",
+      "بعد پنج گام برای آرام کردن فرد را شرح دهید."
+     ],
+     "terms": [
+      "Panik",
+      "Paniksturm",
+      "Panikstarre",
+      "Notrufsprechanlage",
+      "Kontrollverlust",
+      "Befreiung"
+     ],
+     "tf": "وحشت، هجوم وحشت‌زده و بی‌حرکتی ناشی از وحشت را توضیح دهید. بعد پنج گام برای آرام کردن فرد را شرح دهید.",
+     "trap": "Der Person falsche Zeitangaben zu versprechen oder sie lange ohne Kontakt zu lassen, verstärkt ihre Panik.",
+     "trapFa": [
+      "قول دادن زمان اشتباه به فرد یا مدت طولانی بدون تماس گذاشتن او وحشتش را بیشتر می‌کند."
+     ]
+    },
+    {
+     "c": [
+      "unfallstelle sichern|absperren|warnweste",
+      "verletzte pruefen|erste hilfe|notruf",
+      "fahrzeug sichern|motor aus|handbremse",
+      "verkehr umleiten|fahrer informieren",
+      "leitstelle|polizei informieren",
+      "zeugen|daten|fotos|dokumentieren|schaden aufnehmen"
+     ],
+     "id": "s26vs4",
+     "label": "4",
+     "mf": "محل حادثه را ایمن و مسدود کن، مصدوم را بررسی و کمک اولیه بده، در صورت نیاز اورژانس و مرکز کنترل را خبر کن، ترافیک را هدایت کن و خسارت و شاهدها را ثبت کن.",
+     "points": 10,
+     "pro": "Ich ziehe eine Warnweste an, sichere die Unfallstelle und sperre den Gefahrenbereich ab. Ich prüfe, ob der Fahrer oder andere Personen verletzt sind, und leiste bei Bedarf Erste Hilfe. Bei Verletzungen oder größerer Gefahr rufe ich den Notruf und informiere die Leitstelle. Ich bitte den Fahrer, den Motor auszuschalten und die Handbremse anzuziehen, und leite wartende Autos sicher um. Zum Schluss nehme ich Fahrzeug- und Personendaten sowie Zeugen auf, fotografiere den Schaden und schreibe einen Bericht, ohne Schuld zuzuweisen.",
+     "proFa": [
+      "جلیقه هشدار می‌پوشم، محل حادثه را ایمن می‌کنم و محدوده خطر را می‌بندم.",
+      "بررسی می‌کنم راننده یا افراد دیگر مصدوم‌اند یا نه و در صورت نیاز کمک اولیه می‌دهم.",
+      "هنگام مصدومیت یا خطر بزرگتر با شماره اضطراری تماس می‌گیرم و مرکز کنترل را خبر می‌کنم.",
+      "از راننده می‌خواهم موتور را خاموش کند و ترمز دستی را بکشد و ماشین‌های منتظر را امن هدایت می‌کنم.",
+      "در پایان مشخصات خودرو و افراد و شاهدها را ثبت می‌کنم، از خسارت عکس می‌گیرم و بدون تعیین مقصر گزارش می‌نویسم."
+     ],
+     "sd": "In der Tiefgarage ist ein Auto gegen die geschlossene Schranke gefahren. Der Fahrer sitzt noch im Fahrzeug und andere Autos warten dahinter.",
+     "sdFa": [
+      "در پارکینگ زیرزمینی یک ماشین به راه‌بند بسته کوبیده است.",
+      "راننده هنوز در خودرو نشسته و ماشین‌های دیگر پشت آن منتظرند."
+     ],
+     "sf": "در پارکینگ زیرزمینی یک ماشین به راه‌بند بسته کوبیده است. راننده هنوز در خودرو نشسته و ماشین‌های دیگر پشت آن منتظرند.",
+     "simple": "Ich sichere die Unfallstelle, sperre den Bereich ab und leite andere Autos um. Ich prüfe, ob der Fahrer verletzt ist, leiste bei Bedarf Erste Hilfe und rufe den Notruf. Danach informiere ich Leitstelle und Polizei und dokumentiere Schaden, Zeugen und Fahrzeugdaten.",
+     "simpleFa": [
+      "محل حادثه را ایمن می‌کنم، محدوده را می‌بندم و ماشین‌های دیگر را به مسیر دیگری هدایت می‌کنم.",
+      "بررسی می‌کنم راننده مصدوم است یا نه، در صورت نیاز کمک اولیه می‌دهم و با شماره اضطراری تماس می‌گیرم.",
+      "بعد مرکز کنترل و پلیس را خبر می‌کنم و خسارت، شاهدها و مشخصات خودرو را ثبت می‌کنم."
+     ],
+     "td": "Beschreiben Sie fünf Maßnahmen an der Unfallstelle.",
+     "tdFa": [
+      "پنج اقدام در محل حادثه را شرح دهید."
+     ],
+     "terms": [
+      "Unfallstelle",
+      "Warnweste",
+      "Erste Hilfe",
+      "Notruf",
+      "Zeugen",
+      "Schaden aufnehmen"
+     ],
+     "tf": "پنج اقدام در محل حادثه را شرح دهید.",
+     "trap": "Zuerst über Schuld und Kosten zu streiten, statt Menschen und Unfallstelle zu sichern, ist falsch.",
+     "trapFa": [
+      "اول درباره مقصر و هزینه بحث کردن، به جای ایمن کردن مردم و محل حادثه، اشتباه است."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s26bootsmesse",
+   "exam": "Sommer 2026 · Teil 1 · Bereich 2 Recht · 90 Min. · 100 Punkte · Fall 1 Bootsmesse 50 Punkte",
+   "title": "Fall 1: Bootsmesse in der Nachtschicht",
+   "titleFa": "پرونده 1: نمایشگاه قایق در شیفت شب",
+   "tasks": [
+    {
+     "c": [
+      "diebstahl|242",
+      "besonders schwerer fall|243|einbruch",
+      "wegnahme|zueignungsabsicht",
+      "sachbeschaedigung|303",
+      "hausfriedensbruch|123",
+      "fremde bewegliche sache"
+     ],
+     "id": "s26rb1",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 1 Bootsmesse Container",
+     "mf": "مرد دستگاه‌های متعلق به دیگری را با قصد تصاحب برداشته، برای این کار به کانتینر دستبرد زده و در را خراب کرده است؛ بنابراین سرقت در حالت به‌ویژه سنگین، تخریب مال و در صورت وجود شرایط، ورود غیرمجاز مطرح است.",
+     "points": 12,
+     "pro": "Nach Paragraph 242 StGB liegt Diebstahl vor, weil der Mann fremde bewegliche Sachen in Zueignungsabsicht weggenommen hat. Paragraph 243 StGB ist erfüllt, weil er zur Tat in einen umschlossenen Raum eingebrochen ist. Das gewaltsame Öffnen der Tür ist eine Sachbeschädigung nach Paragraph 303 StGB. Ein Hausfriedensbruch nach Paragraph 123 StGB kommt hinzu, wenn der Container ein befriedetes Besitztum war und er ohne Erlaubnis eindrang.",
+     "proFa": [
+      "بر اساس ماده ۲۴۲ قانون مجازات، سرقت وجود دارد، چون مرد اموال منقول متعلق به دیگری را با قصد تصاحب برداشته است.",
+      "ماده ۲۴۳ قانون مجازات محقق است، چون او برای انجام جرم به یک فضای محصور دستبرد زده است.",
+      "باز کردن در با زور، تخریب مال بر اساس ماده ۳۰۳ قانون مجازات است.",
+      "ورود غیرمجاز بر اساس ماده ۱۲۳ قانون مجازات نیز اضافه می‌شود، اگر کانتینر ملک محصور بوده و او بدون اجازه وارد شده باشد."
+     ],
+     "sd": "In der Nachtschicht auf der Bootsmesse wurde die Tür eines Containers gewaltsam geöffnet. Ein Mann floh mit zwei Kartons mit Navigationsgeräten.",
+     "sdFa": [
+      "در شیفت شب نمایشگاه قایق، درِ یک کانتینر با زور باز شد.",
+      "مردی با دو کارتن دستگاه ناوبری فرار کرد."
+     ],
+     "sf": "در شیفت شب نمایشگاه قایق، درِ یک کانتینر با زور باز شد. مردی با دو کارتن دستگاه ناوبری فرار کرد.",
+     "simple": "Der Mann hat fremde Geräte weggenommen und wollte sie behalten. Er ist dafür in den Container eingebrochen und hat die Tür beschädigt. Das ist Diebstahl in einem besonders schweren Fall.",
+     "simpleFa": [
+      "مرد دستگاه‌های متعلق به دیگری را برداشت و می‌خواست آن‌ها را نگه دارد.",
+      "او برای این کار به کانتینر دستبرد زد و در را خراب کرد.",
+      "این سرقت در یک حالت به‌ویژه سنگین است."
+     ],
+     "td": "Bewerten Sie das Verhalten des Mannes strafrechtlich. Prüfen Sie Diebstahl, einen besonders schweren Fall, Hausfriedensbruch und Sachbeschädigung.",
+     "tdFa": [
+      "رفتار مرد را از نظر کیفری ارزیابی کنید.",
+      "سرقت، حالت به‌ویژه سنگین، ورود غیرمجاز و تخریب مال را بررسی کنید."
+     ],
+     "terms": [
+      "Diebstahl",
+      "besonders schwerer Fall",
+      "Einbruch",
+      "Sachbeschädigung",
+      "Hausfriedensbruch",
+      "Zueignungsabsicht"
+     ],
+     "tf": "رفتار مرد را از نظر کیفری ارزیابی کنید. سرقت، حالت به‌ویژه سنگین، ورود غیرمجاز و تخریب مال را بررسی کنید.",
+     "trap": "Die zwei Kartons machen aus dem Diebstahl allein noch keinen Raub, weil keine Gewalt gegen eine Person angewendet wurde.",
+     "trapFa": [
+      "دو کارتن به‌تنهایی سرقت را به سرقت مسلحانه یا زورگیری تبدیل نمی‌کند، چون علیه هیچ شخصی خشونت به کار نرفته است."
+     ]
+    },
+    {
+     "c": [
+      "raeuberischer diebstahl|252",
+      "frische tat|auf frischer tat betroffen",
+      "gewalt|schlagen|stossen",
+      "beute erhalten|besitz erhalten",
+      "koerperverletzung|223"
+     ],
+     "id": "s26rb2",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 2 Frau mit Diebesgut",
+     "mf": "زن هنگام فرار با کالای دزدی دستگیر شد و برای نگه داشتن کالا داوطلب را زد و هل داد؛ این سرقت همراه با خشونت پس از سرقت و نیز ضرب‌وجرح است.",
+     "points": 7,
+     "pro": "Nach Paragraph 252 StGB liegt räuberischer Diebstahl vor, weil die Frau auf frischer Tat betroffen war. Sie wendete Gewalt gegen den Kandidaten an, um sich den Besitz der gestohlenen Waren zu erhalten. Der Schlag und der Stoß erfüllen außerdem die Körperverletzung nach Paragraph 223 StGB, wenn sie Schmerzen oder eine Gesundheitsschädigung verursachten. Ein Raub nach Paragraph 249 StGB liegt nicht vor, weil die Gewalt erst nach der Wegnahme zur Sicherung der Beute eingesetzt wurde.",
+     "proFa": [
+      "بر اساس ماده ۲۵۲ قانون مجازات، سرقت همراه با خشونت پس از سرقت وجود دارد، چون زن در حال ارتکاب تازه جرم گرفتار شده بود.",
+      "او علیه داوطلب خشونت به کار برد تا مالکیت کالاهای دزدیده‌شده را برای خود حفظ کند.",
+      "ضربه و هل دادن همچنین ضرب‌وجرح بر اساس ماده ۲۲۳ قانون مجازات را محقق می‌کند، اگر باعث درد یا آسیب به سلامتی شده باشد.",
+      "زورگیری بر اساس ماده ۲۴۹ قانون مجازات وجود ندارد، چون خشونت تازه پس از برداشتن کالا و برای حفظ غنیمت به کار رفته است."
+     ],
+     "sd": "Eine Frau floh mit gerade gestohlenen Waren vom Gelände. Als der Kandidat sie festhalten wollte, schlug und stieß sie ihn, um die Waren zu behalten.",
+     "sdFa": [
+      "زنی با کالاهای تازه دزدیده‌شده از محوطه فرار کرد.",
+      "وقتی داوطلب خواست او را نگه دارد، زن او را زد و هل داد تا کالاها را نگه دارد."
+     ],
+     "sf": "زنی با کالاهای تازه دزدیده‌شده از محوطه فرار کرد. وقتی داوطلب خواست او را نگه دارد، زن او را زد و هل داد تا کالاها را نگه دارد.",
+     "simple": "Die Frau hatte die Waren schon gestohlen und wollte damit fliehen. Sie schlug den Kandidaten, damit er sie nicht aufhält und sie die Waren behält. Das ist räuberischer Diebstahl und auch Körperverletzung.",
+     "simpleFa": [
+      "زن کالاها را قبلاً دزدیده بود و می‌خواست با آن‌ها فرار کند.",
+      "او داوطلب را زد تا جلوی او را نگیرد و کالاها را نگه دارد.",
+      "این سرقت همراه با خشونت پس از سرقت و همچنین ضرب‌وجرح است."
+     ],
+     "td": "Bewerten Sie das Verhalten der Frau strafrechtlich. Prüfen Sie räuberischen Diebstahl und Körperverletzung.",
+     "tdFa": [
+      "رفتار زن را از نظر کیفری ارزیابی کنید.",
+      "سرقت همراه با خشونت پس از سرقت و ضرب‌وجرح را بررسی کنید."
+     ],
+     "terms": [
+      "räuberischer Diebstahl",
+      "auf frischer Tat betroffen",
+      "Gewalt",
+      "Beute erhalten",
+      "Körperverletzung"
+     ],
+     "tf": "رفتار زن را از نظر کیفری ارزیابی کنید. سرقت همراه با خشونت پس از سرقت و ضرب‌وجرح را بررسی کنید.",
+     "trap": "Entscheidend ist die Gewalt zur Erhaltung der Beute nach der Tat und nicht eine Gewalt zur Wegnahme selbst.",
+     "trapFa": [
+      "نکته تعیین‌کننده، خشونت برای حفظ غنیمت پس از جرم است و نه خشونت برای خودِ برداشتن کالا."
+     ]
+    },
+    {
+     "c": [
+      "paragraph 127 stpo|127 stpo",
+      "vorlaeufige festnahme",
+      "frische tat",
+      "identitaet|fluchtverdacht",
+      "verhaeltnismaessig|polizei uebergeben"
+     ],
+     "id": "s26rb3",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 3 Festhalten ohne Ausweis",
+     "mf": "بر اساس ماده ۱۲۷ قانون آیین دادرسی کیفری، هر کس می‌تواند شخصی را که در حال ارتکاب تازه جرم گرفتار شده و هویتش معلوم نیست یا بیم فرارش می‌رود، به‌طور موقت و متناسب تا رسیدن پلیس نگه دارد.",
+     "points": 6,
+     "pro": "Paragraph 127 StPO erlaubt jedem die vorläufige Festnahme, wenn jemand auf frischer Tat betroffen oder verfolgt wird. Zusätzlich muss Fluchtverdacht bestehen oder die Identität muss nicht sofort feststellbar sein. Hier war die Frau ohne Ausweis und wollte mit den Waren fliehen, sodass beide Gründe vorlagen. Das Festhalten muss verhältnismäßig bleiben, kurz dauern und sofort der Polizei übergeben werden.",
+     "proFa": [
+      "ماده ۱۲۷ قانون آیین دادرسی کیفری به هر کس اجازه بازداشت موقت می‌دهد، وقتی شخصی در حال ارتکاب تازه جرم گرفتار یا تعقیب شود.",
+      "علاوه بر آن باید بیم فرار وجود داشته باشد یا هویت او فوراً قابل تشخیص نباشد.",
+      "در اینجا زن بدون کارت شناسایی بود و می‌خواست با کالاها فرار کند، پس هر دو دلیل وجود داشت.",
+      "نگه داشتن باید متناسب بماند، کوتاه باشد و او فوراً به پلیس تحویل داده شود."
+     ],
+     "sd": "Die festgehaltene Frau hatte keinen Personalausweis bei sich. Die Polizei war gerufen, aber noch nicht eingetroffen.",
+     "sdFa": [
+      "زن نگه‌داشته‌شده کارت شناسایی همراه نداشت.",
+      "پلیس خبر شده بود، اما هنوز نرسیده بود."
+     ],
+     "sf": "زن بازداشت‌شده کارت شناسایی همراه نداشت. پلیس خبر شده بود، اما هنوز نرسیده بود.",
+     "simple": "Jeder darf eine Person vorläufig festnehmen, die gerade eine Straftat begangen hat. Die Frau wurde auf frischer Tat betroffen und ihre Identität war unbekannt. Sie darf nur kurz und verhältnismäßig bis zur Polizei festgehalten werden.",
+     "simpleFa": [
+      "هر کس می‌تواند شخصی را که تازه جرمی مرتکب شده است به‌طور موقت بازداشت کند.",
+      "زن در حال ارتکاب تازه جرم گرفتار شده بود و هویتش معلوم نبود.",
+      "او فقط مدت کوتاهی و به‌صورت متناسب تا رسیدن پلیس می‌تواند نگه داشته شود."
+     ],
+     "td": "Nennen Sie die Rechtsgrundlage für das Festhalten der Frau bis zum Eintreffen der Polizei. Begründen Sie kurz, warum das Festhalten erlaubt ist.",
+     "tdFa": [
+      "مبنای قانونی نگه داشتن زن تا رسیدن پلیس را نام ببرید.",
+      "کوتاه توضیح دهید چرا نگه داشتن او مجاز است."
+     ],
+     "terms": [
+      "Paragraph 127 StPO",
+      "vorläufige Festnahme",
+      "frische Tat",
+      "Fluchtverdacht",
+      "Identität feststellen",
+      "verhältnismäßig"
+     ],
+     "tf": "مبنای قانونی نگه داشتن زن تا رسیدن پلیس را نام ببرید. کوتاه توضیح دهید چرا نگه داشتن او مجاز است.",
+     "trap": "Paragraph 127 StPO erlaubt kein langes Einsperren oder Verhören, sondern nur das vorläufige Festhalten bis zur Polizei.",
+     "trapFa": [
+      "ماده ۱۲۷ قانون آیین دادرسی کیفری حبس طولانی یا بازجویی را اجازه نمی‌دهد، بلکه فقط نگه داشتن موقت تا رسیدن پلیس را اجازه می‌دهد."
+     ]
+    },
+    {
+     "c": [
+      "freiheitsberaubung|239",
+      "einsperren|eingesperrt",
+      "vorsaetzlich|absichtlich",
+      "nicht verlassen koennen|bewegungsfreiheit",
+      "ohne rechtfertigung"
+     ],
+     "id": "s26rb4",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 4 Kellnerin im Imbisswagen",
+     "mf": "همکار پیشخدمت را عمداً حبس کرد و او نمی‌توانست خودش بیرون بیاید؛ این سلب آزادی است و آزاد شدن سریع او جرم کامل‌شده را از بین نمی‌برد.",
+     "points": 7,
+     "pro": "Nach Paragraph 239 StGB liegt Freiheitsberaubung vor, weil der Kollege die Kellnerin einsperrte. Er handelte vorsätzlich und ohne Rechtfertigung, da sie den Imbisswagen nicht aus eigener Kraft verlassen konnte. Dass Vivi Grauner sie bald befreite, beseitigt die vollendete Tat nicht und kann nur die Dauer verkürzen. Eine Nötigung nach Paragraph 240 StGB tritt hinter der spezielleren Freiheitsberaubung zurück.",
+     "proFa": [
+      "بر اساس ماده ۲۳۹ قانون مجازات، سلب آزادی وجود دارد، چون همکار پیشخدمت را حبس کرد.",
+      "او عمداً و بدون توجیه قانونی عمل کرد، چون پیشخدمت نمی‌توانست با نیروی خودش واگن خوراکی را ترک کند.",
+      "اینکه ویوی گراونر او را زود آزاد کرد، جرم کامل‌شده را از بین نمی‌برد و فقط می‌تواند مدت آن را کوتاه کند.",
+      "اجبار بر اساس ماده ۲۴۰ قانون مجازات در برابر سلب آزادی که عنوان خاص‌تر است عقب می‌نشیند."
+     ],
+     "sd": "Ein Kollege sperrte eine Kellnerin absichtlich in einem Imbisswagen ein. Der Schlüssel steckte außen, und die Kollegin Vivi Grauner schloss die Tür wieder auf.",
+     "sdFa": [
+      "همکاری یک پیشخدمت زن را عمداً در یک واگن خوراکی حبس کرد.",
+      "کلید بیرون بود و همکار، ویوی گراونر، در را دوباره باز کرد."
+     ],
+     "sf": "همکاری یک پیشخدمت زن را عمداً در یک واگن خوراکی حبس کرد. کلید بیرون بود و همکار، ویوی گراونر، در را دوباره باز کرد.",
+     "simple": "Der Kollege hat die Kellnerin absichtlich eingesperrt. Sie konnte den Wagen nicht selbst verlassen. Das ist Freiheitsberaubung.",
+     "simpleFa": [
+      "همکار پیشخدمت را عمداً حبس کرد.",
+      "او نمی‌توانست خودش از واگن بیرون بیاید.",
+      "این سلب آزادی است."
+     ],
+     "td": "Bewerten Sie das Verhalten des Kollegen strafrechtlich.",
+     "tdFa": [
+      "رفتار همکار را از نظر کیفری ارزیابی کنید."
+     ],
+     "terms": [
+      "Freiheitsberaubung",
+      "einsperren",
+      "vorsätzlich",
+      "Bewegungsfreiheit",
+      "ohne Rechtfertigung"
+     ],
+     "tf": "رفتار همکار را از نظر کیفری ارزیابی کنید.",
+     "trap": "Auch ein kurzes Einsperren ist Freiheitsberaubung, wenn das Opfer den Raum nicht selbst verlassen kann.",
+     "trapFa": [
+      "حبس کوتاه هم سلب آزادی است، اگر قربانی نتواند خودش از فضا بیرون بیاید."
+     ]
+    },
+    {
+     "c": [
+      "sachbeschaedigung|303",
+      "rechtfertigender notstand|paragraph 34|34 stgb",
+      "gegenwaertige gefahr",
+      "abwaegung|ueberwiegt wesentlich",
+      "milderes mittel|erforderlich",
+      "nicht rechtswidrig|gerechtfertigt"
+     ],
+     "id": "s26rb5",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 5 Fahrerloses Auto",
+     "mf": "خسارت بدنه در ابتدا تخریب مال است، اما همکار برای جلوگیری از خطر فوری و تصادف سنگین عمل کرده و منفعت حفظ جان بر خسارت مالی غلبه دارد؛ پس رفتار او با ضرورت توجیه‌کننده قانونی است.",
+     "points": 12,
+     "pro": "Die Blechschäden erfüllen zunächst den Tatbestand der Sachbeschädigung nach Paragraph 303 StGB. Es bestand jedoch eine gegenwärtige Gefahr für Leben und Gesundheit der Verkehrsteilnehmer durch das führerlose Auto. Nach Paragraph 34 StGB ist die Tat gerechtfertigt, wenn das geschützte Interesse das beeinträchtigte Interesse wesentlich überwiegt. Die Abwendung eines schweren Unfalls überwiegt den bloßen Blechschaden, und ein milderes Mittel war in der Eile nicht erkennbar. Deshalb handelt der Kollege nicht rechtswidrig und macht sich nicht strafbar.",
+     "proFa": [
+      "خسارت‌های بدنه در ابتدا عنوان تخریب مال بر اساس ماده ۳۰۳ قانون مجازات را محقق می‌کند.",
+      "با این حال خودروی بدون راننده خطر فوری برای جان و سلامتی شرکت‌کنندگان در ترافیک ایجاد کرده بود.",
+      "بر اساس ماده ۳۴ قانون مجازات، عمل توجیه شده است اگر منفعت حفظ‌شده به‌طور اساسی بر منفعت آسیب‌دیده غلبه کند.",
+      "جلوگیری از یک تصادف سنگین بر خسارت صرف بدنه غلبه دارد و در آن عجله وسیله ملایم‌تری دیده نمی‌شد.",
+      "بنابراین همکار غیرقانونی عمل نکرده و مجازات نمی‌شود."
+     ],
+     "sd": "Ein führerloses Auto rollte auf eine stark befahrene Straße zu. Ein Kollege stellte einen Abfallcontainer in den Weg und stoppte das Auto, wobei Blechschäden entstanden.",
+     "sdFa": [
+      "یک خودروی بدون راننده به سوی خیابانی پرتردد حرکت می‌کرد.",
+      "همکاری یک کانتینر زباله را سر راه گذاشت و خودرو را متوقف کرد و در این میان خسارت بدنه ایجاد شد."
+     ],
+     "sf": "یک خودروی بدون راننده به سوی خیابانی پرتردد حرکت می‌کرد. همکاری یک کانتینر زباله را سر راه گذاشت و خودرو را متوقف کرد و در این میان خسارت بدنه ایجاد شد.",
+     "simple": "Der Kollege hat fremdes Eigentum beschädigt, als er das Auto stoppte. Er tat dies aber, um einen schweren Unfall auf der Straße zu verhindern. Darum ist sein Verhalten durch Notstand gerechtfertigt.",
+     "simpleFa": [
+      "همکار هنگام متوقف کردن خودرو به مال دیگری خسارت زد.",
+      "اما او این کار را کرد تا از یک تصادف سنگین در خیابان جلوگیری کند.",
+      "به همین دلیل رفتار او به علت ضرورت توجیه شده است."
+     ],
+     "td": "Bewerten Sie das Verhalten des Kollegen strafrechtlich. Prüfen Sie Sachbeschädigung und einen Rechtfertigungsgrund.",
+     "tdFa": [
+      "رفتار همکار را از نظر کیفری ارزیابی کنید.",
+      "تخریب مال و یک دلیل توجیه‌کننده را بررسی کنید."
+     ],
+     "terms": [
+      "Sachbeschädigung",
+      "rechtfertigender Notstand",
+      "gegenwärtige Gefahr",
+      "Abwägung",
+      "milderes Mittel",
+      "gerechtfertigt"
+     ],
+     "tf": "رفتار همکار را از نظر کیفری ارزیابی کنید. تخریب مال و یک دلیل توجیه‌کننده را بررسی کنید.",
+     "trap": "Notstand rechtfertigt nur das verhältnismäßige und notwendige Mittel und erlaubt keine übermäßige Zerstörung.",
+     "trapFa": [
+      "ضرورت فقط وسیله متناسب و لازم را توجیه می‌کند و تخریب بیش از حد را اجازه نمی‌دهد."
+     ]
+    },
+    {
+     "c": [
+      "amtsanmassung|132",
+      "polizeibeamter ausgeben|als polizist ausgeben",
+      "unbefugt|oeffentliches amt",
+      "personalausweis verlangen|amtliche aufnahme",
+      "amtshandlung|amtstraeger"
+     ],
+     "id": "s26rb6",
+     "label": "Sommer 2026 Recht Teil 1 Fall 1 Aufgabe 6 Falscher Polizeibeamter",
+     "mf": "مرد به دروغ خود را مأمور پلیس معرفی کرد و در این نقش کارت شناسایی را برای ثبت رسمی خواست؛ این غصب عنوان و سمت رسمی است.",
+     "points": 6,
+     "pro": "Nach Paragraph 132 StGB liegt Amtsanmaßung vor, weil der Passant sich unbefugt mit der Ausübung eines öffentlichen Amtes befasste. Er gab sich als Polizeibeamter aus und verlangte den Personalausweis zur amtlichen Aufnahme. Damit nahm er eine Handlung vor, die nur ein echter Amtsträger vornehmen darf. Dass Vivi Grauner den Ausweis freiwillig herausgab, ändert an der Täuschung über seine Amtsstellung nichts.",
+     "proFa": [
+      "بر اساس ماده ۱۳۲ قانون مجازات، غصب سمت رسمی وجود دارد، چون رهگذر بدون اجازه به اعمال یک سمت عمومی پرداخت.",
+      "او خود را مأمور پلیس معرفی کرد و کارت شناسایی را برای ثبت رسمی خواست.",
+      "با این کار عملی انجام داد که فقط یک مأمور رسمی واقعی می‌تواند انجام دهد.",
+      "اینکه ویوی گراونر کارت را داوطلبانه داد، چیزی در فریب درباره سمت رسمی او تغییر نمی‌دهد."
+     ],
+     "sd": "Ein Passant gab sich fälschlich als Polizeibeamter aus und verlangte von Vivi Grauner ihren Personalausweis zur amtlichen Aufnahme. Sie gab ihm den Ausweis, obwohl er kein Polizeibeamter war.",
+     "sdFa": [
+      "رهگذری به دروغ خود را مأمور پلیس معرفی کرد و برای ثبت رسمی کارت شناسایی ویوی گراونر را خواست.",
+      "او کارت را به وی داد، با اینکه مأمور پلیس نبود."
+     ],
+     "sf": "رهگذری به دروغ خود را مأمور پلیس معرفی کرد و برای ثبت رسمی کارت شناسایی ویوی گراونر را خواست. او کارت را به وی داد، با اینکه مأمور پلیس نبود.",
+     "simple": "Der Mann hat so getan, als wäre er Polizeibeamter. Er hat in dieser Rolle den Ausweis von Vivi Grauner verlangt. Das ist Amtsanmaßung.",
+     "simpleFa": [
+      "مرد وانمود کرد که مأمور پلیس است.",
+      "او در این نقش کارت شناسایی ویوی گراونر را خواست.",
+      "این غصب عنوان و سمت رسمی است."
+     ],
+     "td": "Bewerten Sie das Verhalten des Passanten strafrechtlich.",
+     "tdFa": [
+      "رفتار رهگذر را از نظر کیفری ارزیابی کنید."
+     ],
+     "terms": [
+      "Amtsanmaßung",
+      "sich als Polizeibeamter ausgeben",
+      "unbefugt",
+      "öffentliches Amt",
+      "amtliche Aufnahme",
+      "Amtsträger"
+     ],
+     "tf": "رفتار رهگذر را از نظر کیفری ارزیابی کنید.",
+     "trap": "Nicht das bloße Lügen genügt, sondern der Mann muss eine amtliche Handlung vorgenommen oder sich dazu angemaßt haben.",
+     "trapFa": [
+      "دروغ گفتن صرف کافی نیست، بلکه مرد باید یک عمل رسمی انجام داده یا آن را به خود نسبت داده باشد."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s26bahnhof",
+   "exam": "Sommer 2026 · Teil 1 · Bereich 2 Recht · 90 Min. · 100 Punkte · Fall 2 Bahnhof 50 Punkte",
+   "title": "Fall 2: Bahnhof, Fahrkarten und Messer",
+   "titleFa": "پرونده 2: ایستگاه قطار، بلیط و چاقو",
+   "tasks": [
+    {
+     "c": [
+      "hausverbot",
+      "hausfriedensbruch|paragraph 123 stgb",
+      "betreten|aufenthalt",
+      "keine reiseabsicht|ohne fahrt",
+      "befoerderungserschleichung|paragraph 265a stgb"
+     ],
+     "id": "s26bh1",
+     "label": "Sommer 2026 Recht Teil 1 Fall 2 Bahnhof K-Stadt Aufgabe 1",
+     "mf": "خلاصه: ممنوعیت ورود معتبر است و حضور زن در ایستگاه نقض حریم محسوب می‌شود. چون قصد سفر و استفاده از قطار ندارد، استفادهٔ بدون پرداخت از خدمات حمل‌ونقل مطرح نیست.",
+     "points": 6,
+     "pro": "Das wirksame Hausverbot entzieht der Frau die Erlaubnis zum Betreten des Bahnhofs. Sie dringt vorsätzlich in ein befriedetes Besitztum beziehungsweise in abgeschlossene Räume zum öffentlichen Verkehr ein und erfüllt Paragraph 123 StGB. Paragraph 265a StGB setzt die Erschleichung einer Beförderungsleistung voraus. Ohne Reiseabsicht und ohne Fahrt fehlt diese Leistung, sodass nur der Hausfriedensbruch zu prüfen ist.",
+     "proFa": [
+      "ممنوعیت ورود معتبر، اجازهٔ ورود زن به ایستگاه را از او می‌گیرد.",
+      "او عمداً وارد یک ملک محصور یا فضاهای بستهٔ مربوط به حمل‌ونقل عمومی می‌شود و پاراگراف 123 قانون مجازات آلمان را محقق می‌کند.",
+      "پاراگراف 265a قانون مجازات آلمان مستلزم به دست آوردن متقلبانهٔ یک خدمت حمل‌ونقل است.",
+      "بدون قصد سفر و بدون انجام سفر، این خدمت وجود ندارد و بنابراین فقط نقض حریم باید بررسی شود."
+     ],
+     "sd": "Eine junge Frau erhielt gestern wegen wiederholter Regelverstöße ein Hausverbot für ein Jahr. Heute hält sie sich ohne Reiseabsicht und ohne Fahrkarte wieder im Bahnhof auf.",
+     "sdFa": [
+      "یک زن جوان دیروز به دلیل تخلف‌های مکرر از مقررات، برای یک سال ممنوعیت ورود گرفت.",
+      "امروز او بدون قصد سفر و بدون بلیت دوباره در ایستگاه حضور دارد."
+     ],
+     "sf": "یک زن جوان دیروز به دلیل تخلف‌های مکرر از مقررات، برای یک سال ممنوعیت ورود گرفت. امروز او بدون قصد سفر و بدون بلیت دوباره در ایستگاه حضور دارد.",
+     "simple": "Die Frau darf den Bahnhof wegen des Hausverbots nicht betreten. Ihr Aufenthalt ist ein Hausfriedensbruch nach Paragraph 123 StGB. Eine Beförderungserschleichung liegt nicht vor, weil sie keine Fahrt nutzen will.",
+     "simpleFa": [
+      "زن به دلیل ممنوعیت ورود اجازه ندارد وارد ایستگاه شود.",
+      "حضور او طبق پاراگراف 123 قانون مجازات آلمان نقض حریم است.",
+      "استفادهٔ بدون پرداخت از خدمات حمل‌ونقل وجود ندارد، زیرا او نمی‌خواهد از سفر استفاده کند."
+     ],
+     "td": "Gegen welche Strafbestimmung verstößt die junge Frau?",
+     "tdFa": [
+      "زن جوان از کدام مقررهٔ کیفری تخلف می‌کند؟"
+     ],
+     "terms": [
+      "Hausverbot",
+      "Hausfriedensbruch",
+      "Paragraph 123 StGB",
+      "Beförderungserschleichung",
+      "Reiseabsicht"
+     ],
+     "tf": "زن جوان از کدام مقررهٔ کیفری تخلف می‌کند؟",
+     "trap": "Ohne Fahrkarte allein ist noch keine Beförderungserschleichung ohne eine erschlichene Fahrt.",
+     "trapFa": [
+      "نداشتن بلیت به تنهایی، بدون یک سفر به دست آمده به صورت متقلبانه، استفادهٔ بدون پرداخت از خدمات حمل‌ونقل نیست."
+     ]
+    },
+    {
+     "c": [
+      "urkunde",
+      "verfaelschen|verfaelscht",
+      "gebrauchen|vorzeigen",
+      "paragraph 267 stgb|urkundenfaelschung",
+      "befoerderungserschleichung|paragraph 265a stgb",
+      "ohne gueltige fahrkarte|ohne gueltigen fahrausweis"
+     ],
+     "id": "s26bh2",
+     "label": "Sommer 2026 Recht Teil 1 Fall 2 Bahnhof K-Stadt Aufgabe 2",
+     "mf": "خلاصه: بلیت مهرخورده سند است و تغییر مهر، جعل سند از راه تحریف آن محسوب می‌شود. نشان دادن بلیت استفاده از سند جعلی است و سفر بدون بلیت معتبر نیز استفادهٔ بدون پرداخت از حمل‌ونقل است.",
+     "points": 14,
+     "pro": "Die abgestempelte Einzelkarte verkörpert die Erklärung über eine bezahlte und noch gültige Beförderung und ist eine Urkunde. Durch das Überschreiben des alten Stempels verändert der Mann ihren Beweisinhalt und verfälscht eine echte Urkunde im Sinne von Paragraph 267 StGB. Mit dem Vorzeigen bei der Kontrolle gebraucht er die verfälschte Urkunde zur Täuschung im Rechtsverkehr. Da er ohne gültigen Fahrausweis fährt und sich als berechtigter Fahrgast ausgibt, kommt zusätzlich Paragraph 265a StGB in Betracht.",
+     "proFa": [
+      "بلیت تک‌سفرهٔ مهرخورده بیانگر پرداخت و معتبر بودن حمل‌ونقل است و یک سند محسوب می‌شود.",
+      "مرد با نوشتن روی مهر قدیمی، محتوای اثباتی آن را تغییر می‌دهد و به معنای پاراگراف 267 قانون مجازات آلمان یک سند واقعی را تحریف می‌کند.",
+      "او با نشان دادن بلیت هنگام کنترل، از سند تحریف‌شده برای فریب در روابط حقوقی استفاده می‌کند.",
+      "چون او بدون مدرک سفر معتبر سفر می‌کند و خود را مسافر مجاز نشان می‌دهد، پاراگراف 265a قانون مجازات آلمان نیز مطرح است."
+     ],
+     "sd": "Ein Mann überschreibt den alten Stempel einer bereits benutzten Einzelkarte im Wert von 7,40 EUR mit einem aktuellen Stempel. Bei der Kontrolle im Zug zeigt er diese Fahrkarte vor.",
+     "sdFa": [
+      "یک مرد روی مهر قدیمی یک بلیت تک‌سفرهٔ استفاده‌شده به ارزش 7,40 یورو، مهر جدید می‌زند.",
+      "او هنگام کنترل در قطار این بلیت را نشان می‌دهد."
+     ],
+     "sf": "یک مرد روی مهر قدیمی یک بلیت تک‌سفرهٔ استفاده‌شده به ارزش 7,40 یورو، مهر جدید می‌زند. او هنگام کنترل در قطار این بلیت را نشان می‌دهد.",
+     "simple": "Die Fahrkarte ist eine Urkunde, weil sie die bezahlte Fahrt beweist. Der Mann verfälscht sie durch den neuen Stempel und gebraucht sie bei der Kontrolle nach Paragraph 267 StGB. Er erschleicht außerdem die Beförderung ohne gültige Fahrkarte nach Paragraph 265a StGB.",
+     "simpleFa": [
+      "بلیت یک سند است، زیرا سفر پرداخت‌شده را ثابت می‌کند.",
+      "مرد با مهر جدید آن را تحریف می‌کند و هنگام کنترل طبق پاراگراف 267 قانون مجازات آلمان از آن استفاده می‌کند.",
+      "او علاوه بر این، طبق پاراگراف 265a قانون مجازات آلمان بدون بلیت معتبر از خدمات حمل‌ونقل استفاده می‌کند."
+     ],
+     "td": "Welche strafbaren Handlungen kommen für den Mann in Betracht?",
+     "tdFa": [
+      "چه اعمال مجرمانه‌ای برای این مرد مطرح است؟"
+     ],
+     "terms": [
+      "Urkunde",
+      "Urkundenfälschung",
+      "verfälschen",
+      "gebrauchen",
+      "Paragraph 267 StGB",
+      "Beförderungserschleichung",
+      "Paragraph 265a StGB"
+     ],
+     "tf": "چه اعمال مجرمانه‌ای برای این مرد مطرح است؟",
+     "trap": "Die Änderung des Stempels ist keine bloße Ordnungswidrigkeit, sondern verändert den Beweisinhalt der Fahrkarte.",
+     "trapFa": [
+      "تغییر مهر فقط یک تخلف اداری ساده نیست، بلکه محتوای اثباتی بلیت را تغییر می‌دهد."
+     ]
+    },
+    {
+     "c": [
+      "sachbeschaedigung|paragraph 303 stgb",
+      "keine allgemeine anzeigepflicht|paragraph 138 stgb",
+      "kein amtstraeger",
+      "garantenstellung|schutzpflicht",
+      "beihilfe durch unterlassen|paragraph 27 stgb|paragraph 13 stgb",
+      "polizei|dokumentation|meldung"
+     ],
+     "id": "s26bh3",
+     "label": "Sommer 2026 Recht Teil 1 Fall 2 Bahnhof K-Stadt Aufgabe 3",
+     "mf": "خلاصه: دوست کارآموز مرتکب تخریب مال دیگری می‌شود و وظیفهٔ عمومی برای گزارش دادن وجود ندارد. با این حال، نیروی امنیتی به دلیل وظیفهٔ حفاظتی نباید عمداً چشم‌پوشی کند و باید امن مداخله کند، پلیس را خبر کند و مستندسازی کند.",
+     "points": 8,
+     "pro": "Das Besprühen der Automaten beschädigt fremde Sachen und erfüllt grundsätzlich Paragraph 303 StGB. Eine allgemeine Anzeigepflicht besteht nicht, und Paragraph 138 StGB erfasst diese Sachbeschädigung nicht. Private Sicherheitskräfte sind keine Amtsträger, können aber aus Vertrag und übernommener Schutzaufgabe eine Garantenstellung für das geschützte Objekt haben. Bewusstes Nichteingreifen kann deshalb als Risiko einer Beihilfe durch Unterlassen nach Paragraph 27 StGB in Verbindung mit Paragraph 13 StGB geprüft werden, ist aber nicht automatisch strafbar. Richtig ist ein sicheres und verhältnismäßiges Eingreifen ohne Eigengefährdung, ein sofortiger Polizeiruf, eine Meldung an die Einsatzleitung und eine genaue Dokumentation.",
+     "proFa": [
+      "اسپری کردن روی دستگاه‌ها به اموال دیگران آسیب می‌زند و اصولاً پاراگراف 303 قانون مجازات آلمان را محقق می‌کند.",
+      "وظیفهٔ عمومی برای گزارش دادن وجود ندارد و پاراگراف 138 قانون مجازات آلمان این تخریب مال را شامل نمی‌شود.",
+      "نیروهای امنیتی خصوصی مأمور رسمی دولت نیستند، اما می‌توانند بر اساس قرارداد و وظیفهٔ حفاظتی پذیرفته‌شده، نسبت به محل تحت حفاظت جایگاه ضامن داشته باشند.",
+      "بنابراین مداخله نکردن عمدی می‌تواند به عنوان خطر معاونت از راه ترک فعل طبق پاراگراف 27 قانون مجازات آلمان در ارتباط با پاراگراف 13 بررسی شود، اما به طور خودکار مجرمانه نیست.",
+      "رفتار درست، مداخلهٔ امن و متناسب بدون به خطر انداختن خود، تماس فوری با پلیس، گزارش به مدیریت عملیات و مستندسازی دقیق است."
+     ],
+     "sd": "Ein Praktikant erkennt seinen Schulfreund, der Graffiti auf Fahrkartenautomaten sprüht. Er schlägt vor, die Streife fortzusetzen und den Vorfall weder zu melden noch einzugreifen.",
+     "sdFa": [
+      "یک کارآموز دوست دوران مدرسه‌اش را می‌شناسد که روی دستگاه‌های بلیت گرافیتی اسپری می‌کند.",
+      "او پیشنهاد می‌کند گشت ادامه پیدا کند و حادثه نه گزارش شود و نه مداخله‌ای صورت گیرد."
+     ],
+     "sf": "یک کارآموز دوست دوران مدرسه‌اش را می‌شناسد که روی دستگاه‌های بلیت گرافیتی اسپری می‌کند. او پیشنهاد می‌کند گشت ادامه پیدا کند و حادثه نه گزارش شود و نه مداخله‌ای صورت گیرد.",
+     "simple": "Der Freund begeht eine Sachbeschädigung nach Paragraph 303 StGB. Es gibt keine allgemeine Anzeigepflicht, und private Sicherheitskräfte sind keine Amtsträger. Wegen unserer Schutzpflicht dürfen wir aber nicht bewusst wegsehen, sondern müssen sicher eingreifen, die Polizei rufen und alles dokumentieren.",
+     "simpleFa": [
+      "دوست او طبق پاراگراف 303 قانون مجازات آلمان مرتکب تخریب مال دیگری می‌شود.",
+      "وظیفهٔ عمومی برای گزارش دادن وجود ندارد و نیروهای امنیتی خصوصی مأمور رسمی دولت نیستند.",
+      "اما به دلیل وظیفهٔ حفاظتی ما نباید عمداً چشم‌پوشی کنیم، بلکه باید به صورت امن مداخله کنیم، پلیس را خبر کنیم و همه چیز را مستند کنیم."
+     ],
+     "td": "Erklären Sie dem Praktikanten die strafrechtliche Bewertung und das richtige Verhalten.",
+     "tdFa": [
+      "ارزیابی کیفری و رفتار درست را برای کارآموز توضیح دهید."
+     ],
+     "terms": [
+      "Sachbeschädigung",
+      "Paragraph 303 StGB",
+      "Anzeigepflicht",
+      "Paragraph 138 StGB",
+      "Amtsträger",
+      "Garantenstellung",
+      "Beihilfe durch Unterlassen",
+      "Paragraph 27 StGB",
+      "Paragraph 13 StGB"
+     ],
+     "tf": "ارزیابی کیفری و رفتار درست را برای کارآموز توضیح دهید.",
+     "trap": "Keine allgemeine Anzeigepflicht bedeutet nicht, dass eine Schutzperson bewusst wegsehen darf.",
+     "trapFa": [
+      "نبودن وظیفهٔ عمومی گزارش دادن به این معنا نیست که شخص مسئول حفاظت می‌تواند عمداً چشم‌پوشی کند."
+     ]
+    },
+    {
+     "c": [
+      "koerperverletzung|paragraph 223 stgb",
+      "gefaehrliches werkzeug|teppichmesser",
+      "gefaehrliche koerperverletzung|paragraph 224 stgb",
+      "dauernde entstellung|paragraph 226 stgb",
+      "bleibende narbe|dauerhafte narbe",
+      "alkohol|schuldfaehigkeit|genaues alter"
+     ],
+     "id": "s26bh4",
+     "label": "Sommer 2026 Recht Teil 1 Fall 2 Bahnhof K-Stadt Aufgabe 4",
+     "mf": "خلاصه: بریدن صورت همکار با کاتر، ایراد صدمهٔ بدنی و به دلیل ابزار خطرناک، صدمهٔ بدنی خطرناک است. جای زخم دائمی و زشت، بدشکلی ماندگار محسوب می‌شود و مستی به تنهایی عذر خودکار نیست.",
+     "points": 14,
+     "pro": "Der Jugendliche verursacht durch den Messerschnitt vorsätzlich eine körperliche Misshandlung und eine Gesundheitsschädigung des Kollegen nach Paragraph 223 StGB. Das Teppichmesser ist nach seiner konkreten Verwendung geeignet, erhebliche Verletzungen zu verursachen, und ist daher ein gefährliches Werkzeug nach Paragraph 224 StGB. Die bleibende hässliche Narbe vom Ohr über die Wange erfüllt eine dauernde Entstellung im Sinne von Paragraph 226 StGB, weil sie das äußere Erscheinungsbild erheblich und dauerhaft beeinträchtigt. Alkoholkonsum allein beseitigt weder Vorsatz noch Schuldfähigkeit und ist kein automatischer Entschuldigungsgrund. Das genaue Alter des Jugendlichen ist für Jugendstrafrecht und Schuldfähigkeit zu klären, ändert aber zunächst nichts an der Prüfung der genannten Tatbestände.",
+     "proFa": [
+      "نوجوان با برش کاتر عمداً باعث آزار جسمی و آسیب به سلامت همکار طبق پاراگراف 223 قانون مجازات آلمان می‌شود.",
+      "کاتر بر اساس نحوهٔ استفادهٔ مشخص آن می‌تواند آسیب‌های قابل توجه ایجاد کند و بنابراین طبق پاراگراف 224 قانون مجازات آلمان ابزار خطرناک است.",
+      "جای زخم زشت و ماندگار از گوش تا گونه، بدشکلی دائمی به معنای پاراگراف 226 قانون مجازات آلمان است، زیرا ظاهر بیرونی را به طور قابل توجه و دائمی مخدوش می‌کند.",
+      "مصرف الکل به تنهایی نه قصد را از بین می‌برد و نه مسئولیت کیفری را و عذر خودکار محسوب نمی‌شود.",
+      "سن دقیق نوجوان برای حقوق کیفری نوجوانان و مسئولیت کیفری باید روشن شود، اما در ابتدا چیزی در بررسی عناصر جرم ذکرشده تغییر نمی‌دهد."
+     ],
+     "sd": "Ein lauter und betrunkener Jugendlicher mit Hausverbot wird von Ihnen und Ihrem Kollegen mit angemessenem Druck zum Ausgang geschoben. Er zieht ein Teppichmesser, schneidet dem Kollegen vom Ohr über die Wange und hinterlässt eine dauerhafte hässliche Narbe.",
+     "sdFa": [
+      "یک نوجوان پر سر و صدا و مست که ممنوعیت ورود دارد، با فشار مناسب توسط شما و همکارتان به سمت خروجی رانده می‌شود.",
+      "او یک کاتر بیرون می‌کشد، از گوش تا گونهٔ همکار را می‌برد و جای زخم زشت و دائمی باقی می‌گذارد."
+     ],
+     "sf": "یک نوجوان پر سر و صدا و مست که ممنوعیت ورود دارد، با فشار مناسب توسط شما و همکارتان به سمت خروجی رانده می‌شود. او یک کاتر بیرون می‌کشد، از گوش تا گونهٔ همکار را می‌برد و جای زخم زشت و دائمی باقی می‌گذارد.",
+     "simple": "Der Schnitt verletzt den Kollegen vorsätzlich am Körper und an der Gesundheit nach Paragraph 223 StGB. Das Teppichmesser ist ein gefährliches Werkzeug, sodass auch Paragraph 224 StGB erfüllt ist. Die dauerhafte Entstellung durch die Narbe führt zusätzlich zu Paragraph 226 StGB.",
+     "simpleFa": [
+      "برش، عمداً به بدن و سلامت همکار طبق پاراگراف 223 قانون مجازات آلمان آسیب می‌زند.",
+      "کاتر یک ابزار خطرناک است و بنابراین پاراگراف 224 قانون مجازات آلمان نیز محقق می‌شود.",
+      "بدشکلی دائمی ناشی از جای زخم، علاوه بر این به پاراگراف 226 قانون مجازات آلمان منجر می‌شود."
+     ],
+     "td": "Welche strafrechtlichen Bestimmungen kommen für den Jugendlichen in Betracht?",
+     "tdFa": [
+      "چه مقررات کیفری برای نوجوان مطرح است؟"
+     ],
+     "terms": [
+      "Körperverletzung",
+      "Paragraph 223 StGB",
+      "gefährliches Werkzeug",
+      "gefährliche Körperverletzung",
+      "Paragraph 224 StGB",
+      "dauernde Entstellung",
+      "Paragraph 226 StGB",
+      "Schuldfähigkeit"
+     ],
+     "tf": "چه مقررات کیفری برای نوجوان مطرح است؟",
+     "trap": "Betrunkenheit allein macht die Tat nicht straflos, und das genaue Alter muss noch geklärt werden.",
+     "trapFa": [
+      "مستی به تنهایی عمل را بدون مجازات نمی‌کند و سن دقیق هنوز باید روشن شود."
+     ]
+    },
+    {
+     "c": [
+      "koerperverletzung|paragraph 223 stgb",
+      "gefaehrliches werkzeug|paragraph 224 stgb",
+      "notwehr|paragraph 32 stgb",
+      "gegenwaertiger rechtswidriger angriff",
+      "erforderlich|geboten|mildestes mittel",
+      "erste hilfe|polizei|dokumentation"
+     ],
+     "id": "s26bh5",
+     "label": "Sommer 2026 Recht Teil 1 Fall 2 Bahnhof K-Stadt Aufgabe 5",
+     "mf": "خلاصه: حمله با کاتر فعلی و غیرقانونی است و انداختن آن با باتوم دفاع مشروع محسوب می‌شود. دفاع باید لازم و متناسب باشد و با پایان خطر متوقف شود و سپس کمک اولیه، پلیس و مستندسازی لازم است.",
+     "points": 8,
+     "pro": "Das Schlagen mit dem Einsatzstock erfüllt äußerlich eine Körperverletzung nach Paragraph 223 StGB und wegen des Stockeinsatzes möglicherweise Paragraph 224 StGB. Der Täter greift Sie mit dem Teppichmesser gegenwärtig und rechtswidrig an, sodass eine Notwehrlage nach Paragraph 32 StGB besteht. Der gezielte Schlag gegen die messerführende Hand ist geeignet und im Vergleich zu einem gefährlicheren Eingriff das mildeste wirksame Mittel. Die Verteidigung ist daher erforderlich und geboten, solange sie nur die Abwehr des Angriffs bezweckt und mit dem Ende der Gefahr stoppt. Danach sind Erste Hilfe für Verletzte, ein Polizeiruf, die Sicherung des Messers ohne unnötige Berührung und eine genaue Dokumentation erforderlich.",
+     "proFa": [
+      "ضربه با باتوم در ظاهر ایراد صدمهٔ بدنی طبق پاراگراف 223 قانون مجازات آلمان است و به دلیل استفاده از باتوم ممکن است پاراگراف 224 نیز مطرح شود.",
+      "مهاجم با کاتر به صورت فعلی و غیرقانونی به شما حمله می‌کند و بنابراین وضعیت دفاع مشروع طبق پاراگراف 32 قانون مجازات آلمان وجود دارد.",
+      "ضربهٔ هدفمند به دستی که کاتر را گرفته است مناسب است و در مقایسه با مداخلهٔ خطرناک‌تر، ملایم‌ترین وسیلهٔ مؤثر محسوب می‌شود.",
+      "بنابراین دفاع لازم و موجه است، تا زمانی که فقط هدف آن دفع حمله باشد و با پایان خطر متوقف شود.",
+      "پس از آن، کمک اولیه برای مجروحان، تماس با پلیس، حفظ کاتر بدون لمس غیرضروری و مستندسازی دقیق لازم است."
+     ],
+     "sd": "Der Täter reißt sich los und bedroht Sie mit dem Teppichmesser. Sie schlagen ihm das Messer mit dem zugelassenen Einsatzstock aus der Hand, wobei schmerzhafte Prellungen entstehen, die nach wenigen Tagen abklingen.",
+     "sdFa": [
+      "مهاجم خود را آزاد می‌کند و شما را با کاتر تهدید می‌کند.",
+      "شما با باتوم مجاز، کاتر را از دست او می‌اندازید و کوفتگی‌های دردناکی ایجاد می‌شود که پس از چند روز برطرف می‌شوند."
+     ],
+     "sf": "مهاجم خود را آزاد می‌کند و شما را با کاتر تهدید می‌کند. شما با باتوم مجاز، کاتر را از دست او می‌اندازید و کوفتگی‌های دردناکی ایجاد می‌شود که پس از چند روز برطرف می‌شوند.",
+     "simple": "Der Messerangriff ist gegenwärtig und rechtswidrig. Das Ausschlagen des Messers verteidigt Sie und ist als Notwehr nach Paragraph 32 StGB gerechtfertigt. Die Verteidigung muss erforderlich sein und enden, sobald die Gefahr vorbei ist.",
+     "simpleFa": [
+      "حمله با کاتر فعلی و غیرقانونی است.",
+      "انداختن کاتر از دست مهاجم از شما دفاع می‌کند و به عنوان دفاع مشروع طبق پاراگراف 32 قانون مجازات آلمان موجه است.",
+      "دفاع باید لازم باشد و به محض پایان خطر متوقف شود."
+     ],
+     "td": "Inwiefern ist Ihr Verhalten rechtlich zulässig?",
+     "tdFa": [
+      "رفتار شما تا چه حد از نظر حقوقی مجاز است؟"
+     ],
+     "terms": [
+      "Körperverletzung",
+      "Paragraph 223 StGB",
+      "Paragraph 224 StGB",
+      "Notwehr",
+      "Paragraph 32 StGB",
+      "gegenwärtiger rechtswidriger Angriff",
+      "erforderlich",
+      "geboten"
+     ],
+     "tf": "رفتار شما تا چه حد از نظر حقوقی مجاز است؟",
+     "trap": "Notwehr erlaubt keine Rache und keine weiteren Schläge nach dem Ende des Angriffs.",
+     "trapFa": [
+      "دفاع مشروع اجازهٔ انتقام و ضربه‌های بیشتر پس از پایان حمله را نمی‌دهد."
+     ]
+    }
+   ]
   }
  ],
  "complete": [
+  [
+   "Sommer 2026 Verhalten Teil 1",
+   "Fall 1 S-Bahn 50 + Fall 2 Versicherung sichtbar 42 = 92",
+   "ناقص: سؤال 5 پرونده 2 با 8 امتیاز در عکس‌ها نیست؛ ساخته نشده است"
+  ],
+  [
+   "Sommer 2026 Recht Teil 1",
+   "Fall 1 Bootsmesse 50 + Fall 2 Bahnhof 50 = 100",
+   "کامل از صفحه‌های ارسالی؛ 90 دقیقه؛ تکراری‌ها حذف شدند"
+  ],
   [
    "Sommer 2024 Verhalten Teil 1",
    "Konzert 50 + Einkaufszentrum 50 = 100",

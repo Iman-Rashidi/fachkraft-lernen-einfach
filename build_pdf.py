@@ -206,6 +206,14 @@ story += [pair_table([("Fehler, die Punkte kosten", "دام‌هایی که ام
 story += [PageBreak(), pair_table([("Wichtige und wiederkehrende Themen der Jahre", "موضوع‌های مهم و پرتکرار در سال‌ها")]),
           Pfa(TOPICS["basisFa"]),
           Pfa("دقیقاً 40 داستان و سؤال مشابه متفاوت در برنامه هست: 16 تست نوشتاری عمومی + 8 کانسپت + 8 WiSo + 8 گفت‌وگوی مشتری.")]
+if TOPICS.get("catalogue"):
+    cat = TOPICS["catalogue"]
+    story += [pair_table([(cat["titleDe"], cat["titleFa"])]), Pfa(cat["sourceFa"])]
+    for module in cat["modules"]:
+        story += [pair_table([(module["titleDe"], module["titleFa"]),
+                              (module["formDe"], module["formFa"]),
+                              (f"{module['minutes']} Minuten", f"{module['minutes']} دقیقه")]),
+                  pair_table([tuple(row) for row in module["areas"]]), Spacer(1, 3*mm)]
 for i, topic in enumerate(TOPICS["topics"], 1):
     story += [pair_table([(f"{i}. {topic['titleDe']}", f"{i}. {topic['titleFa']} · {topic['priorityFa']}"),
                           (f"{topic['tasks']} Aufgaben · {topic['points']} Übungspunkte", f"{topic['tasks']} سؤال · {topic['points']} امتیاز تمرینی"),

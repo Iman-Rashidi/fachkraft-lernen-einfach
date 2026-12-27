@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "titleDe": "Fünf getrennte Prüfungsmodule",
  "titleFa": "پنج ماژول جداگانه امتحان",
  "modules": [
@@ -16,14 +16,16 @@
    "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
    "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
    "goalFa": "خطر و درگیری را تشخیص بده، با تیم و ارتباط درست آرام‌سازی کن، از خودت حفاظت کن و هنگام حادثه کمک را شروع کن.",
-   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2024، Sommer 2025 و Winter 2025/26؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2024، Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند. در Sommer 2026 پرونده 1 کامل است (50 امتیاز) و از پرونده 2 فقط 42 امتیاز دیده می‌شود؛ سؤال 5 با 8 امتیاز در عکس‌ها نیست و ساخته نشده است.",
    "caseIds": [
     "s24konzert",
     "s24shop",
     "s25werk",
     "s25festival",
     "wverhaltenkonzert",
-    "clubdisco"
+    "clubdisco",
+    "s26sbahn",
+    "s26versicherung"
    ],
    "structure": [
     [
@@ -65,12 +67,14 @@
    "formDe": "Schriftliche Prüfung mit zwei Fällen und 100 Punkten.",
    "formFa": "امتحان کتبی با دو پرونده و 100 امتیاز.",
    "goalFa": "جرم و خطر را تشخیص بده، قانون و شرط‌ها را بررسی کن، حق افراد و محل را رعایت کن و نتیجه و اقدام مجاز را بنویس.",
-   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2025 و Winter 2025/26؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند.",
+   "sourceFa": "نمونه‌سؤال‌های واقعی فرستاده‌شده از Sommer 2025، Winter 2025/26 و Sommer 2026؛ متن‌ها برای آموزش ساده و کوتاه شده‌اند و جواب‌ها نوشته شده‌اند. حقوق Sommer 2026 با هر دو پرونده کامل است: نمایشگاه قایق 50 امتیاز و ایستگاه قطار 50 امتیاز.",
    "caseIds": [
     "s25rechtbar",
     "s25rechtpark",
     "wrechtpark",
-    "hospital"
+    "hospital",
+    "s26bootsmesse",
+    "s26bahnhof"
    ],
    "structure": [
     [
