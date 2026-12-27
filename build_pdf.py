@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Build offline PDF: PYTHONPATH=/tmp/pylibs python3 build_pdf.py
-import json, os, html
+import json, os, html, re
 import arabic_reshaper
 from bidi.algorithm import get_display
 from reportlab.lib.pagesizes import A4
@@ -18,6 +18,7 @@ OUT = os.path.join(BASE, "ihk-test-fachkraft-security.pdf")
 CASES = json.load(open(os.path.join(BASE, "data-cases.json"), encoding="utf-8"))["cases"]
 TERMS = json.load(open(os.path.join(BASE, "data-vocab.json"), encoding="utf-8"))["terms"]
 SIM = json.load(open(os.path.join(BASE, "data-similar.json"), encoding="utf-8"))
+FA = json.load(open(os.path.join(BASE, "data-fa.json"), encoding="utf-8"))
 
 pdfmetrics.registerFont(TTFont("FA", "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("FA-B", "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"))
@@ -53,6 +54,26 @@ def Pfa(s, style="fa", width=492):
     if cur: lines.append(cur)
     return Paragraph("<br/>".join(esc(fa_text(x)) for x in lines), st)
 
+def split_de(text):
+    return [x.strip() for x in re.split(r"(?<=[.!?])(?<!Abs\.)(?<!Nr\.)\s+(?=[A-ZÄÖÜ§0-9])", str(text or "").strip()) if x.strip()]
+
+def pair_table(rows):
+    """rows: list of (german, persian). German left, Persian right, sentence by sentence."""
+    data = [[Pde(de), Pfa(fa, width=225)] for de, fa in rows]
+    t = Table(data, colWidths=[doc.width*0.52, doc.width*0.48])
+    t.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,-1), HexColor("#FBF8EF")),
+                           ("BOX", (0,0), (-1,-1), 0.5, GOLD),
+                           ("INNERGRID", (0,0), (-1,-1), 0.3, HexColor("#E3D9BE")),
+                           ("VALIGN", (0,0), (-1,-1), "TOP"),
+                           ("LEFTPADDING", (0,0), (-1,-1), 6), ("RIGHTPADDING", (0,0), (-1,-1), 6),
+                           ("TOPPADDING", (0,0), (-1,-1), 4), ("BOTTOMPADDING", (0,0), (-1,-1), 4)]))
+    return t
+
+def pairs(de_text, fa_list):
+    ds = split_de(de_text); fas = list(fa_list or [])
+    assert len(ds) == len(fas), (de_text, ds, fas)
+    return pair_table(list(zip(ds, fas)))
+
 def footer(canvas, doc):
     canvas.saveState()
     if doc.page > 1:
@@ -78,62 +99,79 @@ story = []
 from reportlab.platypus import NextPageTemplate
 story += [Spacer(1, 55*mm), Paragraph("IHK Test<br/>Fachkraft Security", ST["cover"]), Spacer(1, 8*mm),
           Paragraph("Schriftlich · Multiple Choice · Flashcards<br/>Schreibtest · Wörter", ST["cover2"]), Spacer(1, 10*mm),
-          Pfa("یادگیری ساده و آسان — آلمانی با فارسی زیر آن", "coverfa"),
+          Pfa("آموزش به فارسی برای آماده‌شدن در امتحان — هر جمله آلمانی با ترجمه فارسی کنارش", "coverfa"),
           Pfa("کتبی نمونه‌سؤال · چندگزینه‌ای · فلش‌کارت · تست نوشتاری مشابه · کلمات", "coverfa"),
           NextPageTemplate("main"), PageBreak()]
 
-story += [Pde("So lernst du einfach", "h1"), Pfa("روش یادگیری خیلی ساده", "fa-b")]
-for de, fa in [
- ("1. Persisch lesen und die Situation verstehen.", "۱. فارسی را بخوان و اتفاق را بفهم."),
- ("2. Deutsch lesen.", "۲. آلمانی را بخوان."),
- ("3. Selbst antworten, nicht kopieren.", "۳. خودت جواب بده؛ کپی نکن."),
- ("4. Prüfen und Musterantwort lesen.", "۴. بررسی کن و جواب نمونه را ببین."),
- ("5. Bei Fehlern einmal neu schreiben.", "۵. اگر اشتباه بود، یک بار دیگر بنویس."),
- ("Jeden Tag: 3 schriftliche Aufgaben + 5 Multiple Choice + 5 Flashcards.", "هر روز: ۳ سؤال کتبی + ۵ چندگزینه‌ای + ۵ فلش‌کارت."),
- ("Formel: Abstand und Eigenschutz → ruhig sprechen → Gefahr erklären → Hilfe holen → dokumentieren.", "فرمول: فاصله و حفاظت از خود ← آرام صحبت کن ← خطر را توضیح بده ← کمک بخواه ← ثبت کن."),
-]:
-    story += [Pde(de), Pfa(fa)]
+story += [Pfa("روش آموزش: به فارسی یاد بگیر، برای امتحان آماده شو", "fa-b"),
+          Pfa("آلمانی زبان مادری تو نیست؛ پس اول معنی را به فارسی می‌فهمی، بعد جمله آلمانی را یاد می‌گیری. کنار هر جمله آلمانی در این PDF ترجمه فارسی همان جمله هست. در امتحان جمله کوتاه و روشن امتیاز می‌گیرد؛ هر اقدام را در یک جمله جدا بنویس.")]
+method_rows = [
+ ("Zuerst die Situation auf Persisch verstehen.", "اول اتفاق را به فارسی بفهم."),
+ ("Dann den deutschen Satz mit der persischen Übersetzung lesen.", "بعد جمله آلمانی را با ترجمه فارسی کنارش بخوان."),
+ ("Auf die Punkte achten: 10 Punkte bedeuten etwa fünf Maßnahmen.", "به امتیاز نگاه کن: 10 امتیاز یعنی حدود پنج اقدام جدا."),
+ ("Selbst antworten, nicht kopieren.", "خودت جواب بده؛ کپی نکن."),
+ ("Prüfen und die Musterantwort Satz für Satz lesen.", "بررسی کن و جواب نمونه را جمله‌به‌جمله بخوان."),
+ ("Bei Fehlern einmal neu schreiben.", "اگر اشتباه بود، یک بار دیگر بنویس."),
+ ("Jeden Tag: 3 schriftliche Aufgaben + 5 Multiple Choice + 5 Flashcards.", "هر روز: 3 سؤال کتبی + 5 چندگزینه‌ای + 5 فلش‌کارت."),
+ ("Ich halte Abstand und beachte den Eigenschutz.", "فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم."),
+ ("Ich spreche ruhig und erkläre die Gefahr.", "آرام صحبت می‌کنم و خطر را توضیح می‌دهم."),
+ ("Ich hole bei Bedarf Kollegen oder die Polizei.", "اگر لازم باشد، همکاران یا پلیس را صدا می‌زنم."),
+ ("Ich dokumentiere den Vorfall.", "اتفاق را ثبت می‌کنم."),
+]
+story.append(pair_table(method_rows))
 story += [Pfa("سؤال‌های مشابه، تمرینی و ساخته‌شده به سبک امتحان‌اند؛ سؤال رسمی IHK نیستند. صفحه‌های ناقص نمونه‌ها ساخته نشده‌اند.")]
 
-def task_block(t, title):
-    out = [Pde(title, "h2"), Pde(t["sd"]), Pfa(t["sf"]), Pde(t["td"], "de-b"), Pfa(t["tf"], "fa-b"),
-           Pde("Einfache Antwort: " + t["simple"]), Pde("Professionelle Antwort: " + t["pro"]),
-           Pfa(t["mf"]), Pde("Achtung: " + t["trap"])]
-    if t.get("terms"): out.append(Pde("Wörter: " + " · ".join(t["terms"])))
+def task_block(t, title, title_fa):
+    out = [pair_table([(title, title_fa)]),
+           Pfa("قدم 1: اتفاق را به فارسی بفهم، بعد جمله آلمانی را با ترجمه کنارش بخوان.", "fa-b"),
+           pairs(t["sd"], t["sdFa"]),
+           Pfa("قدم 2: دقیقاً چه کاری از تو خواسته‌اند؟", "fa-b"),
+           pairs(t["td"], t["tdFa"]),
+           Pfa("قدم 3: اول خودت به آلمانی بنویس. بعد جواب ساده را جمله‌به‌جمله با ترجمه فارسی بخوان:", "fa-b"),
+           pairs(t["simple"], t["simpleFa"]),
+           Pfa("جواب حرفه‌ای — همین نکته‌ها، کامل‌تر:", "fa-b"),
+           pairs(t["pro"], t["proFa"]),
+           Pfa("خلاصه نکته‌های مهم: " + t["mf"]),
+           Pfa("دام امتحانی:", "fa-b"),
+           pairs(t["trap"], t["trapFa"])]
+    if t.get("terms"):
+        out += [Pfa("کلمه‌های مهم این سؤال:", "fa-b"),
+                pair_table([(x, FA["termFa"][x]) for x in t["terms"]])]
     out.append(HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4))
     return out
 
-story += [PageBreak(), Pde("Modul 1: Schriftlich – Musterfragen", "h1"), Pfa("ماژول ۱: کتبی نمونه‌سؤال‌ها — ۱۰ پرونده، ۵۱ سؤال، ۴۹۴ امتیاز تمرینی", "fa-b")]
+story += [PageBreak(), pair_table([("Modul 1: Schriftlich – Musterfragen", "ماژول 1: کتبی نمونه‌سؤال‌ها — 10 پرونده، 51 سؤال، 494 امتیاز تمرینی")])]
 for c in CASES:
-    story += [Pde(c["title"], "h1"), Pfa(c["titleFa"], "fa-b"), Pde(c["exam"])]
+    story += [pair_table([(c["title"], c["titleFa"]), (c["exam"], FA["examFa"][c["id"]])])]
     for t in c["tasks"]:
-        story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte")
+        story += task_block(t, f"Aufgabe {t['label']} · {t['points']} Punkte", f"سؤال {t['label']} · {t['points']} امتیاز")
 
-story += [PageBreak(), Pde("Modul 2: Multiple Choice", "h1"), Pfa("ماژول ۲: چندگزینه‌ای با جواب و توضیح", "fa-b")]
+story += [PageBreak(), pair_table([("Modul 2: Multiple Choice", "ماژول 2: چندگزینه‌ای با جواب و توضیح")])]
 for i, q in enumerate(SIM["mcq"], 1):
-    story += [Pde(f"{i}. {q['topic']}", "h2"), Pde(q["qd"], "de-b"), Pfa(q["qf"], "fa-b")]
+    rows = [(f"{i}. {q['topic']}", f"{i}. {FA['topicFa'][q['topic']]}"), (q["qd"], q["qf"])]
     for j, o in enumerate(q["options"]):
         mark = "✓ " if j == q["answer"] else ""
-        story += [Pde(f"{mark}{'ABCD'[j]}) {o['de']}"), Pfa(o["fa"])]
-    story += [Pde("Erklärung: " + q["ed"]), Pfa(q["ef"])]
+        rows.append((f"{mark}{'ABCD'[j]}) {o['de']}", o["fa"]))
+    rows.append(("Erklärung: " + q["ed"], "توضیح: " + q["ef"]))
+    story += [pair_table(rows), Spacer(1, 4*mm)]
 
-story += [PageBreak(), Pde("Modul 3: Flashcards – Wörter", "h1"), Pfa("ماژول ۳: فلش‌کارت کلمات — اول معنی را حدس بزن، بعد فارسی را بخوان", "fa-b")]
+story += [PageBreak(), pair_table([("Modul 3: Flashcards – Wörter", "ماژول 3: فلش‌کارت کلمات — ترجمه فارسی همیشه کنار جمله آلمانی است")])]
 rows = [[Pde("Deutsch", "de-b"), Pfa("فارسی", "fa-b")]]
 for t in TERMS:
-    rows.append([Pde(t["term"] + "\n" + t["sentenceDe"]), Pfa(t["fa"] + " — " + t["sentenceFa"], width=230)])
+    rows.append([Pde(t["term"] + "\n" + t["defDe"] + "\n" + t["sentenceDe"]), Pfa(t["fa"] + " — " + t["defFa"] + " — " + t["sentenceFa"], width=230)])
 table = Table(rows, colWidths=[doc.width*0.52, doc.width*0.48], repeatRows=1)
 table.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,0), GREY), ("GRID", (0,0), (-1,-1), 0.4, HexColor("#CCCCCC")),
                            ("VALIGN", (0,0), (-1,-1), "TOP"), ("LEFTPADDING", (0,0), (-1,-1), 6), ("RIGHTPADDING", (0,0), (-1,-1), 6),
                            ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5)]))
 story.append(table)
 
-story += [PageBreak(), Pde("Modul 4: Schreibtest – ähnliche Fragen", "h1"), Pfa("ماژول ۴: تست نوشتاری سبک امتحان — سؤال‌های مشابه با جواب", "fa-b")]
+story += [PageBreak(), pair_table([("Modul 4: Schreibtest – ähnliche Fragen", "ماژول 4: تست نوشتاری سبک امتحان — سؤال‌های مشابه با جواب")])]
 for t in SIM["writing"]:
-    story += task_block(t, f"{t['label']} · {t['points']} Punkte")
+    story += task_block(t, f"{t['label']} · {t['points']} Punkte", f"مشابه {t['label'].split()[-1]} · {t['points']} امتیاز")
 
-story += [PageBreak(), Pde("Modul 5: Wörter lernen", "h1"), Pfa("ماژول ۵: کلمات — روزی فقط ۵ کلمه با جمله آلمانی و فارسی در جدول فلش‌کارت", "fa-b"),
-          Pde("Tipp: Wort laut lesen, Satz laut lesen, dann einen eigenen kurzen Satz schreiben."),
-          Pfa("نکته: کلمه را بلند بخوان، جمله را بلند بخوان، بعد یک جمله کوتاه خودت بنویس.")]
+story += [PageBreak(), pair_table([("Modul 5: Wörter lernen", "ماژول 5: کلمات — روزی فقط 5 کلمه با جمله آلمانی و فارسی در جدول فلش‌کارت"),
+          ("Tipp: Wort laut lesen, Satz laut lesen, dann einen eigenen kurzen Satz schreiben.",
+           "نکته: کلمه را بلند بخوان، جمله را بلند بخوان، بعد یک جمله کوتاه خودت بنویس.")])]
 
 doc.build(story)
 print("PDF", OUT, os.path.getsize(OUT))

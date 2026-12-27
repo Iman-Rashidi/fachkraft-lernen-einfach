@@ -1,1 +1,1113 @@
-{"mcq":[{"answer":0,"ed":"Eigenschutz und Abstand schaffen Zeit zum Reagieren und Hilfeholen.","ef":"حفاظت از خود و فاصله، برای واکنش و کمک‌خواستن زمان می‌سازد.","id":"m01","options":[{"de":"Der Eigenschutz und ein sicherer Abstand","fa":"حفاظت از خود و فاصله امن"},{"de":"Sofortiges Festhalten der Person","fa":"گرفتن فوری شخص"},{"de":"Lautes Schreien","fa":"فریاد بلند"},{"de":"Filmen aus nächster Nähe","fa":"فیلم‌گرفتن از نزدیک‌ترین فاصله"}],"qd":"Was steht bei einer gefährlichen Situation für die Sicherheitskraft an erster Stelle?","qf":"در موقعیت خطرناک، برای نیروی امنیت چه چیزی اول است؟","topic":"Eigenschutz"},{"answer":1,"ed":"Ruhige Kommunikation und Abstand verhindern Eskalation.","ef":"ارتباط آرام و فاصله جلوی تشدید تنش را می‌گیرد.","id":"m02","options":[{"de":"Zurückbeleidigen","fa":"توهین متقابل"},{"de":"Ruhig bleiben, Abstand halten und sachlich sprechen","fa":"آرام ماندن، فاصله و صحبت منطقی"},{"de":"Die Person schubsen","fa":"هل‌دادن شخص"},{"de":"Ohne Meldung weggehen","fa":"رفتن بدون گزارش"}],"qd":"Ein Besucher beleidigt Sie. Was ist die beste erste Reaktion?","qf":"بازدیدکننده‌ای به تو توهین می‌کند. بهترین واکنش اول چیست؟","topic":"Deeskalation"},{"answer":1,"ed":"Das Hausrecht steht dem Eigentümer, Besitzer oder Beauftragten zu.","ef":"حق صاحب محل برای مالک، متصرف یا نماینده اوست.","id":"m03","options":[{"de":"Jeder Kunde","fa":"هر مشتری"},{"de":"Der Eigentümer oder sein Beauftragter","fa":"مالک یا نماینده او"},{"de":"Nur die Polizei","fa":"فقط پلیس"},{"de":"Der lauteste Besucher","fa":"پرصداترین بازدیدکننده"}],"qd":"Wer übt in einem Einkaufszentrum in der Regel das Hausrecht aus?","qf":"در مرکز خرید معمولاً چه کسی حق صاحب محل را اعمال می‌کند؟","topic":"Hausrecht"},{"answer":1,"ed":"Voraussetzungen sind frische Tat sowie Fluchtverdacht oder nicht feststellbare Identität.","ef":"شرایط: جرم تازه و ظن فرار یا مشخص‌نبودن هویت.","id":"m04","options":[{"de":"Bei jedem Verdacht von gestern","fa":"با هر ظن دیروز"},{"de":"Bei frischer Tat, Fluchtverdacht und unbekannter Identität","fa":"جرم تازه، ظن فرار و هویت نامعلوم"},{"de":"Nur zur Bestrafung","fa":"فقط برای تنبیه"},{"de":"Bei einer Beleidigung vor einer Woche","fa":"برای توهین هفته قبل"}],"qd":"Wann darf eine Privatperson nach §127 StPO jemanden vorläufig festnehmen?","qf":"شخص عادی طبق §127 چه وقت می‌تواند موقتاً کسی را دستگیر کند؟","topic":"§127 StPO"},{"answer":1,"ed":"Notwehr muss gegenwärtig, rechtswidrig und erforderlich sein.","ef":"دفاع باید برابر حمله فعلی و غیرقانونی و لازم باشد.","id":"m05","options":[{"de":"Rache nach dem Angriff","fa":"انتقام بعد از حمله"},{"de":"Erforderliche Abwehr eines gegenwärtigen rechtswidrigen Angriffs","fa":"دفاع لازم برابر حمله فعلی و غیرقانونی"},{"de":"Jede Gewalt gegen Verdächtige","fa":"هر خشونت علیه مظنون"},{"de":"Bestrafung durch die Sicherheitskraft","fa":"تنبیه توسط نیروی امنیت"}],"qd":"Was erlaubt die Notwehr nach §32 StGB?","qf":"دفاع مشروع طبق §32 چه اجازه‌ای می‌دهد؟","topic":"§32 StGB"},{"answer":0,"ed":"Das geschützte Interesse muss deutlich überwiegen; mildestes Mittel wählen.","ef":"منفعت حفاظت‌شده باید آشکارا مهم‌تر باشد و ملایم‌ترین راه انتخاب شود.","id":"m06","options":[{"de":"Interessen abwägen und das mildeste Mittel wählen","fa":"سنجش منافع و انتخاب ملایم‌ترین وسیله"},{"de":"Immer Gewalt anwenden","fa":"همیشه خشونت"},{"de":"Nichts dokumentieren","fa":"هیچ‌چیز ثبت نکردن"},{"de":"Den Schaden vergrößern","fa":"بزرگ‌ترکردن خسارت"}],"qd":"Beim rechtfertigenden Notstand nach §34 StGB muss man vor allem …","qf":"در اضطرار توجیه‌کننده §34 باید بیشتر چه کار کرد؟","topic":"§34 StGB"},{"answer":0,"ed":"Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht.","ef":"برداشتن مال منقول دیگری با قصد تصاحب.","id":"m07","options":[{"de":"Eine fremde bewegliche Sache mit Zueignungsabsicht wegnehmen","fa":"برداشتن مال منقول دیگری با قصد تصاحب"},{"de":"Eine Sache nur ansehen","fa":"فقط نگاه‌کردن به مال"},{"de":"Eine eigene Sache verkaufen","fa":"فروختن مال خود"},{"de":"Einen Schaden aus Versehen verursachen","fa":"خسارت اتفاقی"}],"qd":"Diebstahl nach §242 StGB bedeutet …","qf":"سرقت طبق §242 یعنی چه؟","topic":"§242 StGB"},{"answer":0,"ed":"Körperliche Misshandlung oder Gesundheitsschädigung.","ef":"بدرفتاری جسمی یا آسیب به سلامتی.","id":"m08","options":[{"de":"Einen Menschen schlagen und verletzen","fa":"زدن و زخمی‌کردن انسان"},{"de":"Höflich grüßen","fa":"سلام مؤدبانه"},{"de":"Einen Weg zeigen","fa":"نشان‌دادن راه"},{"de":"Ein Formular ausfüllen","fa":"پرکردن فرم"}],"qd":"Welche Handlung ist eine Körperverletzung nach §223 StGB?","qf":"کدام کار آسیب بدنی طبق §223 است؟","topic":"§223 StGB"},{"answer":0,"ed":"Widerrechtliches Eindringen oder Verweilen trotz Aufforderung.","ef":"ورود غیرقانونی یا ماندن با وجود درخواست ترک.","id":"m09","options":[{"de":"Trotz Aufforderung in einem geschützten Raum bleibt","fa":"با وجود درخواست، در فضای حفاظت‌شده بماند"},{"de":"Im Park spazieren geht","fa":"در پارک قدم بزند"},{"de":"Ein Ticket kauft","fa":"بلیت بخرد"},{"de":"Nach dem Weg fragt","fa":"راه بپرسد"}],"qd":"Hausfriedensbruch nach §123 StGB liegt vor, wenn jemand …","qf":"ورود غیرمجاز §123 چه وقت است؟","topic":"§123 StGB"},{"answer":0,"ed":"§185 StGB regelt die Beleidigung.","ef":"ماده ۱۸۵ توهین را تنظیم می‌کند.","id":"m10","options":[{"de":"§185 StGB","fa":"ماده ۱۸۵"},{"de":"§242 StGB","fa":"ماده ۲۴۲"},{"de":"§34a GewO","fa":"ماده ۳۴a قانون کسب‌وکار"},{"de":"§127 StPO","fa":"ماده ۱۲۷ آیین دادرسی"}],"qd":"Eine schwere Beleidigung kann strafbar sein nach …","qf":"توهین شدید طبق کدام ماده می‌تواند مجازات داشته باشد؟","topic":"§185 StGB"},{"answer":0,"ed":"Beschädigung einer fremden Sache ist Sachbeschädigung.","ef":"آسیب به مال دیگری تخریب مال است.","id":"m11","options":[{"de":"Sachbeschädigung, §303 StGB","fa":"تخریب مال، ماده ۳۰۳"},{"de":"Notwehr, §32 StGB","fa":"دفاع مشروع، ماده ۳۲"},{"de":"Hausrecht","fa":"حق صاحب محل"},{"de":"Erste Hilfe","fa":"کمک اولیه"}],"qd":"Ein Besucher zerkratzt mutwillig ein Auto. Das ist vor allem …","qf":"بازدیدکننده عمداً ماشین را خط می‌اندازد. این بیشتر چیست؟","topic":"§303 StGB"},{"answer":0,"ed":"Klare Anweisungen und freie Fluchtwege verhindern Panikschäden.","ef":"دستور روشن و راه فرار آزاد جلوی آسیب وحشت را می‌گیرد.","id":"m12","options":[{"de":"Ruhe bewahren, Durchsage, Fluchtwege öffnen, Evakuierung","fa":"آرامش، اعلام، بازکردن راه فرار و تخلیه"},{"de":"Alle Türen schließen","fa":"بستن همه درها"},{"de":"Die Musik lauter machen","fa":"بلندترکردن موسیقی"},{"de":"Nur filmen","fa":"فقط فیلم‌گرفتن"}],"qd":"Bei Rauch und Panik in einer Halle ist zuerst wichtig:","qf":"هنگام دود و وحشت در سالن، اول چه مهم است؟","topic":"Panik"},{"answer":0,"ed":"Atemwege sichern, Notruf 112 und bis zum Rettungsdienst betreuen.","ef":"راه تنفس، تماس ۱۱۲ و مراقبت تا رسیدن امداد.","id":"m13","options":[{"de":"Stabile Seitenlage, 112 rufen, betreuen","fa":"وضعیت پهلو، تماس ۱۱۲ و مراقبت"},{"de":"Wasser in den Mund geben","fa":"دادن آب در دهان"},{"de":"Allein lassen","fa":"تنها گذاشتن"},{"de":"Schütteln und schlagen","fa":"تکان‌دادن و زدن"}],"qd":"Eine Person ist bewusstlos und atmet normal. Was tun Sie?","qf":"شخص بیهوش است و طبیعی نفس می‌کشد. چه می‌کنی؟","topic":"Erste Hilfe"},{"answer":0,"ed":"Am Sammelplatz wird Vollständigkeit geprüft.","ef":"در محل تجمع کامل‌بودن افراد بررسی می‌شود.","id":"m14","options":[{"de":"Zum festgelegten Sammelplatz","fa":"محل تجمع تعیین‌شده"},{"de":"In den Keller","fa":"زیرزمین"},{"de":"Zurück in die Gefahr","fa":"برگشت به خطر"},{"de":"Auf das Dach","fa":"پشت‌بام"}],"qd":"Wohin werden Menschen bei einer Evakuierung geführt?","qf":"هنگام تخلیه، مردم کجا برده می‌شوند؟","topic":"Evakuierung"},{"answer":0,"ed":"Ich-Botschaften beschreiben Bedarf ohne Vorwurf.","ef":"پیام من نیاز را بدون سرزنش می‌گوید.","id":"m15","options":[{"de":"„Ich brauche hier Abstand, damit wir sicher sprechen können.“","fa":"«من اینجا فاصله لازم دارم تا امن صحبت کنیم.»"},{"de":"„Du bist immer schuld!“","fa":"«تو همیشه مقصری!»"},{"de":"„Halt den Mund!“","fa":"«خفه شو!»"},{"de":"„Du bist dumm!“","fa":"«تو احمقی!»"}],"qd":"Eine Ich-Botschaft ist zum Beispiel:","qf":"پیام «من» مثلاً کدام است؟","topic":"Kommunikation"},{"answer":0,"ed":"Frustration ist Gefühl, Aggression ist schädigendes Verhalten.","ef":"ناکامی احساس است؛ پرخاشگری رفتار آسیب‌زننده.","id":"m16","options":[{"de":"Ein Gefühl bei blockiertem Ziel","fa":"احساس هنگام بسته‌شدن راه هدف"},{"de":"Immer ein Schlag","fa":"همیشه یک ضربه"},{"de":"Eine Straftat","fa":"یک جرم"},{"de":"Ein Hausverbot","fa":"ممنوعیت ورود"}],"qd":"Frustration ist …","qf":"ناکامی چیست؟","topic":"Frustration"},{"answer":0,"ed":"Die Intimzone ist nur für sehr nahe Personen.","ef":"حریم بسیار نزدیک فقط برای افراد خیلی نزدیک است.","id":"m17","options":[{"de":"Intimzone","fa":"حریم بسیار نزدیک"},{"de":"Öffentliche Zone","fa":"حریم عمومی"},{"de":"Gesellschaftliche Zone","fa":"حریم اجتماعی"},{"de":"Sammelplatz","fa":"محل تجمع"}],"qd":"Welche Zone ist die engste persönliche Zone?","qf":"نزدیک‌ترین حریم شخصی کدام است؟","topic":"Distanzzonen"},{"answer":0,"ed":"Prüfen, erklären und bei Problemen den Vorgesetzten informieren.","ef":"بررسی، توضیح و در مشکل اطلاع به مسئول.","id":"m18","options":[{"de":"Ausweis/Berechtigung prüfen und freundlich erklären","fa":"بررسی کارت/مجوز و توضیح مؤدبانه"},{"de":"Jeden ohne Prüfung durchlassen","fa":"عبور همه بدون بررسی"},{"de":"Personen beleidigen","fa":"توهین به افراد"},{"de":"Taschen immer gewaltsam öffnen","fa":"بازکردن اجباری همیشگی کیف‌ها"}],"qd":"Bei der Zutrittskontrolle ist richtig:","qf":"در کنترل ورود کدام درست است؟","topic":"Zutrittskontrolle"},{"answer":0,"ed":"Daten minimieren, Zweck beachten und vertraulich behandeln.","ef":"داده کم، هدف مشخص و رفتار محرمانه.","id":"m19","options":[{"de":"Personendaten nur zweckgebunden und vertraulich nutzen","fa":"استفاده از داده شخصی فقط برای هدف و محرمانه"},{"de":"Fotos von Kunden privat teilen","fa":"اشتراک خصوصی عکس مشتری"},{"de":"Listen öffentlich aushängen","fa":"نصب عمومی فهرست‌ها"},{"de":"Passwörter weitergeben","fa":"دادن رمزها به دیگران"}],"qd":"Was gehört zum Datenschutz im Sicherheitsdienst?","qf":"حفاظت داده در نگهبانی شامل چیست؟","topic":"Datenschutz"},{"answer":0,"ed":"§34a GewO regelt das Bewachungsgewerbe.","ef":"ماده ۳۴a کسب نگهبانی را تنظیم می‌کند.","id":"m20","options":[{"de":"Bewachungsgewerbe und Zuverlässigkeit/Sachkunde","fa":"کسب نگهبانی و اعتماد/تخصص"},{"de":"Diebstahl","fa":"سرقت"},{"de":"Körperverletzung","fa":"آسیب بدنی"},{"de":"Hausfriedensbruch","fa":"ورود غیرمجاز"}],"qd":"§34a GewO betrifft vor allem …","qf":"ماده ۳۴a بیشتر درباره چیست؟","topic":"§34a GewO"},{"answer":0,"ed":"Zeugen sichern Beweise für Polizei und Bericht.","ef":"شاهدان برای پلیس و گزارش دلیل را حفظ می‌کنند.","id":"m21","options":[{"de":"Namen/Kontakt sichern und Aussage sachlich dokumentieren","fa":"ثبت نام/تماس و مستندسازی منطقی گفته‌ها"},{"de":"Zeugen wegschicken","fa":"فرستادن شاهدان"},{"de":"Aussagen erfinden","fa":"ساختن گفته‌ها"},{"de":"Alles löschen","fa":"حذف همه‌چیز"}],"qd":"Nach einem Vorfall mit Zeugen ist wichtig:","qf":"بعد از حادثه با شاهدان چه مهم است؟","topic":"Zeugen"},{"answer":0,"ed":"Sachlich, vollständig und ohne Spekulation dokumentieren.","ef":"منطقی، کامل و بدون حدس ثبت کن.","id":"m22","options":[{"de":"Wer, was, wann, wo, Maßnahmen und Ergebnis","fa":"چه کسی، چه، کی، کجا، اقدامات و نتیجه"},{"de":"Nur Meinungen","fa":"فقط نظرها"},{"de":"Nur ein Foto ohne Text","fa":"فقط عکس بدون متن"},{"de":"Gerüchte","fa":"شایعه‌ها"}],"qd":"Ein guter Einsatzbericht enthält …","qf":"گزارش خوب عملیات شامل چیست؟","topic":"Dokumentation"},{"answer":0,"ed":"Geeignet, erforderlich und angemessen handeln.","ef":"مناسب، لازم و متناسب عمل کن.","id":"m23","options":[{"de":"Nur das erforderliche und mildeste geeignete Mittel","fa":"فقط وسیله لازم و ملایم‌ترین راه مناسب"},{"de":"Immer maximale Gewalt","fa":"همیشه بیشترین خشونت"},{"de":"Keine Hilfe holen","fa":"کمک نخواستن"},{"de":"Sofort bestrafen","fa":"تنبیه فوری"}],"qd":"Verhältnismäßigkeit bedeutet:","qf":"تناسب یعنی چه؟","topic":"Verhältnismäßigkeit"},{"answer":0,"ed":"Der AED unterstützt bei Herzstillstand mit Sprachanweisungen.","ef":"دستگاه شوک هنگام ایست قلبی با راهنمای صوتی کمک می‌کند.","id":"m24","options":[{"de":"Automatisierter externer Defibrillator","fa":"دستگاه شوک قلبی خودکار خارجی"},{"de":"Allgemeiner Einsatzdienst","fa":"خدمت عمومی عملیات"},{"de":"Ausweis- und Eingangsdienst","fa":"خدمت کارت و ورود"},{"de":"Alarm- und Evakuierungsdienst","fa":"خدمت آژیر و تخلیه"}],"qd":"Wofür steht AED?","qf":"AED یعنی چه؟","topic":"AED"}],"noteDe":"Selbst erstellte Übungsfragen im Prüfungsstil. Keine offiziellen IHK-Fragen.","noteFa":"سؤال‌های تمرینی ساخته‌شده به سبک امتحان؛ سؤال رسمی IHK نیستند.","title":"IHK Test Fachkraft Security","version":2,"writing":[{"c":["abstand|eigenschutz","ruhig|ansprechen","reisende|schuetzen|entfernen","hilfe|polizei|einsatzleiter","dokumentieren"],"id":"w01","label":"Ähnlich 1","mf":"فاصله و حفاظت خود، صحبت آرام، دورکردن مسافران، کمک/پلیس و ثبت.","points":10,"pro":"Ich beachte den Eigenschutz, halte Abstand und spreche den Mann ruhig und bestimmt an. Reisende leite ich aus dem Gefahrenbereich, fordere Unterstützung an und informiere bei weiterer Aggression die Polizei. Unnötige Gewalt vermeide ich und dokumentiere den Einsatz sachlich.","sd":"Am Bahnhof ist ein stark betrunkener Mann aggressiv und schreit Reisende an.","sf":"در ایستگاه قطار مردی بسیار مست پرخاشگر است و سر مسافران فریاد می‌زند.","simple":"Ich halte Abstand, spreche ruhig und bringe Reisende aus der Gefahrenzone. Ich informiere Kollegen und bei Gefahr die Polizei und dokumentiere den Vorfall.","td":"Beschreiben Sie fünf geeignete Maßnahmen der Sicherheitskraft.","tf":"پنج اقدام مناسب نیروی امنیت را توضیح بده.","trap":"Betrunkene nicht provozieren, nicht anfassen ohne Notwendigkeit."},{"c":["frische tat|diebstahl","flucht|identitaet","ansprechen|festhalten|verhaeltnismaessig","polizei|sofort","zeugen|dokumentieren"],"id":"w02","label":"Ähnlich 2","mf":"جرم تازه، ظن فرار/هویت نامعلوم، توقف متناسب، پلیس فوری، شاهد و ثبت.","points":10,"pro":"Die Wegnahme wurde unmittelbar beobachtet, also liegt eine frische Tat vor. Bei Fluchtverdacht oder unbekannter Identität erlaubt §127 StPO eine vorläufige Festnahme mit verhältnismäßigen Mitteln. Ich spreche die Person an, sichere Ware und Zeugen, informiere sofort die Polizei und übergebe Person und Bericht.","sd":"Im Supermarkt beobachten Sie eine Person, die Ware in die Tasche steckt und den Kassenbereich ohne Zahlung verlässt.","sf":"در سوپرمارکت می‌بینی شخصی کالا را در کیف می‌گذارد و بدون پرداخت از صندوق رد می‌شود.","simple":"Es liegt eine frische Tat vor. Wenn die Person flieht oder ihre Identität unbekannt ist, darf ich sie verhältnismäßig vorläufig festhalten, sofort die Polizei rufen, Zeugen sichern und alles dokumentieren.","td":"Prüfen Sie, ob eine vorläufige Festnahme nach §127 StPO möglich ist, und beschreiben Sie Ihr Vorgehen.","tf":"بررسی کن دستگیری موقت طبق §127 ممکن است یا نه و روش کارت را توضیح بده.","trap":"Keine Bestrafung und keine Gewalt über das erforderliche Maß."},{"c":["abstand|ruhig","eingang|frei|notaufnahme","verstaendnis|erklaeren","hilfe|einsatzleiter|polizei","dokumentieren"],"id":"w03","label":"Ähnlich 3","mf":"آرامش، آزاد نگه‌داشتن ورودی، همدلی و توضیح، کمک/پلیس، ثبت.","points":10,"pro":"Ich schütze zuerst den Zugang zur Notaufnahme und leite Patienten sicher vorbei. Den Angehörigen spreche ich ruhig an, zeige Verständnis und erkläre die Gefahr der Blockade. Bei weiterer Weigerung informiere ich Einsatzleiter und Polizei, vermeide Gewalt und dokumentiere sachlich.","sd":"Im Krankenhaus schreit ein Angehöriger das Personal an und blockiert den Eingang zur Notaufnahme.","sf":"در بیمارستان همراه بیمار سر کارکنان فریاد می‌زند و ورودی اورژانس را بسته است.","simple":"Ich bleibe ruhig, halte Abstand und erkläre, dass der Eingang frei bleiben muss. Ich biete ein Gespräch an einem ruhigen Ort an, hole Unterstützung und dokumentiere den Vorfall.","td":"Beschreiben Sie Ihr deeskalierendes Vorgehen und den Schutz der Notaufnahme.","tf":"روش تنش‌زدایی و حفاظت از اورژانس را توضیح بده.","trap":"Notaufnahme niemals blockiert lassen; Patienten nicht gefährden."},{"c":["beschreibung|kleidung","durchsage|infopunkt","kollegen|ausgaenge|suche","mutter|betreuen|kontakt","polizei|dokumentieren"],"id":"w04","label":"Ähnlich 4","mf":"آرام‌کردن مادر، مشخصات، اطلاع همکار و خروجی‌ها، اعلام بلندگو، پلیس و ثبت.","points":10,"pro":"Ich betreue die Mutter an einem festen Infopunkt und erfasse Aussehen, Kleidung, letzte Position und Telefonnummer. Kollegen sichern Ausgänge und suchen systematisch, eine Durchsage wird veranlasst. Wird das Kind nicht schnell gefunden, informiere ich die Polizei und dokumentiere alle Maßnahmen.","sd":"Auf einem Festival meldet eine Mutter ihr fünfjähriges Kind als vermisst.","sf":"در جشنواره مادری کودک پنج‌ساله‌اش را گمشده اعلام می‌کند.","simple":"Ich beruhige die Mutter, nehme Beschreibung und Kleidung auf, informiere Kollegen und Ausgänge, veranlasse eine Durchsage und melde den Fall bei Bedarf der Polizei.","td":"Beschreiben Sie fünf Maßnahmen zur Suche und Betreuung.","tf":"پنج اقدام برای جست‌وجو و مراقبت را توضیح بده.","trap":"Mutter nicht allein lassen; keine privaten Daten öffentlich durchsagen."},{"c":["ruhig|gespraech","zufahrt|sicherheit|rettungsweg","einsatzleiter|polizei","keine gewalt|verhaeltnismaessig","dokumentieren"],"id":"w05","label":"Ähnlich 5","mf":"احترام به تجمع آرام، گفت‌وگو، آزاد بودن راه امداد، مسئول/پلیس، بدون خشونت و ثبت.","points":10,"pro":"Ich respektiere die friedliche Versammlung, halte Abstand und suche das Gespräch mit einem Ansprechpartner. Rettungs- und Fluchtwege müssen frei bleiben; Lieferverkehr leite ich um. Bei Blockade oder Gefahr informiere ich Einsatzleiter und Polizei, handle verhältnismäßig und dokumentiere sachlich.","sd":"Vor einem Werkstor demonstrieren Personen und blockieren die Zufahrt für Lieferfahrzeuge.","sf":"جلوی دروازه کارخانه افرادی تظاهرات می‌کنند و مسیر ورود کامیون‌ها را بسته‌اند.","simple":"Ich bleibe ruhig, spreche mit einem Ansprechpartner und erkläre, dass Rettungswege frei bleiben müssen. Ich informiere Einsatzleiter und Polizei und dokumentiere die Lage ohne Gewalt.","td":"Beschreiben Sie Ihr Verhalten unter Beachtung von Versammlungsfreiheit und Sicherheit.","tf":"رفتارت را با رعایت آزادی تجمع و امنیت توضیح بده.","trap":"Friedliche Demonstration nicht selbst auflösen; Polizei ist zuständig."},{"c":["hausrecht|hausverbot","ruhig|erklaeren|abstand","tuer|sichern|kollegen","polizei|hausfriedensbruch","dokumentieren"],"id":"w06","label":"Ähnlich 6","mf":"حق صاحب محل، توضیح آرام، تأمین در با همکار، پلیس و ثبت.","points":10,"pro":"Der Betreiber übt das Hausrecht aus und darf Hausverbot erteilen. Ich erkläre dies ruhig, halte Abstand und sichere den Eingang mit Kollegen. Dringt der Gast trotzdem ein oder bleibt trotz Aufforderung, kann Hausfriedensbruch vorliegen; ich informiere die Polizei und dokumentiere.","sd":"Ein Gast mit Hausverbot will trotz Verbot in eine Diskothek und drängt gegen die Tür.","sf":"مهمانی با ممنوعیت ورود، با وجود ممنوعیت می‌خواهد وارد دیسکو شود و به در فشار می‌آورد.","simple":"Ich erkläre ruhig das Hausverbot und verweigere den Zutritt. Ich sichere die Tür mit Kollegen, rufe bei weiterem Drängen die Polizei und dokumentiere den Vorfall.","td":"Erläutern Sie Hausrecht und Ihr weiteres Vorgehen.","tf":"حق صاحب محل و ادامه کارت را توضیح بده.","trap":"Nicht schlagen oder beleidigen; Zutritt nur verweigern und sichern."},{"c":["sachbeschaedigung|303","frische tat|flucht","identitaet|festhalten","polizei|zeugen","dokumentieren|fotos"],"id":"w07","label":"Ähnlich 7","mf":"تخریب مال ۳۰۳، جرم تازه و فرار، هویت نامعلوم، پلیس/شاهد/ثبت.","points":10,"pro":"Die mutwillige Beschädigung erfüllt §303 StGB. Da die Tat frisch ist, der Jugendliche flieht und seine Identität unbekannt ist, ist eine vorläufige Festnahme nach §127 StPO möglich. Ich handle verhältnismäßig, informiere sofort die Polizei, sichere Zeugen und dokumentiere Schaden und Ablauf.","sd":"Im Park beschädigt ein Jugendlicher mutwillig eine Bank und läuft weg, als er Sie sieht.","sf":"در پارک جوانی عمداً نیمکت را خراب می‌کند و با دیدن تو فرار می‌کند.","simple":"Es ist Sachbeschädigung nach §303 StGB und eine frische Tat. Bei Flucht und unbekannter Identität darf ich ihn verhältnismäßig festhalten, die Polizei rufen, Zeugen und Schäden dokumentieren.","td":"Prüfen Sie Straftat und mögliche Maßnahmen nach §127 StPO.","tf":"جرم و اقدامات ممکن طبق §127 را بررسی کن.","trap":"Bei Kindern/Jugendlichen besonders verhältnismäßig handeln."},{"c":["ruhe|durchsage","alle ausgaenge|fluchtwege","einsatzleiter|feuerwehr|112","sammelplatz|vollstaendigkeit","dokumentieren"],"id":"w08","label":"Ähnlich 8","mf":"آرامش و اعلام، همه خروجی‌ها، آتش‌نشانی ۱۱۲، محل تجمع و ثبت.","points":10,"pro":"Ich alarmiere Einsatzleiter und Feuerwehr über 112 und veranlasse eine ruhige, klare Durchsage. Alle Notausgänge werden geöffnet, Besucher gleichmäßig verteilt und zum Sammelplatz geführt. Niemand darf zurück in die Halle; Vollständigkeit und Vorfall werden dokumentiert.","sd":"Bei einem Konzert steigt Rauch auf, Besucher drängen zu einem einzigen Ausgang.","sf":"در کنسرت دود بلند می‌شود و بازدیدکنندگان به یک خروجی هجوم می‌آورند.","simple":"Ich bleibe ruhig, veranlasse eine klare Durchsage, öffne alle Fluchtwege und leite Besucher zum Sammelplatz. Ich informiere Einsatzleiter und Feuerwehr und prüfe die Vollständigkeit.","td":"Beschreiben Sie Evakuierung und Panikvermeidung.","tf":"تخلیه و جلوگیری از وحشت را توضیح بده.","trap":"Nicht nur einen Ausgang nutzen; keine Rückkehr in die Gefahr."},{"c":["opfer|betreuen|beruhigen","beschreibung|richtung","kollegen|ausgaenge","polizei|zeugen|video","dokumentieren"],"id":"w09","label":"Ähnlich 9","mf":"مراقبت قربانی، مشخصات و جهت فرار، همکار در خروجی، پلیس/شاهد/ویدئو، ثبت.","points":10,"pro":"Ich betreue die Kundin und erfasse Täterbeschreibung, Fluchtrichtung und gestohlene Gegenstände. Kollegen sichern Ausgänge und beobachten, ohne sich zu gefährden. Polizei, Zeugen und Videoaufnahmen werden gesichert; bei frischer Tat und Flucht ist §127 StPO zu prüfen. Der Bericht erfolgt sachlich.","sd":"Im Einkaufszentrum wird einer Kundin die Geldbörse gestohlen. Der Täter ist noch in der Nähe.","sf":"در مرکز خرید کیف پول مشتری دزدیده شده و سارق هنوز نزدیک است.","simple":"Ich beruhige die Kundin, nehme die Täterbeschreibung auf, informiere Kollegen an den Ausgängen und die Polizei, sichere Zeugen und Video und dokumentiere alles.","td":"Beschreiben Sie Hilfe für das Opfer und Sicherung des Täters/der Beweise.","tf":"کمک به قربانی و تأمین سارق/شواهد را توضیح بده.","trap":"Opfer nicht allein lassen; Video nur datenschutzkonform sichern."},{"c":["abstand|ruhig|respekt","trennen|gespraech|dolmetscher","bewohner|schuetzen","leitung|sozialdienst|polizei","dokumentieren"],"id":"w10","label":"Ähnlich 10","mf":"احترام و آرامش، جداکردن با گفت‌وگو/مترجم، حفاظت ساکنان، مدیریت/پلیس، ثبت.","points":10,"pro":"Ich handle respektvoll und ohne Vorurteile, halte Abstand und spreche beide getrennt an, bei Bedarf mit Dolmetscher. Andere Bewohner bringe ich in Sicherheit und informiere Leitung oder Sozialdienst. Bei Gewalt oder Waffen rufe ich die Polizei und dokumentiere sachlich.","sd":"In einer Flüchtlingsunterkunft streiten zwei Bewohner lautstark, andere Bewohner haben Angst.","sf":"در اقامتگاه پناهندگان دو ساکن با صدای بلند دعوا می‌کنند و دیگران می‌ترسند.","simple":"Ich bleibe ruhig und respektvoll, halte Abstand und trenne die Personen durch ein Gespräch, wenn möglich mit Dolmetscher. Ich schütze andere Bewohner, informiere Leitung und dokumentiere.","td":"Beschreiben Sie deeskalierendes und respektvolles Vorgehen.","tf":"رفتار تنش‌زدا و محترمانه را توضیح بده.","trap":"Keine Diskriminierung; Privatsphäre und Würde achten."},{"c":["diebstahl|242|sachbeschaedigung|303","frische tat|flucht","abstand|eigenschutz","polizei|zeugen|video","dokumentieren"],"id":"w11","label":"Ähnlich 11","mf":"سرقت ۲۴۲ و تخریب ۳۰۳، فاصله و حفاظت خود، پلیس، شاهد/ویدئو، ثبت.","points":10,"pro":"Das Einschlagen der Scheibe ist Sachbeschädigung nach §303 StGB, die Wegnahme der Tasche Diebstahl nach §242 StGB, möglicherweise ein besonders schwerer Fall. Ich beachte Eigenschutz, beobachte aus sicherer Entfernung, alarmiere die Polizei und sichere Zeugen, Video und Spuren für den Bericht.","sd":"Im Parkhaus sehen Sie eine Person, die eine Autoscheibe einschlägt und eine Tasche herausnimmt.","sf":"در پارکینگ طبقاتی شخصی شیشه ماشین را می‌شکند و کیفی بیرون می‌آورد.","simple":"Es liegen Diebstahl und Sachbeschädigung vor. Ich halte Abstand, beobachte, informiere sofort die Polizei, sichere Zeugen und Video und dokumentiere den Vorfall.","td":"Prüfen Sie Straftaten und Ihr Vorgehen.","tf":"جرم‌ها و روش کارت را بررسی کن.","trap":"Nicht in ein Fahrzeug greifen oder Täter unnötig gefährden."},{"c":["zutritt|stopp|kapazitaet","ruhig|erklaeren|durchsage","fluchtwege|frei","einsatzleiter|veranstalter","dokumentieren"],"id":"w12","label":"Ähnlich 12","mf":"توقف ورود به علت ظرفیت، توضیح آرام، راه فرار آزاد، برگزارکننده/مسئول، ثبت.","points":10,"pro":"Bei erreichter Kapazität verhänge ich einen Zutrittsstopp und erkläre dies ruhig per Durchsage. Wartende leite ich in einen sicheren Bereich, Flucht- und Rettungswege bleiben frei. Veranstalter und Einsatzleiter werden informiert; bei Gefahr erfolgt eine geordnete Räumung und Dokumentation.","sd":"Bei einer Veranstaltung ist der Saal überfüllt, weitere Besucher drängen am Eingang.","sf":"در مراسم سالن بیش از ظرفیت پر است و بازدیدکنندگان بیشتری در ورودی فشار می‌آورند.","simple":"Ich stoppe den Zutritt, erkläre ruhig die Kapazitätsgrenze und halte Fluchtwege frei. Ich informiere Veranstalter und Einsatzleiter und dokumentiere die Lage.","td":"Beschreiben Sie Zutrittsstopp und sichere Besucherlenkung.","tf":"توقف ورود و هدایت امن بازدیدکنندگان را توضیح بده.","trap":"Kapazität nicht überschreiten; Eingang nicht blockieren."}]}
+{
+ "mcq": [
+  {
+   "answer": 0,
+   "ed": "Eigenschutz und Abstand schaffen Zeit zum Reagieren und Hilfeholen.",
+   "ef": "حفاظت از خود و فاصله، برای واکنش و کمک‌خواستن زمان می‌سازد.",
+   "id": "m01",
+   "options": [
+    {
+     "de": "Der Eigenschutz und ein sicherer Abstand",
+     "fa": "حفاظت از خود و فاصله امن"
+    },
+    {
+     "de": "Sofortiges Festhalten der Person",
+     "fa": "گرفتن فوری شخص"
+    },
+    {
+     "de": "Lautes Schreien",
+     "fa": "فریاد بلند"
+    },
+    {
+     "de": "Filmen aus nächster Nähe",
+     "fa": "فیلم‌گرفتن از نزدیک‌ترین فاصله"
+    }
+   ],
+   "qd": "Was steht bei einer gefährlichen Situation für die Sicherheitskraft an erster Stelle?",
+   "qf": "در موقعیت خطرناک، برای نیروی امنیت چه چیزی اول است؟",
+   "topic": "Eigenschutz"
+  },
+  {
+   "answer": 1,
+   "ed": "Ruhige Kommunikation und Abstand verhindern Eskalation.",
+   "ef": "ارتباط آرام و فاصله جلوی تشدید تنش را می‌گیرد.",
+   "id": "m02",
+   "options": [
+    {
+     "de": "Zurückbeleidigen",
+     "fa": "توهین متقابل"
+    },
+    {
+     "de": "Ruhig bleiben, Abstand halten und sachlich sprechen",
+     "fa": "آرام ماندن، فاصله و صحبت منطقی"
+    },
+    {
+     "de": "Die Person schubsen",
+     "fa": "هل‌دادن شخص"
+    },
+    {
+     "de": "Ohne Meldung weggehen",
+     "fa": "رفتن بدون گزارش"
+    }
+   ],
+   "qd": "Ein Besucher beleidigt Sie. Was ist die beste erste Reaktion?",
+   "qf": "بازدیدکننده‌ای به تو توهین می‌کند. بهترین واکنش اول چیست؟",
+   "topic": "Deeskalation"
+  },
+  {
+   "answer": 1,
+   "ed": "Das Hausrecht steht dem Eigentümer, Besitzer oder Beauftragten zu.",
+   "ef": "حق صاحب محل برای مالک، متصرف یا نماینده اوست.",
+   "id": "m03",
+   "options": [
+    {
+     "de": "Jeder Kunde",
+     "fa": "هر مشتری"
+    },
+    {
+     "de": "Der Eigentümer oder sein Beauftragter",
+     "fa": "مالک یا نماینده او"
+    },
+    {
+     "de": "Nur die Polizei",
+     "fa": "فقط پلیس"
+    },
+    {
+     "de": "Der lauteste Besucher",
+     "fa": "پرصداترین بازدیدکننده"
+    }
+   ],
+   "qd": "Wer übt in einem Einkaufszentrum in der Regel das Hausrecht aus?",
+   "qf": "در مرکز خرید معمولاً چه کسی حق صاحب محل را اعمال می‌کند؟",
+   "topic": "Hausrecht"
+  },
+  {
+   "answer": 1,
+   "ed": "Voraussetzungen sind frische Tat sowie Fluchtverdacht oder nicht feststellbare Identität.",
+   "ef": "شرایط: جرم تازه و ظن فرار یا مشخص‌نبودن هویت.",
+   "id": "m04",
+   "options": [
+    {
+     "de": "Bei jedem Verdacht von gestern",
+     "fa": "با هر ظن دیروز"
+    },
+    {
+     "de": "Bei frischer Tat, Fluchtverdacht und unbekannter Identität",
+     "fa": "جرم تازه، ظن فرار و هویت نامعلوم"
+    },
+    {
+     "de": "Nur zur Bestrafung",
+     "fa": "فقط برای تنبیه"
+    },
+    {
+     "de": "Bei einer Beleidigung vor einer Woche",
+     "fa": "برای توهین هفته قبل"
+    }
+   ],
+   "qd": "Wann darf eine Privatperson nach §127 StPO jemanden vorläufig festnehmen?",
+   "qf": "شخص عادی طبق §127 چه وقت می‌تواند موقتاً کسی را دستگیر کند؟",
+   "topic": "§127 StPO"
+  },
+  {
+   "answer": 1,
+   "ed": "Notwehr muss gegenwärtig, rechtswidrig und erforderlich sein.",
+   "ef": "دفاع باید برابر حمله فعلی و غیرقانونی و لازم باشد.",
+   "id": "m05",
+   "options": [
+    {
+     "de": "Rache nach dem Angriff",
+     "fa": "انتقام بعد از حمله"
+    },
+    {
+     "de": "Erforderliche Abwehr eines gegenwärtigen rechtswidrigen Angriffs",
+     "fa": "دفاع لازم برابر حمله فعلی و غیرقانونی"
+    },
+    {
+     "de": "Jede Gewalt gegen Verdächtige",
+     "fa": "هر خشونت علیه مظنون"
+    },
+    {
+     "de": "Bestrafung durch die Sicherheitskraft",
+     "fa": "تنبیه توسط نیروی امنیت"
+    }
+   ],
+   "qd": "Was erlaubt die Notwehr nach §32 StGB?",
+   "qf": "دفاع مشروع طبق §32 چه اجازه‌ای می‌دهد؟",
+   "topic": "§32 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Das geschützte Interesse muss deutlich überwiegen; mildestes Mittel wählen.",
+   "ef": "منفعت حفاظت‌شده باید آشکارا مهم‌تر باشد و ملایم‌ترین راه انتخاب شود.",
+   "id": "m06",
+   "options": [
+    {
+     "de": "Interessen abwägen und das mildeste Mittel wählen",
+     "fa": "سنجش منافع و انتخاب ملایم‌ترین وسیله"
+    },
+    {
+     "de": "Immer Gewalt anwenden",
+     "fa": "همیشه خشونت"
+    },
+    {
+     "de": "Nichts dokumentieren",
+     "fa": "هیچ‌چیز ثبت نکردن"
+    },
+    {
+     "de": "Den Schaden vergrößern",
+     "fa": "بزرگ‌ترکردن خسارت"
+    }
+   ],
+   "qd": "Beim rechtfertigenden Notstand nach §34 StGB muss man vor allem …",
+   "qf": "در اضطرار توجیه‌کننده §34 باید بیشتر چه کار کرد؟",
+   "topic": "§34 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht.",
+   "ef": "برداشتن مال منقول دیگری با قصد تصاحب.",
+   "id": "m07",
+   "options": [
+    {
+     "de": "Eine fremde bewegliche Sache mit Zueignungsabsicht wegnehmen",
+     "fa": "برداشتن مال منقول دیگری با قصد تصاحب"
+    },
+    {
+     "de": "Eine Sache nur ansehen",
+     "fa": "فقط نگاه‌کردن به مال"
+    },
+    {
+     "de": "Eine eigene Sache verkaufen",
+     "fa": "فروختن مال خود"
+    },
+    {
+     "de": "Einen Schaden aus Versehen verursachen",
+     "fa": "خسارت اتفاقی"
+    }
+   ],
+   "qd": "Diebstahl nach §242 StGB bedeutet …",
+   "qf": "سرقت طبق §242 یعنی چه؟",
+   "topic": "§242 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Körperliche Misshandlung oder Gesundheitsschädigung.",
+   "ef": "بدرفتاری جسمی یا آسیب به سلامتی.",
+   "id": "m08",
+   "options": [
+    {
+     "de": "Einen Menschen schlagen und verletzen",
+     "fa": "زدن و زخمی‌کردن انسان"
+    },
+    {
+     "de": "Höflich grüßen",
+     "fa": "سلام مؤدبانه"
+    },
+    {
+     "de": "Einen Weg zeigen",
+     "fa": "نشان‌دادن راه"
+    },
+    {
+     "de": "Ein Formular ausfüllen",
+     "fa": "پرکردن فرم"
+    }
+   ],
+   "qd": "Welche Handlung ist eine Körperverletzung nach §223 StGB?",
+   "qf": "کدام کار آسیب بدنی طبق §223 است؟",
+   "topic": "§223 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Widerrechtliches Eindringen oder Verweilen trotz Aufforderung.",
+   "ef": "ورود غیرقانونی یا ماندن با وجود درخواست ترک.",
+   "id": "m09",
+   "options": [
+    {
+     "de": "Trotz Aufforderung in einem geschützten Raum bleibt",
+     "fa": "با وجود درخواست، در فضای حفاظت‌شده بماند"
+    },
+    {
+     "de": "Im Park spazieren geht",
+     "fa": "در پارک قدم بزند"
+    },
+    {
+     "de": "Ein Ticket kauft",
+     "fa": "بلیت بخرد"
+    },
+    {
+     "de": "Nach dem Weg fragt",
+     "fa": "راه بپرسد"
+    }
+   ],
+   "qd": "Hausfriedensbruch nach §123 StGB liegt vor, wenn jemand …",
+   "qf": "ورود غیرمجاز §123 چه وقت است؟",
+   "topic": "§123 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "§185 StGB regelt die Beleidigung.",
+   "ef": "ماده ۱۸۵ توهین را تنظیم می‌کند.",
+   "id": "m10",
+   "options": [
+    {
+     "de": "§185 StGB",
+     "fa": "ماده ۱۸۵"
+    },
+    {
+     "de": "§242 StGB",
+     "fa": "ماده ۲۴۲"
+    },
+    {
+     "de": "§34a GewO",
+     "fa": "ماده ۳۴a قانون کسب‌وکار"
+    },
+    {
+     "de": "§127 StPO",
+     "fa": "ماده ۱۲۷ آیین دادرسی"
+    }
+   ],
+   "qd": "Eine schwere Beleidigung kann strafbar sein nach …",
+   "qf": "توهین شدید طبق کدام ماده می‌تواند مجازات داشته باشد؟",
+   "topic": "§185 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Beschädigung einer fremden Sache ist Sachbeschädigung.",
+   "ef": "آسیب به مال دیگری تخریب مال است.",
+   "id": "m11",
+   "options": [
+    {
+     "de": "Sachbeschädigung, §303 StGB",
+     "fa": "تخریب مال، ماده ۳۰۳"
+    },
+    {
+     "de": "Notwehr, §32 StGB",
+     "fa": "دفاع مشروع، ماده ۳۲"
+    },
+    {
+     "de": "Hausrecht",
+     "fa": "حق صاحب محل"
+    },
+    {
+     "de": "Erste Hilfe",
+     "fa": "کمک اولیه"
+    }
+   ],
+   "qd": "Ein Besucher zerkratzt mutwillig ein Auto. Das ist vor allem …",
+   "qf": "بازدیدکننده عمداً ماشین را خط می‌اندازد. این بیشتر چیست؟",
+   "topic": "§303 StGB"
+  },
+  {
+   "answer": 0,
+   "ed": "Klare Anweisungen und freie Fluchtwege verhindern Panikschäden.",
+   "ef": "دستور روشن و راه فرار آزاد جلوی آسیب وحشت را می‌گیرد.",
+   "id": "m12",
+   "options": [
+    {
+     "de": "Ruhe bewahren, Durchsage, Fluchtwege öffnen, Evakuierung",
+     "fa": "آرامش، اعلام، بازکردن راه فرار و تخلیه"
+    },
+    {
+     "de": "Alle Türen schließen",
+     "fa": "بستن همه درها"
+    },
+    {
+     "de": "Die Musik lauter machen",
+     "fa": "بلندترکردن موسیقی"
+    },
+    {
+     "de": "Nur filmen",
+     "fa": "فقط فیلم‌گرفتن"
+    }
+   ],
+   "qd": "Bei Rauch und Panik in einer Halle ist zuerst wichtig:",
+   "qf": "هنگام دود و وحشت در سالن، اول چه مهم است؟",
+   "topic": "Panik"
+  },
+  {
+   "answer": 0,
+   "ed": "Atemwege sichern, Notruf 112 und bis zum Rettungsdienst betreuen.",
+   "ef": "راه تنفس، تماس ۱۱۲ و مراقبت تا رسیدن امداد.",
+   "id": "m13",
+   "options": [
+    {
+     "de": "Stabile Seitenlage, 112 rufen, betreuen",
+     "fa": "وضعیت پهلو، تماس ۱۱۲ و مراقبت"
+    },
+    {
+     "de": "Wasser in den Mund geben",
+     "fa": "دادن آب در دهان"
+    },
+    {
+     "de": "Allein lassen",
+     "fa": "تنها گذاشتن"
+    },
+    {
+     "de": "Schütteln und schlagen",
+     "fa": "تکان‌دادن و زدن"
+    }
+   ],
+   "qd": "Eine Person ist bewusstlos und atmet normal. Was tun Sie?",
+   "qf": "شخص بیهوش است و طبیعی نفس می‌کشد. چه می‌کنی؟",
+   "topic": "Erste Hilfe"
+  },
+  {
+   "answer": 0,
+   "ed": "Am Sammelplatz wird Vollständigkeit geprüft.",
+   "ef": "در محل تجمع کامل‌بودن افراد بررسی می‌شود.",
+   "id": "m14",
+   "options": [
+    {
+     "de": "Zum festgelegten Sammelplatz",
+     "fa": "محل تجمع تعیین‌شده"
+    },
+    {
+     "de": "In den Keller",
+     "fa": "زیرزمین"
+    },
+    {
+     "de": "Zurück in die Gefahr",
+     "fa": "برگشت به خطر"
+    },
+    {
+     "de": "Auf das Dach",
+     "fa": "پشت‌بام"
+    }
+   ],
+   "qd": "Wohin werden Menschen bei einer Evakuierung geführt?",
+   "qf": "هنگام تخلیه، مردم کجا برده می‌شوند؟",
+   "topic": "Evakuierung"
+  },
+  {
+   "answer": 0,
+   "ed": "Ich-Botschaften beschreiben Bedarf ohne Vorwurf.",
+   "ef": "پیام من نیاز را بدون سرزنش می‌گوید.",
+   "id": "m15",
+   "options": [
+    {
+     "de": "„Ich brauche hier Abstand, damit wir sicher sprechen können.“",
+     "fa": "«من اینجا فاصله لازم دارم تا امن صحبت کنیم.»"
+    },
+    {
+     "de": "„Du bist immer schuld!“",
+     "fa": "«تو همیشه مقصری!»"
+    },
+    {
+     "de": "„Halt den Mund!“",
+     "fa": "«خفه شو!»"
+    },
+    {
+     "de": "„Du bist dumm!“",
+     "fa": "«تو احمقی!»"
+    }
+   ],
+   "qd": "Eine Ich-Botschaft ist zum Beispiel:",
+   "qf": "پیام «من» مثلاً کدام است؟",
+   "topic": "Kommunikation"
+  },
+  {
+   "answer": 0,
+   "ed": "Frustration ist Gefühl, Aggression ist schädigendes Verhalten.",
+   "ef": "ناکامی احساس است؛ پرخاشگری رفتار آسیب‌زننده.",
+   "id": "m16",
+   "options": [
+    {
+     "de": "Ein Gefühl bei blockiertem Ziel",
+     "fa": "احساس هنگام بسته‌شدن راه هدف"
+    },
+    {
+     "de": "Immer ein Schlag",
+     "fa": "همیشه یک ضربه"
+    },
+    {
+     "de": "Eine Straftat",
+     "fa": "یک جرم"
+    },
+    {
+     "de": "Ein Hausverbot",
+     "fa": "ممنوعیت ورود"
+    }
+   ],
+   "qd": "Frustration ist …",
+   "qf": "ناکامی چیست؟",
+   "topic": "Frustration"
+  },
+  {
+   "answer": 0,
+   "ed": "Die Intimzone ist nur für sehr nahe Personen.",
+   "ef": "حریم بسیار نزدیک فقط برای افراد خیلی نزدیک است.",
+   "id": "m17",
+   "options": [
+    {
+     "de": "Intimzone",
+     "fa": "حریم بسیار نزدیک"
+    },
+    {
+     "de": "Öffentliche Zone",
+     "fa": "حریم عمومی"
+    },
+    {
+     "de": "Gesellschaftliche Zone",
+     "fa": "حریم اجتماعی"
+    },
+    {
+     "de": "Sammelplatz",
+     "fa": "محل تجمع"
+    }
+   ],
+   "qd": "Welche Zone ist die engste persönliche Zone?",
+   "qf": "نزدیک‌ترین حریم شخصی کدام است؟",
+   "topic": "Distanzzonen"
+  },
+  {
+   "answer": 0,
+   "ed": "Prüfen, erklären und bei Problemen den Vorgesetzten informieren.",
+   "ef": "بررسی، توضیح و در مشکل اطلاع به مسئول.",
+   "id": "m18",
+   "options": [
+    {
+     "de": "Ausweis/Berechtigung prüfen und freundlich erklären",
+     "fa": "بررسی کارت/مجوز و توضیح مؤدبانه"
+    },
+    {
+     "de": "Jeden ohne Prüfung durchlassen",
+     "fa": "عبور همه بدون بررسی"
+    },
+    {
+     "de": "Personen beleidigen",
+     "fa": "توهین به افراد"
+    },
+    {
+     "de": "Taschen immer gewaltsam öffnen",
+     "fa": "بازکردن اجباری همیشگی کیف‌ها"
+    }
+   ],
+   "qd": "Bei der Zutrittskontrolle ist richtig:",
+   "qf": "در کنترل ورود کدام درست است؟",
+   "topic": "Zutrittskontrolle"
+  },
+  {
+   "answer": 0,
+   "ed": "Daten minimieren, Zweck beachten und vertraulich behandeln.",
+   "ef": "داده کم، هدف مشخص و رفتار محرمانه.",
+   "id": "m19",
+   "options": [
+    {
+     "de": "Personendaten nur zweckgebunden und vertraulich nutzen",
+     "fa": "استفاده از داده شخصی فقط برای هدف و محرمانه"
+    },
+    {
+     "de": "Fotos von Kunden privat teilen",
+     "fa": "اشتراک خصوصی عکس مشتری"
+    },
+    {
+     "de": "Listen öffentlich aushängen",
+     "fa": "نصب عمومی فهرست‌ها"
+    },
+    {
+     "de": "Passwörter weitergeben",
+     "fa": "دادن رمزها به دیگران"
+    }
+   ],
+   "qd": "Was gehört zum Datenschutz im Sicherheitsdienst?",
+   "qf": "حفاظت داده در نگهبانی شامل چیست؟",
+   "topic": "Datenschutz"
+  },
+  {
+   "answer": 0,
+   "ed": "§34a GewO regelt das Bewachungsgewerbe.",
+   "ef": "ماده ۳۴a کسب نگهبانی را تنظیم می‌کند.",
+   "id": "m20",
+   "options": [
+    {
+     "de": "Bewachungsgewerbe und Zuverlässigkeit/Sachkunde",
+     "fa": "کسب نگهبانی و اعتماد/تخصص"
+    },
+    {
+     "de": "Diebstahl",
+     "fa": "سرقت"
+    },
+    {
+     "de": "Körperverletzung",
+     "fa": "آسیب بدنی"
+    },
+    {
+     "de": "Hausfriedensbruch",
+     "fa": "ورود غیرمجاز"
+    }
+   ],
+   "qd": "§34a GewO betrifft vor allem …",
+   "qf": "ماده ۳۴a بیشتر درباره چیست؟",
+   "topic": "§34a GewO"
+  },
+  {
+   "answer": 0,
+   "ed": "Zeugen sichern Beweise für Polizei und Bericht.",
+   "ef": "شاهدان برای پلیس و گزارش دلیل را حفظ می‌کنند.",
+   "id": "m21",
+   "options": [
+    {
+     "de": "Namen/Kontakt sichern und Aussage sachlich dokumentieren",
+     "fa": "ثبت نام/تماس و مستندسازی منطقی گفته‌ها"
+    },
+    {
+     "de": "Zeugen wegschicken",
+     "fa": "فرستادن شاهدان"
+    },
+    {
+     "de": "Aussagen erfinden",
+     "fa": "ساختن گفته‌ها"
+    },
+    {
+     "de": "Alles löschen",
+     "fa": "حذف همه‌چیز"
+    }
+   ],
+   "qd": "Nach einem Vorfall mit Zeugen ist wichtig:",
+   "qf": "بعد از حادثه با شاهدان چه مهم است؟",
+   "topic": "Zeugen"
+  },
+  {
+   "answer": 0,
+   "ed": "Sachlich, vollständig und ohne Spekulation dokumentieren.",
+   "ef": "منطقی، کامل و بدون حدس ثبت کن.",
+   "id": "m22",
+   "options": [
+    {
+     "de": "Wer, was, wann, wo, Maßnahmen und Ergebnis",
+     "fa": "چه کسی، چه، کی، کجا، اقدامات و نتیجه"
+    },
+    {
+     "de": "Nur Meinungen",
+     "fa": "فقط نظرها"
+    },
+    {
+     "de": "Nur ein Foto ohne Text",
+     "fa": "فقط عکس بدون متن"
+    },
+    {
+     "de": "Gerüchte",
+     "fa": "شایعه‌ها"
+    }
+   ],
+   "qd": "Ein guter Einsatzbericht enthält …",
+   "qf": "گزارش خوب عملیات شامل چیست؟",
+   "topic": "Dokumentation"
+  },
+  {
+   "answer": 0,
+   "ed": "Geeignet, erforderlich und angemessen handeln.",
+   "ef": "مناسب، لازم و متناسب عمل کن.",
+   "id": "m23",
+   "options": [
+    {
+     "de": "Nur das erforderliche und mildeste geeignete Mittel",
+     "fa": "فقط وسیله لازم و ملایم‌ترین راه مناسب"
+    },
+    {
+     "de": "Immer maximale Gewalt",
+     "fa": "همیشه بیشترین خشونت"
+    },
+    {
+     "de": "Keine Hilfe holen",
+     "fa": "کمک نخواستن"
+    },
+    {
+     "de": "Sofort bestrafen",
+     "fa": "تنبیه فوری"
+    }
+   ],
+   "qd": "Verhältnismäßigkeit bedeutet:",
+   "qf": "تناسب یعنی چه؟",
+   "topic": "Verhältnismäßigkeit"
+  },
+  {
+   "answer": 0,
+   "ed": "Der AED unterstützt bei Herzstillstand mit Sprachanweisungen.",
+   "ef": "دستگاه شوک هنگام ایست قلبی با راهنمای صوتی کمک می‌کند.",
+   "id": "m24",
+   "options": [
+    {
+     "de": "Automatisierter externer Defibrillator",
+     "fa": "دستگاه شوک قلبی خودکار خارجی"
+    },
+    {
+     "de": "Allgemeiner Einsatzdienst",
+     "fa": "خدمت عمومی عملیات"
+    },
+    {
+     "de": "Ausweis- und Eingangsdienst",
+     "fa": "خدمت کارت و ورود"
+    },
+    {
+     "de": "Alarm- und Evakuierungsdienst",
+     "fa": "خدمت آژیر و تخلیه"
+    }
+   ],
+   "qd": "Wofür steht AED?",
+   "qf": "AED یعنی چه؟",
+   "topic": "AED"
+  }
+ ],
+ "noteDe": "Selbst erstellte Übungsfragen im Prüfungsstil. Keine offiziellen IHK-Fragen.",
+ "noteFa": "سؤال‌های تمرینی ساخته‌شده به سبک امتحان؛ سؤال رسمی IHK نیستند.",
+ "title": "IHK Test Fachkraft Security",
+ "version": 4,
+ "writing": [
+  {
+   "c": [
+    "abstand|eigenschutz",
+    "ruhig|ansprechen",
+    "reisende|schuetzen|entfernen",
+    "hilfe|polizei|einsatzleiter",
+    "dokumentieren"
+   ],
+   "id": "w01",
+   "label": "Ähnlich 1",
+   "mf": "فاصله و حفاظت خود، صحبت آرام، دورکردن مسافران، کمک/پلیس و ثبت.",
+   "points": 10,
+   "pro": "Ich beachte den Eigenschutz, halte Abstand und spreche den Mann ruhig und bestimmt an. Reisende leite ich aus dem Gefahrenbereich, fordere Unterstützung an und informiere bei weiterer Aggression die Polizei. Unnötige Gewalt vermeide ich und dokumentiere den Einsatz sachlich.",
+   "sd": "Am Bahnhof ist ein stark betrunkener Mann aggressiv und schreit Reisende an.",
+   "sf": "در ایستگاه قطار مردی بسیار مست پرخاشگر است و سر مسافران فریاد می‌زند.",
+   "simple": "Ich halte Abstand, spreche ruhig und bringe Reisende aus der Gefahrenzone. Ich informiere Kollegen und bei Gefahr die Polizei und dokumentiere den Vorfall.",
+   "td": "Beschreiben Sie fünf geeignete Maßnahmen der Sicherheitskraft.",
+   "tf": "پنج اقدام مناسب نیروی امنیت را توضیح بده.",
+   "trap": "Betrunkene nicht provozieren, nicht anfassen ohne Notwendigkeit.",
+   "sdFa": [
+    "در ایستگاه قطار، مردی که خیلی مست است پرخاشگر است و سر مسافران فریاد می‌زند."
+   ],
+   "tdFa": [
+    "پنج اقدام مناسب نیروی امنیت را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "فاصله نگه می‌دارم، آرام صحبت می‌کنم و مسافران را از منطقه خطر بیرون می‌برم.",
+    "همکاران و در صورت خطر پلیس را خبر می‌کنم و حادثه را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "به حفاظت از خودم توجه می‌کنم، فاصله نگه می‌دارم و با مرد آرام و قاطع صحبت می‌کنم.",
+    "مسافران را از منطقه خطر هدایت می‌کنم، کمک می‌خواهم و اگر پرخاشگری ادامه پیدا کند پلیس را خبر می‌کنم.",
+    "از خشونت غیرضروری دوری می‌کنم و عملیات را دقیق و بی‌طرفانه ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "افراد مست را تحریک نکن، بدون ضرورت به آن‌ها دست نزن."
+   ]
+  },
+  {
+   "c": [
+    "frische tat|diebstahl",
+    "flucht|identitaet",
+    "ansprechen|festhalten|verhaeltnismaessig",
+    "polizei|sofort",
+    "zeugen|dokumentieren"
+   ],
+   "id": "w02",
+   "label": "Ähnlich 2",
+   "mf": "جرم تازه، ظن فرار/هویت نامعلوم، توقف متناسب، پلیس فوری، شاهد و ثبت.",
+   "points": 10,
+   "pro": "Die Wegnahme wurde unmittelbar beobachtet, also liegt eine frische Tat vor. Bei Fluchtverdacht oder unbekannter Identität erlaubt §127 StPO eine vorläufige Festnahme mit verhältnismäßigen Mitteln. Ich spreche die Person an, sichere Ware und Zeugen, informiere sofort die Polizei und übergebe Person und Bericht.",
+   "sd": "Im Supermarkt beobachten Sie eine Person, die Ware in die Tasche steckt und den Kassenbereich ohne Zahlung verlässt.",
+   "sf": "در سوپرمارکت می‌بینی شخصی کالا را در کیف می‌گذارد و بدون پرداخت از صندوق رد می‌شود.",
+   "simple": "Es liegt eine frische Tat vor. Wenn die Person flieht oder ihre Identität unbekannt ist, darf ich sie verhältnismäßig vorläufig festhalten, sofort die Polizei rufen, Zeugen sichern und alles dokumentieren.",
+   "td": "Prüfen Sie, ob eine vorläufige Festnahme nach §127 StPO möglich ist, und beschreiben Sie Ihr Vorgehen.",
+   "tf": "بررسی کن دستگیری موقت طبق §127 ممکن است یا نه و روش کارت را توضیح بده.",
+   "trap": "Keine Bestrafung und keine Gewalt über das erforderliche Maß.",
+   "sdFa": [
+    "در سوپرمارکت شخصی را می‌بینید که کالا را داخل کیفش می‌گذارد و بدون پرداخت از قسمت صندوق بیرون می‌رود."
+   ],
+   "tdFa": [
+    "بررسی کنید که آیا دستگیری موقت طبق §127 StPO ممکن است یا نه، و روش کار خود را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "جرم تازه‌ای رخ داده است.",
+    "اگر شخص فرار کند یا هویتش مشخص نباشد، می‌توانم او را به‌طور متناسب موقتاً نگه دارم، فوراً پلیس را خبر کنم، شاهدان را حفظ کنم و همه‌چیز را ثبت کنم."
+   ],
+   "proFa": [
+    "برداشتن کالا مستقیم دیده شد، پس جرم تازه است.",
+    "در صورت ظن فرار یا مشخص‌نبودن هویت، §127 StPO دستگیری موقت با وسایل متناسب را اجازه می‌دهد.",
+    "با شخص صحبت می‌کنم، کالا و شاهدان را حفظ می‌کنم، فوراً پلیس را خبر می‌کنم و شخص و گزارش را تحویل می‌دهم."
+   ],
+   "trapFa": [
+    "هیچ تنبیهی و هیچ خشونتی بیشتر از اندازه لازم نیست."
+   ]
+  },
+  {
+   "c": [
+    "abstand|ruhig",
+    "eingang|frei|notaufnahme",
+    "verstaendnis|erklaeren",
+    "hilfe|einsatzleiter|polizei",
+    "dokumentieren"
+   ],
+   "id": "w03",
+   "label": "Ähnlich 3",
+   "mf": "آرامش، آزاد نگه‌داشتن ورودی، همدلی و توضیح، کمک/پلیس، ثبت.",
+   "points": 10,
+   "pro": "Ich schütze zuerst den Zugang zur Notaufnahme und leite Patienten sicher vorbei. Den Angehörigen spreche ich ruhig an, zeige Verständnis und erkläre die Gefahr der Blockade. Bei weiterer Weigerung informiere ich Einsatzleiter und Polizei, vermeide Gewalt und dokumentiere sachlich.",
+   "sd": "Im Krankenhaus schreit ein Angehöriger das Personal an und blockiert den Eingang zur Notaufnahme.",
+   "sf": "در بیمارستان همراه بیمار سر کارکنان فریاد می‌زند و ورودی اورژانس را بسته است.",
+   "simple": "Ich bleibe ruhig, halte Abstand und erkläre, dass der Eingang frei bleiben muss. Ich biete ein Gespräch an einem ruhigen Ort an, hole Unterstützung und dokumentiere den Vorfall.",
+   "td": "Beschreiben Sie Ihr deeskalierendes Vorgehen und den Schutz der Notaufnahme.",
+   "tf": "روش تنش‌زدایی و حفاظت از اورژانس را توضیح بده.",
+   "trap": "Notaufnahme niemals blockiert lassen; Patienten nicht gefährden.",
+   "sdFa": [
+    "در بیمارستان، یکی از بستگان بیمار سر کارکنان فریاد می‌زند و ورودی بخش اورژانس را بسته است."
+   ],
+   "tdFa": [
+    "روش تنش‌زدایی خود و چگونگی حفاظت از بخش اورژانس را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "آرام می‌مانم، فاصله نگه می‌دارم و توضیح می‌دهم که ورودی باید آزاد بماند.",
+    "پیشنهاد می‌کنم در جای آرامی صحبت کنیم، کمک می‌آورم و حادثه را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "اول از دسترسی به اورژانس حفاظت می‌کنم و بیماران را با امنیت از کنار آن عبور می‌دهم.",
+    "با همراه بیمار آرام صحبت می‌کنم، همدلی نشان می‌دهم و خطر بسته‌شدن ورودی را توضیح می‌دهم.",
+    "اگر باز هم قبول نکند، مسئول عملیات و پلیس را خبر می‌کنم، از خشونت دوری می‌کنم و ماجرا را دقیق و بی‌طرفانه ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "هرگز نگذار اورژانس بسته بماند؛ بیماران را به خطر نینداز."
+   ]
+  },
+  {
+   "c": [
+    "beschreibung|kleidung",
+    "durchsage|infopunkt",
+    "kollegen|ausgaenge|suche",
+    "mutter|betreuen|kontakt",
+    "polizei|dokumentieren"
+   ],
+   "id": "w04",
+   "label": "Ähnlich 4",
+   "mf": "آرام‌کردن مادر، مشخصات، اطلاع همکار و خروجی‌ها، اعلام بلندگو، پلیس و ثبت.",
+   "points": 10,
+   "pro": "Ich betreue die Mutter an einem festen Infopunkt und erfasse Aussehen, Kleidung, letzte Position und Telefonnummer. Kollegen sichern Ausgänge und suchen systematisch, eine Durchsage wird veranlasst. Wird das Kind nicht schnell gefunden, informiere ich die Polizei und dokumentiere alle Maßnahmen.",
+   "sd": "Auf einem Festival meldet eine Mutter ihr fünfjähriges Kind als vermisst.",
+   "sf": "در جشنواره مادری کودک پنج‌ساله‌اش را گمشده اعلام می‌کند.",
+   "simple": "Ich beruhige die Mutter, nehme Beschreibung und Kleidung auf, informiere Kollegen und Ausgänge, veranlasse eine Durchsage und melde den Fall bei Bedarf der Polizei.",
+   "td": "Beschreiben Sie fünf Maßnahmen zur Suche und Betreuung.",
+   "tf": "پنج اقدام برای جست‌وجو و مراقبت را توضیح بده.",
+   "trap": "Mutter nicht allein lassen; keine privaten Daten öffentlich durchsagen.",
+   "sdFa": [
+    "در یک جشنواره، مادری گزارش می‌دهد که فرزند پنج‌ساله‌اش گم شده است."
+   ],
+   "tdFa": [
+    "پنج اقدام برای جست‌وجو و مراقبت را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "مادر را آرام می‌کنم، مشخصات و لباس کودک را ثبت می‌کنم، همکاران و خروجی‌ها را خبر می‌کنم، اعلام از بلندگو را انجام می‌دهم و در صورت نیاز موضوع را به پلیس گزارش می‌کنم."
+   ],
+   "proFa": [
+    "از مادر در یک نقطه اطلاع‌رسانی ثابت مراقبت می‌کنم و ظاهر، لباس، آخرین مکان و شماره تلفن را ثبت می‌کنم.",
+    "همکاران خروجی‌ها را تأمین می‌کنند و به‌صورت منظم جست‌وجو می‌کنند، اعلام از بلندگو انجام می‌شود.",
+    "اگر کودک سریع پیدا نشود، پلیس را خبر می‌کنم و همه اقدامات را ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "مادر را تنها نگذار؛ اطلاعات خصوصی را به‌صورت عمومی اعلام نکن."
+   ]
+  },
+  {
+   "c": [
+    "ruhig|gespraech",
+    "zufahrt|sicherheit|rettungsweg",
+    "einsatzleiter|polizei",
+    "keine gewalt|verhaeltnismaessig",
+    "dokumentieren"
+   ],
+   "id": "w05",
+   "label": "Ähnlich 5",
+   "mf": "احترام به تجمع آرام، گفت‌وگو، آزاد بودن راه امداد، مسئول/پلیس، بدون خشونت و ثبت.",
+   "points": 10,
+   "pro": "Ich respektiere die friedliche Versammlung, halte Abstand und suche das Gespräch mit einem Ansprechpartner. Rettungs- und Fluchtwege müssen frei bleiben; Lieferverkehr leite ich um. Bei Blockade oder Gefahr informiere ich Einsatzleiter und Polizei, handle verhältnismäßig und dokumentiere sachlich.",
+   "sd": "Vor einem Werkstor demonstrieren Personen und blockieren die Zufahrt für Lieferfahrzeuge.",
+   "sf": "جلوی دروازه کارخانه افرادی تظاهرات می‌کنند و مسیر ورود کامیون‌ها را بسته‌اند.",
+   "simple": "Ich bleibe ruhig, spreche mit einem Ansprechpartner und erkläre, dass Rettungswege frei bleiben müssen. Ich informiere Einsatzleiter und Polizei und dokumentiere die Lage ohne Gewalt.",
+   "td": "Beschreiben Sie Ihr Verhalten unter Beachtung von Versammlungsfreiheit und Sicherheit.",
+   "tf": "رفتارت را با رعایت آزادی تجمع و امنیت توضیح بده.",
+   "trap": "Friedliche Demonstration nicht selbst auflösen; Polizei ist zuständig.",
+   "sdFa": [
+    "جلوی دروازهٔ یک کارخانه، چند نفر تظاهرات می‌کنند و راه ورود خودروهای تحویل کالا را بسته‌اند."
+   ],
+   "tdFa": [
+    "رفتار خود را با توجه به آزادی تجمع و امنیت توضیح بدهید."
+   ],
+   "simpleFa": [
+    "آرام می‌مانم، با یک نماینده صحبت می‌کنم و توضیح می‌دهم که راه‌های نجات باید آزاد بمانند.",
+    "مسئول عملیات و پلیس را خبر می‌کنم و وضعیت را بدون خشونت ثبت می‌کنم."
+   ],
+   "proFa": [
+    "به تجمع مسالمت‌آمیز احترام می‌گذارم، فاصله نگه می‌دارم و با یک نماینده گفت‌وگو می‌کنم.",
+    "راه‌های نجات و فرار باید آزاد بمانند؛ ترافیک تحویل کالا را از مسیر دیگری هدایت می‌کنم.",
+    "در صورت بسته‌شدن مسیر یا خطر، مسئول عملیات و پلیس را خبر می‌کنم، متناسب عمل می‌کنم و ماجرا را دقیق و بی‌طرفانه ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "تظاهرات مسالمت‌آمیز را خودت منحل نکن؛ پلیس مسئول است."
+   ]
+  },
+  {
+   "c": [
+    "hausrecht|hausverbot",
+    "ruhig|erklaeren|abstand",
+    "tuer|sichern|kollegen",
+    "polizei|hausfriedensbruch",
+    "dokumentieren"
+   ],
+   "id": "w06",
+   "label": "Ähnlich 6",
+   "mf": "حق صاحب محل، توضیح آرام، تأمین در با همکار، پلیس و ثبت.",
+   "points": 10,
+   "pro": "Der Betreiber übt das Hausrecht aus und darf Hausverbot erteilen. Ich erkläre dies ruhig, halte Abstand und sichere den Eingang mit Kollegen. Dringt der Gast trotzdem ein oder bleibt trotz Aufforderung, kann Hausfriedensbruch vorliegen; ich informiere die Polizei und dokumentiere.",
+   "sd": "Ein Gast mit Hausverbot will trotz Verbot in eine Diskothek und drängt gegen die Tür.",
+   "sf": "مهمانی با ممنوعیت ورود، با وجود ممنوعیت می‌خواهد وارد دیسکو شود و به در فشار می‌آورد.",
+   "simple": "Ich erkläre ruhig das Hausverbot und verweigere den Zutritt. Ich sichere die Tür mit Kollegen, rufe bei weiterem Drängen die Polizei und dokumentiere den Vorfall.",
+   "td": "Erläutern Sie Hausrecht und Ihr weiteres Vorgehen.",
+   "tf": "حق صاحب محل و ادامه کارت را توضیح بده.",
+   "trap": "Nicht schlagen oder beleidigen; Zutritt nur verweigern und sichern.",
+   "sdFa": [
+    "مهمانی که ممنوعیت ورود دارد، با وجود ممنوعیت می‌خواهد وارد دیسکو شود و به در فشار می‌آورد."
+   ],
+   "tdFa": [
+    "«حق صاحب محل» (Hausrecht) و اقدامات بعدی خود را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "ممنوعیت ورود را آرام توضیح می‌دهم و اجازه ورود نمی‌دهم.",
+    "در را با همکاران تأمین می‌کنم، اگر فشار ادامه پیدا کند پلیس را خبر می‌کنم و حادثه را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "بهره‌بردار محل حق صاحب محل را اعمال می‌کند و می‌تواند ممنوعیت ورود بدهد.",
+    "این موضوع را آرام توضیح می‌دهم، فاصله نگه می‌دارم و ورودی را با همکاران تأمین می‌کنم.",
+    "اگر مهمان با این حال وارد شود یا با وجود درخواست ترک محل بماند، ممکن است ورود غیرمجاز باشد؛ پلیس را خبر می‌کنم و ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "نزن یا توهین نکن؛ فقط اجازه ورود نده و محل را تأمین کن."
+   ]
+  },
+  {
+   "c": [
+    "sachbeschaedigung|303",
+    "frische tat|flucht",
+    "identitaet|festhalten",
+    "polizei|zeugen",
+    "dokumentieren|fotos"
+   ],
+   "id": "w07",
+   "label": "Ähnlich 7",
+   "mf": "تخریب مال ۳۰۳، جرم تازه و فرار، هویت نامعلوم، پلیس/شاهد/ثبت.",
+   "points": 10,
+   "pro": "Die mutwillige Beschädigung erfüllt §303 StGB. Da die Tat frisch ist, der Jugendliche flieht und seine Identität unbekannt ist, ist eine vorläufige Festnahme nach §127 StPO möglich. Ich handle verhältnismäßig, informiere sofort die Polizei, sichere Zeugen und dokumentiere Schaden und Ablauf.",
+   "sd": "Im Park beschädigt ein Jugendlicher mutwillig eine Bank und läuft weg, als er Sie sieht.",
+   "sf": "در پارک جوانی عمداً نیمکت را خراب می‌کند و با دیدن تو فرار می‌کند.",
+   "simple": "Es ist Sachbeschädigung nach §303 StGB und eine frische Tat. Bei Flucht und unbekannter Identität darf ich ihn verhältnismäßig festhalten, die Polizei rufen, Zeugen und Schäden dokumentieren.",
+   "td": "Prüfen Sie Straftat und mögliche Maßnahmen nach §127 StPO.",
+   "tf": "جرم و اقدامات ممکن طبق §127 را بررسی کن.",
+   "trap": "Bei Kindern/Jugendlichen besonders verhältnismäßig handeln.",
+   "sdFa": [
+    "در پارک، یک نوجوان عمداً به یک نیمکت آسیب می‌زند و وقتی شما را می‌بیند، فرار می‌کند."
+   ],
+   "tdFa": [
+    "جرم و اقدامات ممکن طبق §127 StPO را بررسی کنید."
+   ],
+   "simpleFa": [
+    "این تخریب مال طبق §303 StGB و یک جرم تازه است.",
+    "در صورت فرار و مشخص‌نبودن هویت، می‌توانم او را به‌طور متناسب نگه دارم، پلیس را خبر کنم و شاهدان و خسارت‌ها را ثبت کنم."
+   ],
+   "proFa": [
+    "آسیب عمدی شرایط §303 StGB را دارد.",
+    "چون جرم تازه است، نوجوان فرار می‌کند و هویتش مشخص نیست، دستگیری موقت طبق §127 StPO ممکن است.",
+    "متناسب عمل می‌کنم، فوراً پلیس را خبر می‌کنم، شاهدان را حفظ می‌کنم و خسارت و روند ماجرا را ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "با کودکان و نوجوانان به‌ویژه متناسب عمل کن."
+   ]
+  },
+  {
+   "c": [
+    "ruhe|durchsage",
+    "alle ausgaenge|fluchtwege",
+    "einsatzleiter|feuerwehr|112",
+    "sammelplatz|vollstaendigkeit",
+    "dokumentieren"
+   ],
+   "id": "w08",
+   "label": "Ähnlich 8",
+   "mf": "آرامش و اعلام، همه خروجی‌ها، آتش‌نشانی ۱۱۲، محل تجمع و ثبت.",
+   "points": 10,
+   "pro": "Ich alarmiere Einsatzleiter und Feuerwehr über 112 und veranlasse eine ruhige, klare Durchsage. Alle Notausgänge werden geöffnet, Besucher gleichmäßig verteilt und zum Sammelplatz geführt. Niemand darf zurück in die Halle; Vollständigkeit und Vorfall werden dokumentiert.",
+   "sd": "Bei einem Konzert steigt Rauch auf, Besucher drängen zu einem einzigen Ausgang.",
+   "sf": "در کنسرت دود بلند می‌شود و بازدیدکنندگان به یک خروجی هجوم می‌آورند.",
+   "simple": "Ich bleibe ruhig, veranlasse eine klare Durchsage, öffne alle Fluchtwege und leite Besucher zum Sammelplatz. Ich informiere Einsatzleiter und Feuerwehr und prüfe die Vollständigkeit.",
+   "td": "Beschreiben Sie Evakuierung und Panikvermeidung.",
+   "tf": "تخلیه و جلوگیری از وحشت را توضیح بده.",
+   "trap": "Nicht nur einen Ausgang nutzen; keine Rückkehr in die Gefahr.",
+   "sdFa": [
+    "در یک کنسرت دود بلند می‌شود و بازدیدکنندگان به سمت تنها یک خروجی هجوم می‌آورند."
+   ],
+   "tdFa": [
+    "تخلیه و جلوگیری از وحشت‌زدگی را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "آرام می‌مانم، اعلام روشن از بلندگو را انجام می‌دهم، همه راه‌های فرار را باز می‌کنم و بازدیدکنندگان را به محل تجمع هدایت می‌کنم.",
+    "مسئول عملیات و آتش‌نشانی را خبر می‌کنم و کامل‌بودن افراد را بررسی می‌کنم."
+   ],
+   "proFa": [
+    "مسئول عملیات و آتش‌نشانی را با 112 خبر می‌کنم و اعلامی آرام و روشن از بلندگو انجام می‌دهم.",
+    "همه خروجی‌های اضطراری باز می‌شوند، بازدیدکنندگان به‌طور یکسان تقسیم و به محل تجمع هدایت می‌شوند.",
+    "هیچ‌کس نباید به سالن برگردد؛ کامل‌بودن افراد و حادثه ثبت می‌شود."
+   ],
+   "trapFa": [
+    "فقط از یک خروجی استفاده نکن؛ به خطر برنگرد."
+   ]
+  },
+  {
+   "c": [
+    "opfer|betreuen|beruhigen",
+    "beschreibung|richtung",
+    "kollegen|ausgaenge",
+    "polizei|zeugen|video",
+    "dokumentieren"
+   ],
+   "id": "w09",
+   "label": "Ähnlich 9",
+   "mf": "مراقبت قربانی، مشخصات و جهت فرار، همکار در خروجی، پلیس/شاهد/ویدئو، ثبت.",
+   "points": 10,
+   "pro": "Ich betreue die Kundin und erfasse Täterbeschreibung, Fluchtrichtung und gestohlene Gegenstände. Kollegen sichern Ausgänge und beobachten, ohne sich zu gefährden. Polizei, Zeugen und Videoaufnahmen werden gesichert; bei frischer Tat und Flucht ist §127 StPO zu prüfen. Der Bericht erfolgt sachlich.",
+   "sd": "Im Einkaufszentrum wird einer Kundin die Geldbörse gestohlen. Der Täter ist noch in der Nähe.",
+   "sf": "در مرکز خرید کیف پول مشتری دزدیده شده و سارق هنوز نزدیک است.",
+   "simple": "Ich beruhige die Kundin, nehme die Täterbeschreibung auf, informiere Kollegen an den Ausgängen und die Polizei, sichere Zeugen und Video und dokumentiere alles.",
+   "td": "Beschreiben Sie Hilfe für das Opfer und Sicherung des Täters/der Beweise.",
+   "tf": "کمک به قربانی و تأمین سارق/شواهد را توضیح بده.",
+   "trap": "Opfer nicht allein lassen; Video nur datenschutzkonform sichern.",
+   "sdFa": [
+    "در مرکز خرید، کیف پول یک مشتری زن دزدیده می‌شود.",
+    "مجرم هنوز در نزدیکی آنجا است."
+   ],
+   "tdFa": [
+    "کمک به قربانی و نگه‌داشتن مجرم و حفظ مدارک را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "مشتری زن را آرام می‌کنم، مشخصات سارق را ثبت می‌کنم، همکاران در خروجی‌ها و پلیس را خبر می‌کنم، شاهدان و ویدئو را حفظ می‌کنم و همه‌چیز را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "از مشتری زن مراقبت می‌کنم و مشخصات سارق، جهت فرار و وسایل دزدیده‌شده را ثبت می‌کنم.",
+    "همکاران خروجی‌ها را تأمین می‌کنند و بدون به‌خطر انداختن خودشان مشاهده می‌کنند.",
+    "پلیس، شاهدان و فیلم‌های ویدئویی حفظ می‌شوند؛ در صورت جرم تازه و فرار، §127 StPO باید بررسی شود.",
+    "گزارش به‌صورت دقیق و بی‌طرفانه انجام می‌شود."
+   ],
+   "trapFa": [
+    "قربانی را تنها نگذار؛ ویدئو را فقط طبق قوانین حفاظت از داده‌ها حفظ کن."
+   ]
+  },
+  {
+   "c": [
+    "abstand|ruhig|respekt",
+    "trennen|gespraech|dolmetscher",
+    "bewohner|schuetzen",
+    "leitung|sozialdienst|polizei",
+    "dokumentieren"
+   ],
+   "id": "w10",
+   "label": "Ähnlich 10",
+   "mf": "احترام و آرامش، جداکردن با گفت‌وگو/مترجم، حفاظت ساکنان، مدیریت/پلیس، ثبت.",
+   "points": 10,
+   "pro": "Ich handle respektvoll und ohne Vorurteile, halte Abstand und spreche beide getrennt an, bei Bedarf mit Dolmetscher. Andere Bewohner bringe ich in Sicherheit und informiere Leitung oder Sozialdienst. Bei Gewalt oder Waffen rufe ich die Polizei und dokumentiere sachlich.",
+   "sd": "In einer Flüchtlingsunterkunft streiten zwei Bewohner lautstark, andere Bewohner haben Angst.",
+   "sf": "در اقامتگاه پناهندگان دو ساکن با صدای بلند دعوا می‌کنند و دیگران می‌ترسند.",
+   "simple": "Ich bleibe ruhig und respektvoll, halte Abstand und trenne die Personen durch ein Gespräch, wenn möglich mit Dolmetscher. Ich schütze andere Bewohner, informiere Leitung und dokumentiere.",
+   "td": "Beschreiben Sie deeskalierendes und respektvolles Vorgehen.",
+   "tf": "رفتار تنش‌زدا و محترمانه را توضیح بده.",
+   "trap": "Keine Diskriminierung; Privatsphäre und Würde achten.",
+   "sdFa": [
+    "در یک محل اسکان پناهجویان، دو ساکن با صدای بلند با هم دعوا می‌کنند و ساکنان دیگر می‌ترسند."
+   ],
+   "tdFa": [
+    "روش تنش‌زدایی و محترمانهٔ خود را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "آرام و محترمانه می‌مانم، فاصله نگه می‌دارم و افراد را با گفت‌وگو از هم جدا می‌کنم، اگر ممکن باشد با مترجم.",
+    "از ساکنان دیگر حفاظت می‌کنم، مدیریت را خبر می‌کنم و ثبت می‌کنم."
+   ],
+   "proFa": [
+    "محترمانه و بدون پیش‌داوری عمل می‌کنم، فاصله نگه می‌دارم و با هر دو نفر جداگانه صحبت می‌کنم، در صورت نیاز با مترجم.",
+    "ساکنان دیگر را به جای امن می‌برم و مدیریت یا خدمات اجتماعی را خبر می‌کنم.",
+    "در صورت خشونت یا سلاح، پلیس را خبر می‌کنم و ماجرا را دقیق و بی‌طرفانه ثبت می‌کنم."
+   ],
+   "trapFa": [
+    "تبعیض نکن؛ به حریم خصوصی و کرامت افراد احترام بگذار."
+   ]
+  },
+  {
+   "c": [
+    "diebstahl|242|sachbeschaedigung|303",
+    "frische tat|flucht",
+    "abstand|eigenschutz",
+    "polizei|zeugen|video",
+    "dokumentieren"
+   ],
+   "id": "w11",
+   "label": "Ähnlich 11",
+   "mf": "سرقت ۲۴۲ و تخریب ۳۰۳، فاصله و حفاظت خود، پلیس، شاهد/ویدئو، ثبت.",
+   "points": 10,
+   "pro": "Das Einschlagen der Scheibe ist Sachbeschädigung nach §303 StGB, die Wegnahme der Tasche Diebstahl nach §242 StGB, möglicherweise ein besonders schwerer Fall. Ich beachte Eigenschutz, beobachte aus sicherer Entfernung, alarmiere die Polizei und sichere Zeugen, Video und Spuren für den Bericht.",
+   "sd": "Im Parkhaus sehen Sie eine Person, die eine Autoscheibe einschlägt und eine Tasche herausnimmt.",
+   "sf": "در پارکینگ طبقاتی شخصی شیشه ماشین را می‌شکند و کیفی بیرون می‌آورد.",
+   "simple": "Es liegen Diebstahl und Sachbeschädigung vor. Ich halte Abstand, beobachte, informiere sofort die Polizei, sichere Zeugen und Video und dokumentiere den Vorfall.",
+   "td": "Prüfen Sie Straftaten und Ihr Vorgehen.",
+   "tf": "جرم‌ها و روش کارت را بررسی کن.",
+   "trap": "Nicht in ein Fahrzeug greifen oder Täter unnötig gefährden.",
+   "sdFa": [
+    "در پارکینگ طبقاتی، شخصی را می‌بینید که شیشهٔ یک ماشین را می‌شکند و یک کیف را از داخل آن بیرون می‌آورد."
+   ],
+   "tdFa": [
+    "جرم‌ها و روش کار خود را بررسی کنید."
+   ],
+   "simpleFa": [
+    "سرقت و تخریب مال وجود دارد.",
+    "فاصله نگه می‌دارم، مشاهده می‌کنم، فوراً پلیس را خبر می‌کنم، شاهدان و ویدئو را حفظ می‌کنم و حادثه را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "شکستن شیشه تخریب مال طبق §303 StGB است، برداشتن کیف سرقت طبق §242 StGB است، و ممکن است موردی به‌ویژه شدید باشد.",
+    "به حفاظت از خودم توجه می‌کنم، از فاصله امن مشاهده می‌کنم، پلیس را خبر می‌کنم و شاهدان، ویدئو و آثار را برای گزارش حفظ می‌کنم."
+   ],
+   "trapFa": [
+    "دست داخل خودرو نکن یا سارق را بدون ضرورت به خطر نینداز."
+   ]
+  },
+  {
+   "c": [
+    "zutritt|stopp|kapazitaet",
+    "ruhig|erklaeren|durchsage",
+    "fluchtwege|frei",
+    "einsatzleiter|veranstalter",
+    "dokumentieren"
+   ],
+   "id": "w12",
+   "label": "Ähnlich 12",
+   "mf": "توقف ورود به علت ظرفیت، توضیح آرام، راه فرار آزاد، برگزارکننده/مسئول، ثبت.",
+   "points": 10,
+   "pro": "Bei erreichter Kapazität verhänge ich einen Zutrittsstopp und erkläre dies ruhig per Durchsage. Wartende leite ich in einen sicheren Bereich, Flucht- und Rettungswege bleiben frei. Veranstalter und Einsatzleiter werden informiert; bei Gefahr erfolgt eine geordnete Räumung und Dokumentation.",
+   "sd": "Bei einer Veranstaltung ist der Saal überfüllt, weitere Besucher drängen am Eingang.",
+   "sf": "در مراسم سالن بیش از ظرفیت پر است و بازدیدکنندگان بیشتری در ورودی فشار می‌آورند.",
+   "simple": "Ich stoppe den Zutritt, erkläre ruhig die Kapazitätsgrenze und halte Fluchtwege frei. Ich informiere Veranstalter und Einsatzleiter und dokumentiere die Lage.",
+   "td": "Beschreiben Sie Zutrittsstopp und sichere Besucherlenkung.",
+   "tf": "توقف ورود و هدایت امن بازدیدکنندگان را توضیح بده.",
+   "trap": "Kapazität nicht überschreiten; Eingang nicht blockieren.",
+   "sdFa": [
+    "در یک مراسم، سالن بیش از حد پر است و بازدیدکنندگان بیشتری در ورودی فشار می‌آورند."
+   ],
+   "tdFa": [
+    "توقف ورود و هدایت امن بازدیدکنندگان را توضیح بدهید."
+   ],
+   "simpleFa": [
+    "ورود را متوقف می‌کنم، حد ظرفیت را آرام توضیح می‌دهم و راه‌های فرار را آزاد نگه می‌دارم.",
+    "برگزارکننده و مسئول عملیات را خبر می‌کنم و وضعیت را ثبت می‌کنم."
+   ],
+   "proFa": [
+    "وقتی ظرفیت کامل شد، ورود را متوقف می‌کنم و این را آرام با اعلام از بلندگو توضیح می‌دهم.",
+    "افراد منتظر را به منطقه‌ای امن هدایت می‌کنم، راه‌های فرار و نجات آزاد می‌مانند.",
+    "برگزارکننده و مسئول عملیات خبر داده می‌شوند؛ در صورت خطر، تخلیه منظم و ثبت انجام می‌شود."
+   ],
+   "trapFa": [
+    "از ظرفیت بیشتر نکن؛ ورودی را نبند."
+   ]
+  }
+ ]
+}
