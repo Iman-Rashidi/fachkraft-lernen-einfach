@@ -36,7 +36,7 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .passgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.passgrid label{font-size:16px;line-height:1.7}.passgrid input{margin-top:4px;text-align:center;font-weight:800}table.pass{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}table.pass th,table.pass td{border:1px solid #555;padding:9px 7px;text-align:center;line-height:1.6}table.pass th{background:#3a2f0d;color:#ffe9a8}.result{font-size:20px;font-weight:800;text-align:center;padding:14px;border-radius:12px;margin:12px 0}.result.passed{background:#17351d;border:2px solid #7ee787}.result.failed{background:#3a1a1a;border:2px solid #ff9c9c}.cond{font-size:17px;line-height:2}
 @media(max-width:420px){.passgrid{grid-template-columns:1fr}{.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 15 · جدول و ماشین‌حساب قبولی، فیلم فارسی امتحان، فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 16 · توضیح ساده قبولی با مثال، جدول و ماشین‌حساب قبولی، فیلم فارسی امتحان، فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
@@ -263,7 +263,7 @@ const h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر کا�
 <p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(q.mf)}</p><p class="fa"><b>دام امتحانی:</b></p>${pairRows(q.trapPairs)}</div>`;
 if(keep)res.innerHTML+=h;else res.innerHTML=h}
 
-// v15: official pass rules, weighted table and interactive calculator.
+// v16: simple Persian pass explanation with examples; v15 official pass rules, weighted table and interactive calculator.
 const PASS_AREAS=[
 {id:'verhalten',de:'Situationsgerechtes Verhalten und Handeln',fa:'رفتار و اقدام درست در موقعیت',teil:1,weight:20},
 {id:'recht',de:'Anwendung von Rechtsgrundlagen für Sicherheitsdienste',fa:'کاربرد مبانی حقوقی خدمات امنیتی',teil:1,weight:20},
@@ -289,6 +289,19 @@ ${pair('Das Ergebnis von Teil 2 ist mindestens 50 Punkte.','نمره Teil 2 حد
 ${pair('WiSo oder das Kundengespräch ist mindestens 50 Punkte.','دست‌کم یکی از WiSo یا گفت‌وگوی مشتری حداقل 50 امتیاز است.')}
 ${pair('Kein Bereich in Teil 2 ist unter 30 Punkten.','هیچ ماژول Teil 2 زیر 30 امتیاز نیست.')}
 <p class="fa">پس لازم نیست هر پنج ماژول 50 شوند؛ اما کانسپت حتماً 50 می‌خواهد و Teil 2 نباید ماژول زیر 30 داشته باشد.</p></div>
+<div class="teach"><p class="fa"><b>توضیح خیلی ساده قبولی — اول این را بخوان:</b></p>
+${pair('Jeder Prüfungsbereich hat 100 Punkte.','هر ماژول از 100 امتیاز است: رفتار 100، حقوق 100، WiSo 100، کانسپت 100، گفت‌وگوی مشتری 100.')}
+${pair('Das Gewicht ist der Anteil am Gesamtergebnis.','وزن یعنی سهم ماژول در نمره کل. کانسپت 30٪ است، پس از همه مهم‌تر است. WiSo فقط 10٪ است.')}
+${pair('WiSo hat 100 Punkte, zählt aber höchstens 10 Punkte im Gesamtergebnis.','WiSo خودش 100 امتیاز دارد، ولی در نمره کل حداکثر 10 امتیاز می‌دهد. مثلاً WiSo=50 یعنی 5 امتیاز در نمره کل؛ کانسپت=50 یعنی 15 امتیاز.')}
+${pair('Die Rohsumme ist nicht das Gesamtergebnis.','جمع خام نمره کل نیست. اگر هر پنج ماژول 50 شوند، جمع خام 250 از 500 است، ولی نمره کل وزن‌دار 50 از 100 می‌شود.')}
+${pair('50 Punkte in jedem Bereich sind sicher.','هدف امن: هر ماژول حداقل 50 از 100. آن‌وقت همه شرط‌ها درست‌اند و قبول می‌شوی.')}
+${pair('Konzept muss mindestens 50 Punkte haben.','کانسپت حتماً باید 50 شود. کانسپت 49 یعنی هنوز قبول نیستی، حتی اگر بقیه 80 باشند؛ فقط شفاهی تکمیلی ممکن است آن را به 50 برساند.')}
+${pair('In Teil 2 darf kein Bereich unter 30 Punkten sein.','در Teil 2 هیچ ماژولی زیر 30 نباید شود: WiSo، کانسپت و گفت‌وگوی مشتری. 30 یعنی حداقل خطر؛ زیر 30 قبولی را خراب می‌کند.')}
+${pair('Verhalten und Recht können durch andere Bereiche ausgeglichen werden.','رفتار و حقوق حداقل اجباری جدا ندارند؛ اگر کم شوند، نمره بالای بقیه می‌تواند در نمره کل جبران کند.')}
+${pair('WiSo oder Kundengespräch muss mindestens 50 Punkte haben.','دست‌کم یکی از WiSo یا گفت‌وگوی مشتری باید 50 شود. اگر یکی 30 تا 49 شود، دیگری باید 50 یا بیشتر باشد و نمره کل و Teil 2 هم 50 شوند.')}
+${pair('Eine mündliche Ergänzungsprüfung ist nur in Konzept oder WiSo möglich.','شفاهی تکمیلی فقط برای کانسپت یا WiSo است و فقط وقتی اجازه می‌دهند که واقعاً بتواند قبولی را ممکن کند. گفت‌وگوی مشتری شفاهی جدا است و جای آن را نمی‌گیرد.')}
+<p class="fa"><b>مثال ساده:</b> رفتار 40، حقوق 40، WiSo 40، کانسپت 60، مشتری 60. جمع خام 240 است، ولی نمره کل وزن‌دار 50 می‌شود و قبول است؛ چون کانسپت 60 است، مشتری 60 است و هیچ ماژول Teil 2 زیر 30 نیست.</p>
+<p class="fa"><b>مثال خطر:</b> WiSo 80، کانسپت 80، مشتری 25. با نمره بالا هم رد است، چون مشتری در Teil 2 زیر 30 است.</p></div>
 <p class="fa"><b>ماشین‌حساب قبولی — نمره هر ماژول را بنویس:</b></p><div class="passgrid">${inputs}</div>
 <div id="passResult"></div>
 <div class="teach"><p class="fa"><b>امتحان شفاهی تکمیلی</b></p>
