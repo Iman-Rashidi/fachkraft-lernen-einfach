@@ -1,0 +1,777 @@
+{
+ "examples": [
+  {
+   "checkFa": [
+    "آیا پنج اقدام جدا شمرده می‌شود؟",
+    "آیا خشونت و توهین حذف شده است؟",
+    "آیا کمک و ثبت در پایان آمده است؟"
+   ],
+   "facts": [
+    [
+     "zwei Besucherinnen",
+     "دو بازدیدکننده زن"
+    ],
+    [
+     "Absperrung und Bühne",
+     "مانع و صحنه"
+    ],
+    [
+     "Gefahr durch Klettern und Gedränge",
+     "خطر بالا رفتن و فشار جمعیت"
+    ]
+   ],
+   "id": "example-s24k1a",
+   "operatorFa": "Beschreiben یعنی پنج اقدام را شرح بده، نه فقط نام ببر.",
+   "planFa": [
+    "فاصله و حفاظت از خود",
+    "صحبت آرام و قاطع",
+    "توضیح خطر و بسته‌بودن صحنه",
+    "درخواست عقب‌رفتن و جای امن",
+    "کمک همکار و ثبت"
+   ],
+   "pointMathFa": "10 امتیاز ÷ 5 اقدام = هر اقدام 2 امتیاز. برای هر اقدام یک جمله روشن و یک دلیل کوتاه بنویس.",
+   "taskId": "s24k1a",
+   "whyFa": "نمونه رفتار: سؤال دقیقاً پنج اقدام می‌خواهد؛ پس جواب باید پنج اقدام جدا داشته باشد."
+  },
+  {
+   "checkFa": [
+    "آیا هر چهار اقدام جدا است؟",
+    "آیا آمادگی قبل از اتفاق روشن است؟",
+    "آیا خروجی، ارتباط و تمرین آمده است؟"
+   ],
+   "facts": [
+    [
+     "mögliche Panik",
+     "وحشت جمعی احتمالی"
+    ],
+    [
+     "eigenes Personal",
+     "نیروهای خودمان"
+    ],
+    [
+     "Vorbereitung vor dem Ereignis",
+     "آمادگی پیش از اتفاق"
+    ]
+   ],
+   "id": "example-s24k2c",
+   "operatorFa": "Beschreiben یعنی چهار اقدام آمادگی را با جزئیات عملی شرح بده.",
+   "planFa": [
+    "آموزش برنامه اضطراری و تخلیه",
+    "جای ثابت کنار خروجی و گلوگاه",
+    "بی‌سیم سالم و پیام کوتاه",
+    "تمرین تخلیه، اعلام و کمک اولیه"
+   ],
+   "pointMathFa": "12 امتیاز ÷ 4 اقدام = هر اقدام 3 امتیاز. نام اقدام به‌تنهایی کافی نیست؛ روش انجام آن را هم بنویس.",
+   "taskId": "s24k2c",
+   "whyFa": "نمونه آمادگی: چهار اقدام، اما امتیاز بالا است؛ هر اقدام باید توضیح عملی داشته باشد."
+  },
+  {
+   "checkFa": [
+    "آیا § 253 و تلاش هر دو آمده‌اند؟",
+    "آیا پرداخت‌نشدن توضیح داده شده است؟",
+    "آیا نتیجه در پایان روشن است؟"
+   ],
+   "facts": [
+    [
+     "Schutzgeld verlangt",
+     "پول حمایت خواسته شده است"
+    ],
+    [
+     "Drohung mit Schäden",
+     "تهدید به خسارت"
+    ],
+    [
+     "noch nicht gezahlt",
+     "هنوز پرداخت نشده است"
+    ]
+   ],
+   "id": "example-rb1",
+   "operatorFa": "Prüfen یعنی قانون، شرط‌ها، تطبیق با واقعیت و نتیجه را بنویس.",
+   "planFa": [
+    "اخاذی § 253 StGB",
+    "تهدید به زیان جدی",
+    "اجبار به پرداخت و منفعت مالی غیرقانونی",
+    "پرداخت نشده، پس تلاش §§ 22 و 23",
+    "نتیجه روشن"
+   ],
+   "pointMathFa": "12 امتیاز: مبنای قانونی و شرط‌ها حدود 6، تطبیق تهدید و پول حدود 3، تلاش و نتیجه حدود 3 امتیاز تمرینی.",
+   "taskId": "rb1",
+   "whyFa": "نمونه حقوق: کلمه «تلاش» و پرداخت‌نشدن پول، کلید جواب است."
+  },
+  {
+   "checkFa": [
+    "آیا هر دو شرط اصلی آمده است؟",
+    "آیا پلیس فوری نوشته شده است؟",
+    "آیا از مجازات و بازرسی پرهیز شده است؟"
+   ],
+   "facts": [
+    [
+     "frische Tat",
+     "جرم تازه"
+    ],
+    [
+     "Identität unbekannt",
+     "هویت نامعلوم"
+    ],
+    [
+     "Fluchtgefahr",
+     "خطر فرار"
+    ]
+   ],
+   "id": "example-rp3",
+   "operatorFa": "Prüfen یعنی شرط‌های § 127 StPO را یکی‌یکی با پرونده مقایسه کن.",
+   "planFa": [
+    "§ 127 بند 1 StPO",
+    "جرم تازه",
+    "هویت نامعلوم یا خطر فرار",
+    "نگه‌داشتن متناسب",
+    "پلیس فوراً و بدون بازرسی"
+   ],
+   "pointMathFa": "6 امتیاز: جرم تازه و هویت/فرار حدود 4، تناسب و پلیس فوری حدود 2 امتیاز تمرینی.",
+   "taskId": "rp3",
+   "whyFa": "نمونه حقوق کوتاه: در 6 امتیاز باید همه شرط‌های بازداشت موقت سریع و کامل بیاید."
+  },
+  {
+   "checkFa": [
+    "آیا هر چهار ناحیه آمده است؟",
+    "آیا برای هر ناحیه فاصله و توضیح هست؟",
+    "آیا کاربرد امنیتی در پایان آمده است؟"
+   ],
+   "facts": [
+    [
+     "vier Distanzzonen",
+     "چهار ناحیه فاصله"
+    ],
+    [
+     "Kollege braucht Erklärung",
+     "همکار به توضیح نیاز دارد"
+    ],
+    [
+     "Sicherheitsdienst",
+     "کار امنیت"
+    ]
+   ],
+   "id": "example-cd5",
+   "operatorFa": "Nennen und erläutern یعنی نام هر ناحیه و توضیح آن را بنویس.",
+   "planFa": [
+    "صمیمی تا حدود 45 سانتی‌متر",
+    "شخصی حدود 45 تا 120 سانتی‌متر",
+    "اجتماعی حدود 1.2 تا 3.6 متر",
+    "عمومی از حدود 3.6 متر و انتخاب فاصله اجتماعی در امنیت"
+   ],
+   "pointMathFa": "12 امتیاز ÷ 4 ناحیه = هر ناحیه 3 امتیاز: نام، فاصله و معنی یا کاربرد.",
+   "taskId": "cd5",
+   "whyFa": "نمونه نظریه: «نام ببر و توضیح بده» یعنی برای هر ناحیه نام، فاصله و کاربرد لازم است."
+  },
+  {
+   "checkFa": [
+    "آیا کلامی و غیرکلامی جدا شده‌اند؟",
+    "آیا هر بخش دست‌کم شش نکته دارد؟",
+    "آیا تهدید و لمس حذف شده است؟"
+   ],
+   "facts": [
+    [
+     "Besucher laut und aggressiv",
+     "بازدیدکننده بلند و پرخاشگر"
+    ],
+    [
+     "verbale Deeskalation",
+     "تنش‌زدایی کلامی"
+    ],
+    [
+     "nonverbale Deeskalation",
+     "تنش‌زدایی غیرکلامی"
+    ]
+   ],
+   "id": "example-sf2",
+   "operatorFa": "Beschreiben و ausführlich یعنی هر دو بخش را جدا و مفصل شرح بده.",
+   "planFa": [
+    "کلامی 1: صدای آرام و جمله کوتاه",
+    "کلامی 2: گوش‌دادن فعال و پیام من",
+    "کلامی 3: توضیح قانون و پیشنهاد جایگزین",
+    "غیرکلامی 1: فاصله ایمنی و بدن جانبی",
+    "غیرکلامی 2: دست باز و نگاه آرام",
+    "غیرکلامی 3: بدون لمس و تهدید، راه فرار باز",
+    "پایان: کمک هنگام خطر و ثبت اتفاق"
+   ],
+   "pointMathFa": "24 امتیاز = 12 کلامی + 12 غیرکلامی. در هر بخش شش نکته کامل بنویس.",
+   "taskId": "sf2",
+   "whyFa": "نمونه پرامتیاز: 24 امتیاز را به دو بخش کلامی و غیرکلامی تقسیم کن تا چیزی جا نماند."
+  }
+ ],
+ "introFa": "این روش از نمونه‌سؤال‌های فرستاده‌شده ساخته شده است: 10 پرونده، 51 سؤال و 494 امتیاز تمرینی. اول امتیاز و کلمه دستوری را ببین، بعد نکته‌ها را بشمار و هر نکته را در یک جمله کوتاه و مربوط به همان پرونده بنویس.",
+ "operators": [
+  {
+   "id": "op-beschreiben",
+   "pairs": [
+    [
+     "Ich beschreibe fünf getrennte Maßnahmen.",
+     "پنج اقدام جدا را شرح می‌دهم."
+    ],
+    [
+     "Jede Maßnahme steht in einem eigenen Satz.",
+     "هر اقدام در یک جمله جدا است."
+    ],
+    [
+     "Ich erkläre kurz den Grund für jede Maßnahme.",
+     "دلیل هر اقدام را کوتاه توضیح می‌دهم."
+    ]
+   ],
+   "wantFa": "اقدام‌ها را به ترتیب و روشن بنویس؛ برای هر اقدام بگو چه کار می‌کنی و چرا.",
+   "wordDe": "Beschreiben Sie",
+   "wordFa": "توضیح بده / شرح بده"
+  },
+  {
+   "id": "op-erlaeutern",
+   "pairs": [
+    [
+     "Ich nenne den Punkt und erkläre seine Bedeutung.",
+     "نکته را نام می‌برم و معنی آن را توضیح می‌دهم."
+    ],
+    [
+     "Ich gebe einen Grund oder ein Beispiel aus dem Fall.",
+     "یک دلیل یا مثال از پرونده می‌آورم."
+    ],
+    [
+     "Ich schreibe nicht nur eine Liste.",
+     "فقط یک فهرست نمی‌نویسم."
+    ]
+   ],
+   "wantFa": "فقط نام نبر؛ معنی، دلیل، مثال یا نتیجه را هم بنویس.",
+   "wordDe": "Erläutern Sie",
+   "wordFa": "توضیح بده و دلیل بیاور"
+  },
+  {
+   "id": "op-nennen",
+   "pairs": [
+    [
+     "Ich nenne vier getrennte Punkte.",
+     "چهار نکته جدا نام می‌برم."
+    ],
+    [
+     "Ich schreibe kurze Stichpunkte.",
+     "نکته‌های کوتاه می‌نویسم."
+    ],
+    [
+     "Bei Nennen und Erläutern erkläre ich jeden Punkt.",
+     "در «نام ببر و توضیح بده» هر نکته را توضیح می‌دهم."
+    ]
+   ],
+   "wantFa": "فهرست کوتاه و دقیق کافی است؛ اگر سؤال «نام ببر و توضیح بده» است، برای هر مورد توضیح هم لازم است.",
+   "wordDe": "Nennen Sie",
+   "wordFa": "نام ببر"
+  },
+  {
+   "id": "op-pruefen",
+   "pairs": [
+    [
+     "Ich nenne zuerst die Rechtsgrundlage.",
+     "اول مبنای قانونی را می‌گویم."
+    ],
+    [
+     "Ich prüfe jede Voraussetzung mit den Fakten.",
+     "هر شرط را با واقعیت‌ها بررسی می‌کنم."
+    ],
+    [
+     "Ich formuliere am Ende ein klares Ergebnis.",
+     "در پایان نتیجه‌ای روشن می‌نویسم."
+    ]
+   ],
+   "wantFa": "مبنای قانونی، شرط‌ها، تطبیق با واقعیت پرونده و نتیجه؛ در جرم سه مرحله عناصر، غیرقانونی‌بودن و مسئولیت.",
+   "wordDe": "Prüfen Sie",
+   "wordFa": "حقوقی بررسی کن"
+  },
+  {
+   "id": "op-beurteilen",
+   "pairs": [
+    [
+     "Das Handeln ist rechtmäßig oder rechtswidrig, weil die Voraussetzungen vorliegen oder fehlen.",
+     "عمل قانونی یا غیرقانونی است، چون شرط‌ها وجود دارند یا وجود ندارند."
+    ],
+    [
+     "Ich begründe meine Bewertung mit dem Fall.",
+     "ارزیابی‌ام را با پرونده دلیل می‌آورم."
+    ],
+    [
+     "Ich nenne auch Grenzen der Maßnahme.",
+     "محدودیت‌های اقدام را هم می‌گویم."
+    ]
+   ],
+   "wantFa": "نظر حقوقی بده، اما با قانون و دلیل؛ فقط «درست» یا «غلط» کافی نیست.",
+   "wordDe": "Beurteilen Sie",
+   "wordFa": "ارزیابی کن"
+  },
+  {
+   "id": "op-formulieren",
+   "pairs": [
+    [
+     "Guten Tag, ich bin vom Sicherheitsdienst.",
+     "روز بخیر، من از نیروی امنیت هستم."
+    ],
+    [
+     "Bitte beachten Sie diese Regel zu Ihrer Sicherheit.",
+     "لطفاً برای امنیت خودتان این قانون را رعایت کنید."
+    ],
+    [
+     "Vielen Dank für Ihr Verständnis.",
+     "از درک شما خیلی ممنونم."
+    ]
+   ],
+   "wantFa": "متن واقعی صحبت را بنویس: سلام، معرفی، دلیل، درخواست روشن، جایگزین و تشکر.",
+   "wordDe": "Formulieren Sie",
+   "wordFa": "جمله یا متن را بنویس"
+  },
+  {
+   "id": "op-uebersetzen",
+   "pairs": [
+    [
+     "Ich übersetze den Sinn vollständig und höflich.",
+     "معنی را کامل و مؤدبانه ترجمه می‌کنم."
+    ],
+    [
+     "Ich lasse keine wichtige Information weg.",
+     "هیچ اطلاعات مهمی را حذف نمی‌کنم."
+    ],
+    [
+     "Ich schreibe einfache und klare Sätze.",
+     "جمله‌های ساده و روشن می‌نویسم."
+    ]
+   ],
+   "wantFa": "معنی کامل مهم است، نه ترجمه کلمه‌به‌کلمه. همه اطلاعات جمله اصلی باید در جواب باشد.",
+   "wordDe": "Übersetzen Sie sinngemäß",
+   "wordFa": "معنی را ترجمه کن"
+  },
+  {
+   "id": "op-analysieren",
+   "pairs": [
+    [
+     "Ich teile die Antwort in klare Bereiche.",
+     "جواب را به بخش‌های روشن تقسیم می‌کنم."
+    ],
+    [
+     "Ich gebe für jeden Bereich ein Beispiel aus dem Fall.",
+     "برای هر بخش یک مثال از پرونده می‌آورم."
+    ],
+    [
+     "Ich erkläre die Wirkung auf die Situation.",
+     "اثر آن بر وضعیت را توضیح می‌دهم."
+    ]
+   ],
+   "wantFa": "مدل یا بخش‌ها را جدا کن، برای هر بخش مثال پرونده بیاور و نتیجه بگیر.",
+   "wordDe": "Analysieren Sie",
+   "wordFa": "تحلیل کن"
+  }
+ ],
+ "pointsGuide": [
+  {
+   "notesFa": "2 تا 4 نکته کوتاه",
+   "points": 4,
+   "rechtFa": "حدود 3 تا 4 دقیقه",
+   "tipFa": "مستقیم جواب بده؛ مقدمه طولانی ننویس.",
+   "verhaltenFa": "حدود 2 تا 3 دقیقه"
+  },
+  {
+   "notesFa": "3 نکته کامل یا 6 نکته کوتاه",
+   "points": 6,
+   "rechtFa": "حدود 5 تا 6 دقیقه",
+   "tipFa": "قانون و شرط‌های اصلی را جا نینداز.",
+   "verhaltenFa": "حدود 4 دقیقه"
+  },
+  {
+   "notesFa": "4 نکته کامل",
+   "points": 8,
+   "rechtFa": "حدود 7 دقیقه",
+   "tipFa": "برای هر نکته دلیل یا واقعیت پرونده اضافه کن.",
+   "verhaltenFa": "حدود 5 دقیقه"
+  },
+  {
+   "notesFa": "5 نکته کامل",
+   "points": 10,
+   "rechtFa": "حدود 9 دقیقه",
+   "tipFa": "در نمونه‌ها 10 امتیاز بیشتر وقت‌ها یعنی پنج اقدام یا پنج نکته.",
+   "verhaltenFa": "حدود 6 دقیقه"
+  },
+  {
+   "notesFa": "6 نکته کامل یا 4 نکته مفصل",
+   "points": 12,
+   "rechtFa": "حدود 10 تا 11 دقیقه",
+   "tipFa": "اگر چهار مورد خواسته شده، هر مورد حدود 3 امتیاز دارد.",
+   "verhaltenFa": "حدود 7 تا 8 دقیقه"
+  },
+  {
+   "notesFa": "5 نکته مفصل یا 7 تا 8 نکته",
+   "points": 15,
+   "rechtFa": "حدود 13 تا 14 دقیقه",
+   "tipFa": "جواب را به بخش‌های روشن تقسیم کن.",
+   "verhaltenFa": "حدود 9 دقیقه"
+  },
+  {
+   "notesFa": "12 نکته یا دو بخش 12 امتیازی",
+   "points": 24,
+   "rechtFa": "حدود 21 تا 22 دقیقه",
+   "tipFa": "مثل نمونه تنش‌زدایی: کلامی و غیرکلامی را جدا و مفصل بنویس.",
+   "verhaltenFa": "حدود 14 تا 15 دقیقه"
+  }
+ ],
+ "sampleFa": "در نمونه‌ها، بخش رفتار معمولاً 60 دقیقه برای 100 امتیاز و بخش حقوق 90 دقیقه برای 100 امتیاز است. هر پرونده نمونه 50 امتیاز دارد؛ پس برای یک پرونده رفتار حدود 30 دقیقه و برای یک پرونده حقوق حدود 45 دقیقه برنامه بریز. صفحه‌های ناقص نمونه‌ها ساخته نشده‌اند.",
+ "steps": [
+  {
+   "goalFa": "در 2 دقیقه اول نقشه امتحان را ببین تا روی سؤال کم‌امتیاز وقت سؤال پرامتیاز را از دست ندهی.",
+   "icon": "👀",
+   "id": "method-step-01",
+   "pairs": [
+    [
+     "Ich sehe zuerst alle Aufgaben, Punkte und die Gesamtzeit.",
+     "اول همه سؤال‌ها، امتیازها و زمان کل را می‌بینم."
+    ],
+    [
+     "Ich beginne nicht lange bei einer kleinen Aufgabe.",
+     "روی یک سؤال کوچک مدت زیادی نمی‌مانم."
+    ],
+    [
+     "Eine Aufgabe mit vielen Punkten bekommt mehr Zeit.",
+     "سؤال پرامتیاز زمان بیشتری می‌گیرد."
+    ],
+    [
+     "Ich lasse am Ende Zeit für die Kontrolle.",
+     "در پایان برای بررسی جواب‌ها وقت می‌گذارم."
+    ]
+   ],
+   "titleDe": "Zuerst alle Aufgaben und Punkte sehen",
+   "titleFa": "اول همه سؤال‌ها و امتیازها را ببین"
+  },
+  {
+   "goalFa": "چه کسی، کجا، چه خطر یا جرمی، چه وسیله‌ای و چه نتیجه‌ای؟ جواب عمومی بدون واقعیت پرونده امتیاز کامل نمی‌گیرد.",
+   "icon": "✏️",
+   "id": "method-step-02",
+   "pairs": [
+    [
+     "Ich lese den Fall zweimal ruhig.",
+     "پرونده را دو بار آرام می‌خوانم."
+    ],
+    [
+     "Ich markiere Person, Ort, Gefahr, Gegenstand und Zeit.",
+     "شخص، مکان، خطر، وسیله و زمان را مشخص می‌کنم."
+    ],
+    [
+     "Ich unterscheide Fakten von Vermutungen.",
+     "واقعیت‌ها را از حدس‌ها جدا می‌کنم."
+    ],
+    [
+     "Jede Maßnahme muss zum konkreten Fall passen.",
+     "هر اقدام باید با پرونده مشخص هماهنگ باشد."
+    ]
+   ],
+   "titleDe": "Fall zweimal lesen und Fakten markieren",
+   "titleFa": "پرونده را دو بار بخوان و واقعیت‌ها را مشخص کن"
+  },
+  {
+   "goalFa": "اگر سؤال پنج اقدام می‌خواهد، دقیقاً پنج اقدام جدا بنویس. کلمه دستوری می‌گوید فقط نام ببری یا توضیح و دلیل هم بدهی.",
+   "icon": "🎯",
+   "id": "method-step-03",
+   "pairs": [
+    [
+     "Ich unterstreiche den Operator und die geforderte Anzahl.",
+     "کلمه دستوری و تعداد خواسته‌شده را زیرخط می‌کشم."
+    ],
+    [
+     "Fünf Maßnahmen bedeuten fünf getrennte Punkte.",
+     "پنج اقدام یعنی پنج نکته جدا."
+    ],
+    [
+     "Bei Erläutern schreibe ich Maßnahme und Grund.",
+     "در «توضیح بده» اقدام و دلیل آن را می‌نویسم."
+    ],
+    [
+     "Bei Prüfen schreibe ich Rechtsgrundlage, Voraussetzungen und Ergebnis.",
+     "در «بررسی کن» مبنای قانونی، شرط‌ها و نتیجه را می‌نویسم."
+    ]
+   ],
+   "titleDe": "Operator und geforderte Anzahl finden",
+   "titleFa": "کلمه دستوری و تعداد خواسته‌شده را پیدا کن"
+  },
+  {
+   "goalFa": "امتیاز را بر تعداد خواسته‌شده تقسیم کن. اول نکته‌ها را کوتاه به فارسی فکر کن، بعد کلمه کلیدی آلمانی هر نکته را بنویس.",
+   "icon": "🧮",
+   "id": "method-step-04",
+   "pairs": [
+    [
+     "Ich teile die Punkte durch die geforderte Anzahl.",
+     "امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم."
+    ],
+    [
+     "Zehn Punkte für fünf Maßnahmen bedeuten zwei Punkte je Maßnahme.",
+     "10 امتیاز برای پنج اقدام یعنی برای هر اقدام 2 امتیاز."
+    ],
+    [
+     "Ich plane zuerst Stichpunkte und schreibe danach Sätze.",
+     "اول نکته‌ها را برنامه‌ریزی می‌کنم و بعد جمله می‌نویسم."
+    ],
+    [
+     "Ein wiederholter Punkt bringt keine neuen Punkte.",
+     "نکته تکراری امتیاز تازه نمی‌آورد."
+    ]
+   ],
+   "titleDe": "Punkte teilen und Stichpunkte planen",
+   "titleFa": "امتیاز را تقسیم کن و نکته‌ها را برنامه‌ریزی کن"
+  },
+  {
+   "goalFa": "شماره‌گذاری و تیتر کوتاه به ممتحن کمک می‌کند نکته‌ها را سریع پیدا کند. هر اقدام یا دلیل در یک جمله جدا باشد.",
+   "icon": "🏗️",
+   "id": "method-step-05",
+   "pairs": [
+    [
+     "Ich nummeriere meine Punkte klar.",
+     "نکته‌هایم را روشن شماره‌گذاری می‌کنم."
+    ],
+    [
+     "Ich schreibe kurze und klare Sätze.",
+     "جمله‌های کوتاه و روشن می‌نویسم."
+    ],
+    [
+     "Jeder Satz enthält eine Maßnahme oder einen Grund.",
+     "هر جمله یک اقدام یا یک دلیل دارد."
+    ],
+    [
+     "Ich verbinde jeden Punkt mit einem Fakt des Falls.",
+     "هر نکته را با یک واقعیت پرونده وصل می‌کنم."
+    ]
+   ],
+   "titleDe": "Mit klarer Struktur antworten",
+   "titleFa": "با ساختار روشن جواب بده"
+  },
+  {
+   "goalFa": "در بیشتر سؤال‌های رفتار: حفاظت از خود، فاصله، صحبت آرام، کمک، پلیس یا اورژانس و ثبت. در حقوق: قانون، شرط‌ها، واقعیت و نتیجه.",
+   "icon": "🛡️",
+   "id": "method-step-06",
+   "pairs": [
+    [
+     "Ich beachte Eigenschutz, Abstand und Verhältnismäßigkeit.",
+     "حفاظت از خود، فاصله و تناسب را رعایت می‌کنم."
+    ],
+    [
+     "Ich hole bei Gefahr Kollegen, Polizei oder Rettungsdienst.",
+     "هنگام خطر همکاران، پلیس یا اورژانس را صدا می‌زنم."
+    ],
+    [
+     "Ich nenne bei Recht die genaue Rechtsgrundlage.",
+     "در سؤال حقوقی مبنای قانونی دقیق را می‌گویم."
+    ],
+    [
+     "Ich dokumentiere den Vorfall am Ende.",
+     "در پایان اتفاق را ثبت می‌کنم."
+    ]
+   ],
+   "titleDe": "Sicherheit und Recht nicht vergessen",
+   "titleFa": "امنیت و قانون را فراموش نکن"
+  },
+  {
+   "goalFa": "تعداد نکته‌ها، کلمه دستوری، قانون، امنیت و نتیجه را بررسی کن. اگر یک نکته جا مانده، یک جمله کوتاه اضافه کن.",
+   "icon": "✔️",
+   "id": "method-step-07",
+   "pairs": [
+    [
+     "Ich zähle meine Punkte noch einmal.",
+     "نکته‌هایم را یک بار دیگر می‌شمارم."
+    ],
+    [
+     "Ich prüfe Operator, Anzahl, Recht und Ergebnis.",
+     "کلمه دستوری، تعداد، قانون و نتیجه را بررسی می‌کنم."
+    ],
+    [
+     "Ich streiche Wiederholungen und unklare Sätze.",
+     "تکرارها و جمله‌های نامفهوم را حذف می‌کنم."
+    ],
+    [
+     "Ich kontrolliere wichtige Fachwörter.",
+     "کلمه‌های تخصصی مهم را بررسی می‌کنم."
+    ]
+   ],
+   "titleDe": "Am Ende zählen und kontrollieren",
+   "titleFa": "در پایان بشمار و بررسی کن"
+  }
+ ],
+ "structures": [
+  {
+   "goalFa": "برای بیشتر موقعیت‌های خطر و درگیری از این ترتیب استفاده کن و خطر همین پرونده را داخل آن بگذار.",
+   "id": "structure-verhalten",
+   "pairs": [
+    [
+     "Ich halte Abstand und beachte den Eigenschutz.",
+     "فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم."
+    ],
+    [
+     "Ich spreche ruhig, freundlich und bestimmt.",
+     "آرام، دوستانه و قاطع صحبت می‌کنم."
+    ],
+    [
+     "Ich erkläre die Gefahr und die Regel.",
+     "خطر و قانون را توضیح می‌دهم."
+    ],
+    [
+     "Ich biete eine sichere Alternative an.",
+     "یک جایگزین امن پیشنهاد می‌دهم."
+    ],
+    [
+     "Ich hole bei Bedarf Kollegen, Polizei oder Rettungsdienst.",
+     "اگر لازم باشد همکاران، پلیس یا اورژانس را صدا می‌زنم."
+    ],
+    [
+     "Ich dokumentiere den Vorfall.",
+     "اتفاق را ثبت می‌کنم."
+    ]
+   ],
+   "titleDe": "Struktur Verhalten",
+   "titleFa": "ساختار جواب رفتار"
+  },
+  {
+   "goalFa": "قانون، عناصر عینی، عناصر ذهنی، دلیل موجه، مسئولیت و نتیجه را به ترتیب بنویس.",
+   "id": "structure-recht",
+   "pairs": [
+    [
+     "Rechtsgrundlage ist § … StGB.",
+     "مبنای قانونی § … StGB است."
+    ],
+    [
+     "Objektiv liegt … vor.",
+     "از نظر عینی … وجود دارد."
+    ],
+    [
+     "Subjektiv handelt der Täter vorsätzlich.",
+     "از نظر ذهنی مرتکب عمدی عمل می‌کند."
+    ],
+    [
+     "Ein Rechtfertigungsgrund ist nicht erkennbar.",
+     "دلیل موجهی دیده نمی‌شود."
+    ],
+    [
+     "Die Schuld entscheidet das Gericht.",
+     "مسئولیت کیفری را دادگاه تعیین می‌کند."
+    ],
+    [
+     "Ergebnis: Es liegt … vor.",
+     "نتیجه: … وجود دارد."
+    ]
+   ],
+   "titleDe": "Struktur Straftat prüfen",
+   "titleFa": "ساختار بررسی جرم"
+  },
+  {
+   "goalFa": "حق صاحب مکان، درخواست روشن، تناسب، پلیس و جبران خسارت را جدا بنویس.",
+   "id": "structure-zivil",
+   "pairs": [
+    [
+     "Der Berechtigte übt sein Hausrecht aus.",
+     "شخص صاحب حق، حق صاحب مکان را اعمال می‌کند."
+    ],
+    [
+     "Ich fordere die Person klar zum Verlassen auf.",
+     "روشن از شخص می‌خواهم مکان را ترک کند."
+    ],
+    [
+     "Ich wende nur verhältnismäßige Mittel an.",
+     "فقط وسیله‌های متناسب به کار می‌برم."
+    ],
+    [
+     "Bei Weigerung rufe ich die Polizei.",
+     "در صورت امتناع پلیس را صدا می‌زنم."
+    ],
+    [
+     "Schadensersatz ist eine zivilrechtliche Folge.",
+     "جبران خسارت نتیجه حقوقی مدنی است."
+    ]
+   ],
+   "titleDe": "Struktur Hausrecht und Zivilrecht",
+   "titleFa": "ساختار حق صاحب مکان و حقوق مدنی"
+  },
+  {
+   "goalFa": "نام، معنی، مثال و کاربرد در کار امنیت؛ برای هر بخش نظریه همین چهار قدم را تکرار کن.",
+   "id": "structure-theorie",
+   "pairs": [
+    [
+     "Der Begriff bedeutet …",
+     "این اصطلاح یعنی …"
+    ],
+    [
+     "Ein Beispiel ist …",
+     "یک مثال … است."
+    ],
+    [
+     "Im Sicherheitsdienst bedeutet das …",
+     "در کار امنیت این یعنی …"
+    ],
+    [
+     "Deshalb ist … wichtig.",
+     "بنابراین … مهم است."
+    ]
+   ],
+   "titleDe": "Struktur Theorie erläutern",
+   "titleFa": "ساختار توضیح نظریه"
+  },
+  {
+   "goalFa": "سلام و معرفی، دلیل کوتاه، درخواست روشن، جایگزین، تشکر و آرزوی خوب.",
+   "id": "structure-ansprache",
+   "pairs": [
+    [
+     "Excuse me, I am from the security service.",
+     "ببخشید، من از نیروی امنیت هستم."
+    ],
+    [
+     "Please follow this rule for your safety.",
+     "لطفاً برای امنیت خودتان این قانون را رعایت کنید."
+    ],
+    [
+     "You may use this safe alternative.",
+     "می‌توانید از این جایگزین امن استفاده کنید."
+    ],
+    [
+     "Thank you for your understanding.",
+     "از درک شما ممنونم."
+    ],
+    [
+     "We wish you a pleasant stay.",
+     "برای شما اقامت خوبی آرزو می‌کنیم."
+    ]
+   ],
+   "titleDe": "Struktur Ansprache und Englisch",
+   "titleFa": "ساختار صحبت با مشتری و انگلیسی"
+  }
+ ],
+ "titleDe": "Antwortmethode für die schriftliche Prüfung",
+ "titleFa": "روش جواب‌دادن در امتحان کتبی",
+ "traps": [
+  {
+   "de": "Eine allgemeine Antwort ohne Fakten des Falls verliert Punkte.",
+   "fa": "جواب عمومی بدون واقعیت‌های پرونده امتیاز از دست می‌دهد."
+  },
+  {
+   "de": "Weniger Punkte als gefordert bedeutet weniger Punkte in der Prüfung.",
+   "fa": "نکته کمتر از تعداد خواسته‌شده یعنی امتیاز کمتر در امتحان."
+  },
+  {
+   "de": "Bei Erläutern reicht eine reine Liste nicht aus.",
+   "fa": "در «توضیح بده» فهرست خالی کافی نیست."
+  },
+  {
+   "de": "Gewalt, Beleidigung und Rache sind keine professionellen Maßnahmen.",
+   "fa": "خشونت، توهین و انتقام اقدام حرفه‌ای نیستند."
+  },
+  {
+   "de": "Ein rechtliches Ergebnis ohne Voraussetzungen ist nicht vollständig.",
+   "fa": "نتیجه حقوقی بدون شرط‌ها کامل نیست."
+  },
+  {
+   "de": "Ich wiederhole denselben Punkt nicht mit anderen Worten.",
+   "fa": "همان نکته را با کلمه‌های دیگر تکرار نمی‌کنم."
+  },
+  {
+   "de": "Ich bleibe nicht zu lange bei einer Aufgabe mit wenigen Punkten.",
+   "fa": "روی سؤال کم‌امتیاز مدت زیادی نمی‌مانم."
+  },
+  {
+   "de": "Ich schreibe keine Vermutung als Tatsache.",
+   "fa": "حدس را به‌عنوان واقعیت نمی‌نویسم."
+  }
+ ],
+ "version": 6
+}

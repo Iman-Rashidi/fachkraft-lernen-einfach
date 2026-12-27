@@ -23,15 +23,21 @@ input{width:100%;padding:12px;font-size:17px;border-radius:10px}.row{display:fle
 @media(min-width:640px){.pair{grid-template-columns:1fr 1fr;gap:16px}}
 .teach{background:#241f10;border:1px solid #c9a227;border-radius:12px;padding:12px 14px;margin:10px 0}
 .termrow{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #333}.termrow .de{font-size:16px}
+details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;color:#ffe9a8;padding:8px 2px}
+.crimegrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.crimegrid button{text-align:right;line-height:1.55}
+.guide{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.guide .card{margin:0}.checklist li{margin:7px 0;line-height:1.85}
+.formula{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0}.formula span{background:#000;border:1px solid #c9a227;border-radius:999px;padding:8px 11px}.formula b{color:#e8c766}
 .meta{direction:ltr;text-align:left;unicode-bidi:isolate;overflow-wrap:anywhere;word-break:break-word;white-space:normal;line-height:1.6;margin:6px 0}
 .taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.taskgrid button{text-align:left;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 4</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر جمله آلمانی با ترجمه فارسی کنارش · نسخه 6</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
+<section id="method" class="hide"><div id="methodBox"></div></section>
 <section id="cases" class="hide"><div id="caseList"></div><div id="taskBox"></div></section>
+<section id="crime" class="hide"><div id="crimeBox"></div><div id="crimeTaskBox"></div></section>
 <section id="mcq" class="hide"><div id="mcqBox"></div></section>
 <section id="flash" class="hide"><div id="flashBox"></div></section>
 <section id="writing" class="hide"><div id="writeList"></div><div id="writeBox"></div></section>
@@ -43,10 +49,10 @@ input{width:100%;padding:12px;font-size:17px;border-radius:10px}.row{display:fle
 <script>
 const K='ihk-test-fachkraft-security-v2',K1='fachkraft-einfach-v1';
 let S;try{S=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
-if(!S){let old={};try{old=JSON.parse(localStorage.getItem(K1)||'{}')}catch(e){}S={done:old.done||{},mcq:{},flash:{},write:{}}}
-S.done=S.done||{};S.mcq=S.mcq||{};S.flash=S.flash||{};S.write=S.write||{};
-let CASES=[],TERMS=[],MCQ=[],WRITE=[],FA={examFa:{},topicFa:{},termFa:{}},cur=null,curWrite=null,mcqI=0,mcqOrder=[],flashI=0,flashOrder=[],flashFlip=false,flashUnknown=false;
-const MODULES=[['home','🏠 شروع'],['cases','📝 کتبی نمونه‌سؤال'],['mcq','✅ چندگزینه‌ای'],['flash','🃏 فلش‌کارت'],['writing','✍️ تست نوشتاری'],['vocab','🔤 کلمات'],['prog','⭐ پیشرفت و PDF']];
+if(!S){let old={};try{old=JSON.parse(localStorage.getItem(K1)||'{}')}catch(e){}S={done:old.done||{},mcq:{},flash:{},write:{},crime:{lessons:{},mcq:{},cases:{}},method:{steps:{},examples:{}}}}
+S.done=S.done||{};S.mcq=S.mcq||{};S.flash=S.flash||{};S.write=S.write||{};S.crime=S.crime||{};S.crime.lessons=S.crime.lessons||{};S.crime.mcq=S.crime.mcq||{};S.crime.cases=S.crime.cases||{};S.method=S.method||{};S.method.steps=S.method.steps||{};S.method.examples=S.method.examples||{};
+let CASES=[],TERMS=[],MCQ=[],WRITE=[],CRIME={lessons:[],offenses:[],mcq:[],cases:[]},METHOD={steps:[],operators:[],pointsGuide:[],structures:[],examples:[],traps:[]},FA={examFa:{},topicFa:{},termFa:{}},cur=null,curWrite=null,curCrime=null,mcqI=0,mcqOrder=[],crimeMcqI=0,crimeMcqOrder=[],flashI=0,flashOrder=[],flashFlip=false,flashUnknown=false;
+const MODULES=[['home','🏠 شروع'],['method','🧭 روش جواب امتحان'],['cases','📝 کتبی نمونه‌سؤال'],['crime','⚖️ جرم و محکومیت'],['mcq','✅ چندگزینه‌ای'],['flash','🃏 فلش‌کارت'],['writing','✍️ تست نوشتاری'],['vocab','🔤 کلمات'],['prog','⭐ پیشرفت و PDF']];
 const save=()=>localStorage.setItem(K,JSON.stringify(S)),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lat=s=>String(s||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
 const norm=s=>String(s||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
@@ -60,10 +66,11 @@ async function load(){try{
 CASES=(await(await fetch('data-cases.json')).json()).cases;
 TERMS=(await(await fetch('data-vocab.json')).json()).terms;
 const sim=await(await fetch('data-similar.json')).json();MCQ=sim.mcq;WRITE=sim.writing;try{FA=await(await fetch('data-fa.json')).json()}catch(e){}
-mcqOrder=MCQ.map((_,i)=>i);flashOrder=TERMS.map((_,i)=>i);
-renderHome();renderCases();renderMcq();renderFlash();renderWriting();renderVocab();show('home');
+CRIME=await(await fetch('data-crime.json')).json();METHOD=await(await fetch('data-method.json')).json();
+mcqOrder=MCQ.map((_,i)=>i);crimeMcqOrder=CRIME.mcq.map((_,i)=>i);flashOrder=TERMS.map((_,i)=>i);
+renderHome();renderMethod();renderCases();renderCrime();renderMcq();renderFlash();renderWriting();renderVocab();show('home');
 }catch(e){home.innerHTML='<div class="card fa">داده‌ها بارگذاری نشد. یک بار با اینترنت باز کن تا آفلاین ذخیره شود.</div>'}}
-function counts(){return{done:Object.keys(S.done).length,mcq:Object.values(S.mcq).filter(x=>x.ok).length,mcqAll:Object.keys(S.mcq).length,flash:Object.values(S.flash).filter(Boolean).length,write:Object.keys(S.write).length}}
+function counts(){const methodSteps=Object.values(S.method.steps).filter(Boolean).length,methodExamples=Object.values(S.method.examples).filter(Boolean).length,crimeLessons=Object.values(S.crime.lessons).filter(Boolean).length,crimeMcq=Object.values(S.crime.mcq).filter(x=>x.ok).length,crimeCases=Object.keys(S.crime.cases).length;return{done:Object.keys(S.done).length,mcq:Object.values(S.mcq).filter(x=>x.ok).length,mcqAll:Object.keys(S.mcq).length,flash:Object.values(S.flash).filter(Boolean).length,write:Object.keys(S.write).length,crimeLessons,crimeMcq,crimeMcqAll:Object.keys(S.crime.mcq).length,crimeCases,crime:crimeLessons+crimeMcq+crimeCases,crimeTotal:CRIME.lessons.length+CRIME.mcq.length+CRIME.cases.length,methodSteps,methodExamples,method:methodSteps+methodExamples,methodTotal:METHOD.steps.length+METHOD.examples.length}}
 function renderHome(){const c=counts();home.innerHTML=`<div class="card">
 <p class="fa"><b>آموزش به فارسی است.</b> آلمانی زبان مادری تو نیست؛ پس اول معنی را به فارسی می‌فهمی، بعد جمله آلمانی را یاد می‌گیری. کنار هر جمله آلمانی، ترجمه فارسی‌اش هست؛ در گوشی ترجمه دقیقاً زیر همان جمله می‌آید تا خواندنش آسان باشد.</p>
 <div class="teach"><p class="fa"><b>هدف: آماده‌شدن برای امتحان کتبی.</b> در امتحان لازم نیست آلمانیِ سخت بنویسی؛ جمله کوتاه و روشن، هر اقدام در یک جمله جدا، امتیاز می‌گیرد.</p>
@@ -78,12 +85,80 @@ ${pair('Ich halte Abstand und beachte den Eigenschutz.','فاصله می‌گی�
 ${pair('Ich spreche ruhig und erkläre die Gefahr.','آرام صحبت می‌کنم و خطر را توضیح می‌دهم.')}
 ${pair('Ich hole bei Bedarf Kollegen oder die Polizei.','اگر لازم باشد، همکاران یا پلیس را صدا می‌زنم.')}
 ${pair('Ich dokumentiere den Vorfall.','اتفاق را ثبت می‌کنم.')}
-<p class="fa"><b>برنامه هر روز، حدود 30 دقیقه:</b> 3 سؤال کتبی + 5 چندگزینه‌ای + 5 فلش‌کارت. 51 سؤال کتبی در 17 روز تمام می‌شود؛ بعد فقط سؤال‌های اشتباه را تکرار کن.</p>
-<div class="row"><button onclick="show('cases')">📝 شروع کتبی</button><button onclick="show('mcq')">✅ چندگزینه‌ای</button><button onclick="show('flash')">🃏 فلش‌کارت</button>
+<div class="teach"><p class="fa"><b>روش جواب امتحان با نمونه‌سؤال:</b> امتیاز و کلمه دستوری را ببین، نکته‌ها را بشمار، هر نکته را در یک جمله کوتاه و مربوط به پرونده بنویس.</p>
+${pair('Ich teile die Punkte durch die geforderte Anzahl.','امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم.')}
+${pair('Jeder Satz enthält eine Maßnahme oder einen Grund.','هر جمله یک اقدام یا یک دلیل دارد.')}</div>
+<div class="teach"><p class="fa"><b>بخش جرم و محکومیت:</b> اول عناصر جرم، بعد غیرقانونی‌بودن، بعد مسئولیت کیفری. محکومیت فقط با حکم دادگاه است.</p>
+${pair('Tatbestand, Rechtswidrigkeit und Schuld prüfe ich der Reihe nach.','عناصر جرم، غیرقانونی‌بودن و مسئولیت کیفری را به ترتیب بررسی می‌کنم.')}
+${pair('Ein Verdacht ist noch keine Verurteilung.','شک و ظن هنوز محکومیت نیست.')}</div>
+<p class="fa"><b>برنامه هر روز، حدود 30 دقیقه:</b> 1 قدم روش جواب + 3 سؤال کتبی + 1 درس جرم + 5 چندگزینه‌ای + 5 فلش‌کارت. 51 سؤال کتبی در 17 روز تمام می‌شود؛ بعد فقط سؤال‌های اشتباه را تکرار کن.</p>
+<div class="row"><button onclick="show('method')">🧭 روش جواب امتحان</button><button onclick="show('cases')">📝 شروع کتبی</button><button onclick="show('crime')">⚖️ جرم و محکومیت</button><button onclick="show('mcq')">✅ چندگزینه‌ای</button><button onclick="show('flash')">🃏 فلش‌کارت</button>
 <a class="btn" href="ihk-test-fachkraft-security.pdf" download>📥 دانلود PDF آفلاین</a></div>
-<p class="fa small">پیشرفت: کتبی ${c.done}/51 · چندگزینه‌ای درست ${c.mcq}/${MCQ.length} · فلش‌کارت بلد ${c.flash}/${TERMS.length} · نوشتاری مشابه ${c.write}/${WRITE.length}</p></div>`}
+<p class="fa small">پیشرفت: روش جواب ${c.method}/${c.methodTotal} · کتبی ${c.done}/51 · جرم و محکومیت ${c.crime}/${c.crimeTotal} · چندگزینه‌ای درست ${c.mcq}/${MCQ.length} · فلش‌کارت بلد ${c.flash}/${TERMS.length} · نوشتاری مشابه ${c.write}/${WRITE.length}</p></div>`}
+function findSampleTask(id){for(let i=0;i<CASES.length;i++){const j=CASES[i].tasks.findIndex(t=>t.id===id);if(j>=0)return{caseData:CASES[i],task:CASES[i].tasks[j],caseIndex:i,taskIndex:j}}return null}
+function practiceExample(id){const found=findSampleTask(id);if(!found)return;show('cases');openTask(found.caseIndex,found.taskIndex)}
+function renderMethod(){if(!METHOD.steps.length)return;const c=counts();
+methodBox.innerHTML=`<div class="card"><p class="fa"><b>🧭 روش جواب‌دادن در امتحان کتبی</b></p>${pair(METHOD.titleDe,METHOD.titleFa,true)}<p class="fa">${esc(METHOD.introFa)}</p><p class="fa">${esc(METHOD.sampleFa)}</p>
+<div class="formula"><span>امتیاز</span><b>←</b><span>کلمه دستوری</span><b>←</b><span>تعداد نکته</span><b>←</b><span>برنامه</span><b>←</b><span>جمله کوتاه</span><b>←</b><span>بررسی</span></div>
+<p class="fa">پیشرفت روش جواب: قدم ${c.methodSteps}/${METHOD.steps.length} · مثال حل‌شده ${c.methodExamples}/${METHOD.examples.length}</p></div>
+<div class="card"><p class="fa"><b>روش 7 قدم — هر بار یک قدم یاد بگیر</b></p>
+${METHOD.steps.map((s,i)=>`<details ${i===0?'open':''}><summary>${S.method.steps[s.id]?'✅':'⬜'} ${s.icon} قدم ${i+1}: ${esc(s.titleFa)}</summary>${pair(s.titleDe,s.titleFa,true)}<p class="fa"><b>هدف:</b> ${esc(s.goalFa)}</p>${pairRows(s.pairs)}<div class="row"><button onclick="markMethodStep('${s.id}')">${S.method.steps[s.id]?'✅ یاد گرفتم':'✔ یاد گرفتم'}</button></div></details>`).join('')}</div>
+<div class="card"><p class="fa"><b>کلمه‌های دستوری نمونه‌سؤال‌ها</b></p><p class="fa">ممتحن با این کلمه‌ها می‌گوید فقط نام ببری، توضیح بدهی، بررسی کنی یا متن واقعی بنویسی.</p>
+${METHOD.operators.map(o=>`<details><summary>${esc(o.wordDe)} · ${esc(o.wordFa)}</summary>${pair(o.wordDe,o.wordFa,true)}<p class="fa"><b>ممتحن چه می‌خواهد؟</b> ${esc(o.wantFa)}</p>${pairRows(o.pairs)}</details>`).join('')}</div>
+<div class="card"><p class="fa"><b>امتیاز یعنی چند نکته و چقدر وقت؟</b></p><p class="fa">این زمان‌ها برنامه تمرینی بر اساس نمونه‌ها هستند، نه قانون رسمی تصحیح. اگر تعداد مشخص در سؤال آمده، اول همان تعداد را بنویس.</p><div class="guide">
+${METHOD.pointsGuide.map(g=>`<div class="card"><p class="fa"><b>${g.points} امتیاز</b><br>${esc(g.notesFa)}<br>رفتار: ${esc(g.verhaltenFa)}<br>حقوق: ${esc(g.rechtFa)}<br><span class="small">${esc(g.tipFa)}</span></p></div>`).join('')}</div></div>
+<div class="card"><p class="fa"><b>ساختار آماده جواب</b></p>
+${METHOD.structures.map(s=>`<details><summary>${esc(s.titleFa)}</summary>${pair(s.titleDe,s.titleFa,true)}<p class="fa"><b>هدف:</b> ${esc(s.goalFa)}</p>${pairRows(s.pairs)}</details>`).join('')}</div>
+<div class="card"><p class="fa"><b>مثال حل‌شده از نمونه‌سؤال‌های واقعی فرستاده‌شده</b></p><p class="fa">هر مثال را این‌طور بخوان: واقعیت‌ها ← کلمه دستوری ← تقسیم امتیاز ← برنامه نکته‌ها ← جواب ساده و حرفه‌ای ← بررسی نهایی.</p>
+${METHOD.examples.map((e,i)=>{const found=findSampleTask(e.taskId);if(!found)return'';const cs=found.caseData,t=found.task;return `<details><summary>${S.method.examples[e.id]?'✅':'⬜'} مثال ${i+1}: ${esc(lat(cs.titleFa))} · سؤال ${esc(t.label)} · ${t.points} امتیاز</summary>
+${pair(cs.title,lat(cs.titleFa),true)}${pair(cs.exam,(FA.examFa||{})[cs.id]||'')}
+<p class="fa"><b>چرا این مثال مهم است؟</b> ${esc(e.whyFa)}</p>
+<p class="fa"><b>صورت پرونده:</b></p>${pairs(t.sd,t.sdFa&&t.sdFa.length?t.sdFa:[t.sf])}
+<p class="fa"><b>دستور سؤال:</b></p>${pairs(t.td,t.tdFa&&t.tdFa.length?t.tdFa:[t.tf])}
+<p class="fa"><b>واقعیت‌هایی که زیرخط می‌کشم:</b></p>${e.facts.map(f=>`<div class="termrow"><span class="de">${esc(f[0])}</span><span class="fa">${esc(f[1])}</span></div>`).join('')}
+<p class="fa"><b>کلمه دستوری:</b> ${esc(e.operatorFa)}</p><p class="fa"><b>تقسیم امتیاز:</b> ${esc(e.pointMathFa)}</p>
+<p class="fa"><b>برنامه نکته‌ها پیش از نوشتن:</b></p><ol class="checklist fa">${e.planFa.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+<p class="fa"><b>جواب ساده</b> — هر جمله آلمانی با ترجمه فارسی کنارش:</p>${pairs(t.simple,t.simpleFa)}
+<p class="fa"><b>جواب حرفه‌ای</b> — همان نکته‌ها کامل‌تر:</p>${pairs(t.pro,t.proFa)}
+<p class="fa"><b>دام امتحانی:</b></p>${pairs(t.trap,t.trapFa)}
+<p class="fa"><b>بررسی نهایی:</b></p><ul class="checklist fa">${e.checkFa.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+<div class="row"><button onclick="practiceExample('${t.id}')">✍️ همین سؤال را تمرین کن</button><button onclick="markMethodExample('${e.id}')">${S.method.examples[e.id]?'✅ مثال را یاد گرفتم':'✔ مثال را یاد گرفتم'}</button></div></details>`}).join('')}</div>
+<div class="card"><p class="fa"><b>دام‌هایی که امتیاز کم می‌کنند</b></p>${METHOD.traps.map(t=>pair(t.de,t.fa)).join('')}</div>`}
+function markMethodStep(id){S.method.steps[id]=true;save();renderMethod();renderHome()}
+function markMethodExample(id){S.method.examples[id]=true;save();renderMethod();renderHome()}
 function renderCases(){caseList.innerHTML=CASES.map((c,i)=>{const d=c.tasks.filter(t=>S.done[t.id]).length;
 return `<div class="card">${pair(c.title,lat(c.titleFa),true)}${pair(c.exam,(FA.examFa||{})[c.id]||'')}<div class="fa">${c.tasks.length} سؤال · انجام‌شده ${d} از ${c.tasks.length}</div><div class="taskgrid">${c.tasks.map((t,j)=>`<button onclick="openTask(${i},${j})">${S.done[t.id]?'✅':'⬜'} Aufgabe ${esc(t.label)} · سؤال ${esc(t.label)}<br><span class="small">${t.points} Punkte · ${t.points} امتیاز</span></button>`).join('')}</div></div>`}).join('')}
+const pairRows=rows=>(rows||[]).map(r=>pair(r[0],r[1])).join('');
+function renderCrime(){if(!CRIME.lessons.length)return;const c=counts(),q=CRIME.mcq[crimeMcqOrder[crimeMcqI]],prev=q?S.crime.mcq[q.id]:null;
+crimeBox.innerHTML=`<div class="card"><p class="fa"><b>⚖️ جرم، عناصر جرم و محکومیت</b></p>${pair(CRIME.titleDe,CRIME.titleFa,true)}<p class="fa">${esc(CRIME.introFa)}</p>
+<div class="formula"><span>1. Tatbestand · عناصر جرم</span><b>←</b><span>2. Rechtswidrigkeit · غیرقانونی‌بودن</span><b>←</b><span>3. Schuld · مسئولیت کیفری</span><b>←</b><span>Urteil · حکم دادگاه</span></div>
+<p class="fa">پیشرفت این بخش: درس ${c.crimeLessons}/${CRIME.lessons.length} · چندگزینه‌ای درست ${c.crimeMcq}/${CRIME.mcq.length} · پرونده ${c.crimeCases}/${CRIME.cases.length}</p></div>
+<div class="card"><p class="fa"><b>درس‌ها — هر بار فقط یک درس باز کن</b></p>
+${CRIME.lessons.map((l,i)=>`<details ${i===0?'open':''}><summary>${S.crime.lessons[l.id]?'✅':'⬜'} ${l.icon} ${esc(l.titleFa)}</summary>${pair(l.titleDe,l.titleFa,true)}<p class="fa"><b>هدف:</b> ${esc(l.goalFa)}</p>${pairRows(l.pairs)}<p class="fa"><b>کلمه‌های کلیدی:</b></p>${(l.terms||[]).map(t=>`<div class="termrow"><span class="de">${esc(t[0])}</span><span class="fa">${esc(t[1])}</span></div>`).join('')}<div class="row"><button onclick="markCrimeLesson('${l.id}')">${S.crime.lessons[l.id]?'✅ یاد گرفتم':'✔ یاد گرفتم'}</button></div></details>`).join('')}</div>
+<div class="card"><p class="fa"><b>عناصر جرم‌های مهم برای نیروی امنیت</b></p><p class="fa">نام جرم را باز کن؛ عناصر عینی و ذهنی را با واقعیت پرونده مقایسه کن.</p>
+${CRIME.offenses.map(o=>`<details><summary>${esc(o.section)} · ${esc(o.nameFa)}</summary>${pair(o.section+' '+o.nameDe,o.nameFa,true)}<p class="fa"><b>کلید یادگیری:</b> ${esc(o.goalFa)}</p>${pairRows(o.elements)}</details>`).join('')}</div>
+<div class="card"><p class="fa"><b>تمرین چندگزینه‌ای جرم</b> · سؤال ${crimeMcqI+1} از ${CRIME.mcq.length} · درست: ${c.crimeMcq}</p>
+${q?`${pair(q.topicDe,q.topicFa)}${pair(q.qd,q.qf,true)}<p class="fa">گزینه درست را انتخاب کن؛ ترجمه فارسی هر گزینه زیر آن است:</p>${q.options.map((o,i)=>`<button class="opt ${prev?(i===q.answer?'right':(i===prev.pick?'wrong':'')):''}" onclick="answerCrimeMcq(${i})"><span class="de">${'ABCD'[i]}) ${esc(o.de)}</span><br><span class="fa">${esc(o.fa)}</span></button>`).join('')}<div>${prev?`<p class="${prev.pick===q.answer?'ok':'bad'} fa">${prev.pick===q.answer?'✅ درست':'❌ اشتباه؛ جواب درست مشخص شده است'}</p><p class="fa"><b>چرا؟ توضیح:</b></p>${pair(q.ed,q.ef)}`:''}</div><div class="row"><button onclick="crimeMcqMove(-1)">⬅ قبلی</button><button onclick="crimeMcqMove(1)">بعدی ➡</button><button onclick="shuffleCrimeMcq()">🔀 مخلوط</button></div>`:''}</div>
+<div class="card"><p class="fa"><b>پرونده‌های نوشتاری جرم</b></p><p class="fa">اول خودت به آلمانی بنویس؛ بعد نکته‌ها و جواب ساده و حرفه‌ای را با ترجمه فارسی هر جمله ببین.</p><div class="crimegrid">${CRIME.cases.map((t,i)=>`<button onclick="openCrimeCase(${i})">${S.crime.cases[t.id]?'✅':'⬜'} ${esc(t.titleFa)}<br><span class="small">${esc(t.label)} · ${t.points} Punkte · ${t.points} امتیاز</span></button>`).join('')}</div></div>`}
+function markCrimeLesson(id){S.crime.lessons[id]=true;save();renderCrime();renderHome()}
+function answerCrimeMcq(i){const q=CRIME.mcq[crimeMcqOrder[crimeMcqI]];S.crime.mcq[q.id]={pick:i,ok:i===q.answer,at:Date.now()};save();renderCrime();renderHome()}
+function crimeMcqMove(d){crimeMcqI=(crimeMcqI+d+CRIME.mcq.length)%CRIME.mcq.length;renderCrime()}
+function shuffleCrimeMcq(){crimeMcqOrder.sort(()=>Math.random()-.5);crimeMcqI=0;renderCrime()}
+function openCrimeCase(i){curCrime=CRIME.cases[i];const saved=S.crime.cases[curCrime.id]||{};
+crimeTaskBox.innerHTML=`<div class="card" id="ctb"><div class="fa small">پرونده جرم ${i+1} · ${curCrime.points} امتیاز</div>${pair(curCrime.titleDe,curCrime.titleFa,true)}
+<p class="fa"><b>قدم 1:</b> اتفاق را به فارسی بفهم. <b>قدم 2:</b> جمله آلمانی را با ترجمه کنارش بخوان.</p>${pair(curCrime.sd,curCrime.sf)}
+<p class="fa"><b>قدم 3:</b> دقیقاً چه کاری از تو خواسته‌اند؟</p>${pair(curCrime.td,curCrime.tf)}
+<p class="fa"><b>قدم 4:</b> خودت به آلمانی بنویس: قانون، عناصر جرم، غیرقانونی‌بودن، مسئولیت و اقدام امن.</p>
+<textarea id="crimeAns" placeholder="Antwort auf Deutsch schreiben… / جواب را به آلمانی بنویس…">${esc(saved.text||'')}</textarea>
+<div class="row"><button onclick="checkCrimeCase()">✔ بررسی جواب</button><button onclick="revealCrimeCase()">👁 جواب نمونه با ترجمه فارسی</button></div><div id="crimeRes"></div></div>`;
+document.getElementById('ctb').scrollIntoView({behavior:'smooth'})}
+function checkCrimeCase(){const t=curCrime,a=norm(crimeAns.value),hits=t.c.map(g=>g.split('|').some(w=>a.includes(norm(w)))),n=hits.filter(Boolean).length;
+S.crime.cases[t.id]={text:crimeAns.value,score:n,of:t.c.length,at:Date.now()};save();renderCrime();renderHome();
+crimeRes.innerHTML=`<p class="${n>=t.c.length*.6?'ok':'bad'} fa">نکته‌های مهم: ${n} از ${t.c.length} ${n>=t.c.length*.6?'✅ آفرین':'— جواب نمونه را ببین و دوباره بنویس'}</p>`;revealCrimeCase(true)}
+function revealCrimeCase(keep){const t=curCrime,h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر جمله آلمانی با ترجمه فارسی کنارش:</p>${pairRows(t.simplePairs)}
+<p class="fa"><b>جواب حرفه‌ای</b> — بررسی حقوقی کامل‌تر:</p>${pairRows(t.proPairs)}
+<p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(t.mf)}</p><p class="fa"><b>دام امتحانی:</b></p>${pairRows(t.trapPairs)}</div>`;
+if(keep)crimeRes.innerHTML+=h;else crimeRes.innerHTML=h}
 function taskHtml(t,title,saved){return `<div class="card" id="tb"><div class="fa small">${esc(title)} · ${t.points} امتیاز</div>
 <p class="fa"><b>قدم 1:</b> اتفاق را به فارسی بفهم. <b>قدم 2:</b> جمله آلمانی را با ترجمه کنارش بخوان.</p>
 ${pairs(t.sd,t.sdFa&&t.sdFa.length?t.sdFa:[t.sf])}
@@ -133,9 +208,9 @@ function markFlash(known){const list=flashList(),t=TERMS[list[flashI]];S.flash[t
 function flashMove(d){const n=flashList().length;flashI=(flashI+d+n)%n;flashFlip=false;renderFlash()}
 function renderVocab(){const q=(document.getElementById('q').value||'').toLowerCase();
 vocabList.innerHTML=TERMS.filter(t=>!q||(t.term+t.fa+t.sentenceDe+t.defDe).toLowerCase().includes(q)).slice(0,60).map(t=>`<div class="card"><div class="de"><b>${esc(t.term)}</b></div><div class="fa"><b>${esc(t.fa)}</b></div>${pair(t.defDe,t.defFa)}${pair(t.sentenceDe,t.sentenceFa)}</div>`).join('')}
-function renderProg(){const c=counts(),total=51+MCQ.length+TERMS.length+WRITE.length,done=c.done+c.mcq+c.flash+c.write;
+function renderProg(){const c=counts(),total=c.methodTotal+51+c.crimeTotal+MCQ.length+TERMS.length+WRITE.length,done=c.method+c.done+c.crime+c.mcq+c.flash+c.write;
 bar.value=total?Math.round(done/total*100):0;
-progText.innerHTML=`<p class="fa">کتبی نمونه‌سؤال: ${c.done} از 51<br>چندگزینه‌ای درست: ${c.mcq} از ${MCQ.length} (پاسخ‌داده ${c.mcqAll})<br>فلش‌کارت بلدم: ${c.flash} از ${TERMS.length}<br>تست نوشتاری مشابه: ${c.write} از ${WRITE.length}<br><b>جمع پیشرفت: ${bar.value}%</b></p>
+progText.innerHTML=`<p class="fa">روش جواب امتحان: ${c.method} از ${c.methodTotal} (قدم ${c.methodSteps}/${METHOD.steps.length} · مثال ${c.methodExamples}/${METHOD.examples.length})<br>کتبی نمونه‌سؤال: ${c.done} از 51<br>جرم و محکومیت: ${c.crime} از ${c.crimeTotal} (درس ${c.crimeLessons}/${CRIME.lessons.length} · چندگزینه‌ای درست ${c.crimeMcq}/${CRIME.mcq.length} · پرونده ${c.crimeCases}/${CRIME.cases.length})<br>چندگزینه‌ای درست: ${c.mcq} از ${MCQ.length} (پاسخ‌داده ${c.mcqAll})<br>فلش‌کارت بلدم: ${c.flash} از ${TERMS.length}<br>تست نوشتاری مشابه: ${c.write} از ${WRITE.length}<br><b>جمع پیشرفت: ${bar.value}%</b></p>
 <p class="fa">PDF را دانلود کن تا بدون اینترنت هم بخوانی. برنامه هم بعد از اولین بازشدن، آفلاین کار می‌کند.</p>`}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 load();

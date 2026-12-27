@@ -19,6 +19,8 @@ CASES = json.load(open(os.path.join(BASE, "data-cases.json"), encoding="utf-8"))
 TERMS = json.load(open(os.path.join(BASE, "data-vocab.json"), encoding="utf-8"))["terms"]
 SIM = json.load(open(os.path.join(BASE, "data-similar.json"), encoding="utf-8"))
 FA = json.load(open(os.path.join(BASE, "data-fa.json"), encoding="utf-8"))
+CRIME = json.load(open(os.path.join(BASE, "data-crime.json"), encoding="utf-8"))
+METHOD = json.load(open(os.path.join(BASE, "data-method.json"), encoding="utf-8"))
 
 pdfmetrics.registerFont(TTFont("FA", "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("FA-B", "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"))
@@ -98,9 +100,9 @@ story = []
 # Cover (first page uses cover template, then switch)
 from reportlab.platypus import NextPageTemplate
 story += [Spacer(1, 55*mm), Paragraph("IHK Test<br/>Fachkraft Security", ST["cover"]), Spacer(1, 8*mm),
-          Paragraph("Schriftlich · Multiple Choice · Flashcards<br/>Schreibtest · Wörter", ST["cover2"]), Spacer(1, 10*mm),
+          Paragraph("Antwortmethode · Schriftlich · Straftat und Verurteilung<br/>Multiple Choice · Flashcards · Schreibtest · Wörter", ST["cover2"]), Spacer(1, 10*mm),
           Pfa("آموزش به فارسی برای آماده‌شدن در امتحان — هر جمله آلمانی با ترجمه فارسی کنارش", "coverfa"),
-          Pfa("کتبی نمونه‌سؤال · چندگزینه‌ای · فلش‌کارت · تست نوشتاری مشابه · کلمات", "coverfa"),
+          Pfa("روش جواب امتحان · کتبی نمونه‌سؤال · جرم و محکومیت · چندگزینه‌ای · فلش‌کارت · تست نوشتاری مشابه · کلمات", "coverfa"),
           NextPageTemplate("main"), PageBreak()]
 
 story += [Pfa("روش آموزش: به فارسی یاد بگیر، برای امتحان آماده شو", "fa-b"),
@@ -112,7 +114,11 @@ method_rows = [
  ("Selbst antworten, nicht kopieren.", "خودت جواب بده؛ کپی نکن."),
  ("Prüfen und die Musterantwort Satz für Satz lesen.", "بررسی کن و جواب نمونه را جمله‌به‌جمله بخوان."),
  ("Bei Fehlern einmal neu schreiben.", "اگر اشتباه بود، یک بار دیگر بنویس."),
- ("Jeden Tag: 3 schriftliche Aufgaben + 5 Multiple Choice + 5 Flashcards.", "هر روز: 3 سؤال کتبی + 5 چندگزینه‌ای + 5 فلش‌کارت."),
+ ("Jeden Tag: 1 Schritt Antwortmethode + 3 schriftliche Aufgaben + 1 Lektion Straftat + 5 Multiple Choice + 5 Flashcards.", "هر روز: 1 قدم روش جواب + 3 سؤال کتبی + 1 درس جرم + 5 چندگزینه‌ای + 5 فلش‌کارت."),
+ ("Tatbestand, Rechtswidrigkeit und Schuld prüfe ich der Reihe nach.", "عناصر جرم، غیرقانونی‌بودن و مسئولیت کیفری را به ترتیب بررسی می‌کنم."),
+ ("Ein Verdacht ist noch keine Verurteilung.", "شک و ظن هنوز محکومیت نیست."),
+ ("Ich teile die Punkte durch die geforderte Anzahl.", "امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم."),
+ ("Jeder Satz enthält eine Maßnahme oder einen Grund.", "هر جمله یک اقدام یا یک دلیل دارد."),
  ("Ich halte Abstand und beachte den Eigenschutz.", "فاصله می‌گیرم و حفاظت از خود را رعایت می‌کنم."),
  ("Ich spreche ruhig und erkläre die Gefahr.", "آرام صحبت می‌کنم و خطر را توضیح می‌دهم."),
  ("Ich hole bei Bedarf Kollegen oder die Polizei.", "اگر لازم باشد، همکاران یا پلیس را صدا می‌زنم."),
@@ -139,6 +145,61 @@ def task_block(t, title, title_fa):
                 pair_table([(x, FA["termFa"][x]) for x in t["terms"]])]
     out.append(HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4))
     return out
+
+story += [PageBreak(), pair_table([("Antwortmethode für die schriftliche Prüfung", "روش جواب‌دادن در امتحان کتبی")]),
+          Pfa(METHOD["introFa"]), Pfa(METHOD["sampleFa"]),
+          pair_table([("Punkte", "امتیاز"), ("Operator", "کلمه دستوری"), ("Anzahl der Punkte", "تعداد نکته‌ها"),
+                      ("Plan", "برنامه"), ("Kurze Sätze", "جمله‌های کوتاه"), ("Kontrolle", "بررسی نهایی")])]
+for i, step in enumerate(METHOD["steps"], 1):
+    story += [pair_table([(f"Schritt {i}: {step['titleDe']}", f"قدم {i}: {step['titleFa']}")]),
+              Pfa("هدف: " + step["goalFa"], "fa-b"),
+              pair_table([tuple(row) for row in step["pairs"]]), Spacer(1, 4*mm)]
+
+story += [PageBreak(), pair_table([("Operatoren in den Musterfragen", "کلمه‌های دستوری در نمونه‌سؤال‌ها")])]
+for op in METHOD["operators"]:
+    story += [pair_table([(op["wordDe"], op["wordFa"])]),
+              Pfa("ممتحن چه می‌خواهد؟ " + op["wantFa"], "fa-b"),
+              pair_table([tuple(row) for row in op["pairs"]]), Spacer(1, 4*mm)]
+
+story += [PageBreak(), pair_table([("Punkte, Stichpunkte und Zeit", "امتیاز، تعداد نکته و زمان")]),
+          Pfa("این زمان‌ها برنامه تمرینی بر اساس نمونه‌ها هستند، نه قانون رسمی تصحیح. اگر تعداد مشخص در سؤال آمده، اول همان تعداد را بنویس.")]
+for guide in METHOD["pointsGuide"]:
+    story += [pair_table([(f"{guide['points']} Punkte", f"{guide['points']} امتیاز — {guide['notesFa']}"),
+                          ("Verhalten: Zeit planen", "رفتار: " + guide["verhaltenFa"]),
+                          ("Recht: Zeit planen", "حقوق: " + guide["rechtFa"]),
+                          ("Tipp", "نکته: " + guide["tipFa"])]), Spacer(1, 3*mm)]
+
+story += [pair_table([("Antwortstrukturen", "ساختارهای آماده جواب")])]
+for structure in METHOD["structures"]:
+    story += [pair_table([(structure["titleDe"], structure["titleFa"])]),
+              Pfa("هدف: " + structure["goalFa"], "fa-b"),
+              pair_table([tuple(row) for row in structure["pairs"]]), Spacer(1, 4*mm)]
+
+sample_tasks = {t["id"]: (c, t) for c in CASES for t in c["tasks"]}
+story += [PageBreak(), pair_table([("Gelöste Beispiele aus den Musterfragen", "مثال‌های حل‌شده از نمونه‌سؤال‌ها")]),
+          Pfa("هر مثال را این‌طور بخوان: واقعیت‌ها، کلمه دستوری، تقسیم امتیاز، برنامه نکته‌ها، جواب ساده و حرفه‌ای و بررسی نهایی.")]
+for i, example in enumerate(METHOD["examples"], 1):
+    case_data, task = sample_tasks[example["taskId"]]
+    story += [pair_table([(f"Beispiel {i}: {case_data['title']} · Aufgabe {task['label']} · {task['points']} Punkte",
+                           f"مثال {i}: {case_data['titleFa']} · سؤال {task['label']} · {task['points']} امتیاز"),
+                          (case_data["exam"], FA["examFa"][case_data["id"]])]),
+              Pfa("چرا این مثال مهم است؟ " + example["whyFa"], "fa-b"),
+              Pfa("واقعیت‌هایی که زیرخط می‌کشم:", "fa-b"),
+              pair_table([tuple(row) for row in example["facts"]]),
+              Pfa("کلمه دستوری: " + example["operatorFa"]),
+              Pfa("تقسیم امتیاز: " + example["pointMathFa"]),
+              Pfa("برنامه نکته‌ها پیش از نوشتن:", "fa-b")]
+    for j, plan in enumerate(example["planFa"], 1):
+        story.append(Pfa(f"{j}. {plan}"))
+    story += task_block(task, f"Aufgabe {task['label']} · {task['points']} Punkte",
+                        f"سؤال {task['label']} · {task['points']} امتیاز")
+    story.append(Pfa("بررسی نهایی:", "fa-b"))
+    for check in example["checkFa"]:
+        story.append(Pfa("✔ " + check))
+    story.append(Spacer(1, 5*mm))
+
+story += [pair_table([("Fehler, die Punkte kosten", "دام‌هایی که امتیاز کم می‌کنند")]),
+          pair_table([(trap["de"], trap["fa"]) for trap in METHOD["traps"]])]
 
 story += [PageBreak(), pair_table([("Modul 1: Schriftlich – Musterfragen", "ماژول 1: کتبی نمونه‌سؤال‌ها — 10 پرونده، 51 سؤال، 494 امتیاز تمرینی")])]
 for c in CASES:
@@ -172,6 +233,50 @@ for t in SIM["writing"]:
 story += [PageBreak(), pair_table([("Modul 5: Wörter lernen", "ماژول 5: کلمات — روزی فقط 5 کلمه با جمله آلمانی و فارسی در جدول فلش‌کارت"),
           ("Tipp: Wort laut lesen, Satz laut lesen, dann einen eigenen kurzen Satz schreiben.",
            "نکته: کلمه را بلند بخوان، جمله را بلند بخوان، بعد یک جمله کوتاه خودت بنویس.")])]
+
+story += [PageBreak(), pair_table([("Modul 6: Straftat, Tatbestand und Verurteilung", "ماژول 6: جرم، عناصر جرم و محکومیت")]),
+          Pfa(CRIME["introFa"]),
+          pair_table([("1. Tatbestand", "1. عناصر جرم"), ("2. Rechtswidrigkeit", "2. غیرقانونی‌بودن"),
+                      ("3. Schuld", "3. مسئولیت کیفری"), ("4. Urteil des Gerichts", "4. حکم دادگاه")])]
+for lesson in CRIME["lessons"]:
+    story += [pair_table([(lesson["titleDe"], lesson["titleFa"])]),
+              Pfa("هدف: " + lesson["goalFa"], "fa-b"),
+              pair_table([tuple(row) for row in lesson["pairs"]]),
+              Pfa("کلمه‌های کلیدی:", "fa-b"),
+              pair_table([tuple(row) for row in lesson["terms"]]),
+              Spacer(1, 4*mm)]
+
+story += [PageBreak(), pair_table([("Wichtige Straftaten und ihre Elemente", "جرم‌های مهم و عناصر آن‌ها")])]
+for offense in CRIME["offenses"]:
+    story += [pair_table([(offense["section"] + " " + offense["nameDe"], offense["nameFa"])]),
+              Pfa("کلید یادگیری: " + offense["goalFa"], "fa-b"),
+              pair_table([tuple(row) for row in offense["elements"]]),
+              Spacer(1, 4*mm)]
+
+story += [PageBreak(), pair_table([("Multiple Choice: Straftat und Verurteilung", "چندگزینه‌ای جرم و محکومیت با جواب و توضیح")])]
+for i, q in enumerate(CRIME["mcq"], 1):
+    rows = [(f"{i}. {q['topicDe']}", f"{i}. {q['topicFa']}"), (q["qd"], q["qf"])]
+    for j, o in enumerate(q["options"]):
+        mark = "✓ " if j == q["answer"] else ""
+        rows.append((f"{mark}{'ABCD'[j]}) {o['de']}", o["fa"]))
+    rows.append(("Erklärung: " + q["ed"], "توضیح: " + q["ef"]))
+    story += [pair_table(rows), Spacer(1, 4*mm)]
+
+story += [PageBreak(), pair_table([("Schreibfälle: Straftat prüfen", "پرونده‌های نوشتاری: بررسی جرم با جواب ساده و حرفه‌ای")])]
+for t in CRIME["cases"]:
+    story += [pair_table([(t["titleDe"] + f" · {t['points']} Punkte", t["titleFa"] + f" · {t['points']} امتیاز")]),
+              Pfa("قدم 1: اتفاق را به فارسی بفهم، بعد جمله آلمانی را با ترجمه کنارش بخوان.", "fa-b"),
+              pair_table([(t["sd"], t["sf"])]),
+              Pfa("قدم 2: دقیقاً چه کاری از تو خواسته‌اند؟", "fa-b"),
+              pair_table([(t["td"], t["tf"])]),
+              Pfa("قدم 3: اول خودت بنویس. بعد جواب ساده را جمله‌به‌جمله با ترجمه فارسی بخوان:", "fa-b"),
+              pair_table([tuple(row) for row in t["simplePairs"]]),
+              Pfa("جواب حرفه‌ای — بررسی حقوقی کامل‌تر:", "fa-b"),
+              pair_table([tuple(row) for row in t["proPairs"]]),
+              Pfa("خلاصه نکته‌های مهم: " + t["mf"]),
+              Pfa("دام امتحانی:", "fa-b"),
+              pair_table([tuple(row) for row in t["trapPairs"]]),
+              HRFlowable(width="100%", color=GOLD, thickness=0.6, spaceAfter=4, spaceBefore=4)]
 
 doc.build(story)
 print("PDF", OUT, os.path.getsize(OUT))
