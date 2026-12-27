@@ -1,0 +1,1411 @@
+{
+ "cases": [
+  {
+   "id": "s24konzert",
+   "exam": "Sommer 2024 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte",
+   "title": "Fall 1: Konzert und Bühne",
+   "titleFa": "پرونده ۱: کنسرت و صحنه",
+   "img": "assets/stadium-crowd.webp",
+   "tasks": [
+    {
+     "id": "s24k1a",
+     "label": "1a",
+     "points": 10,
+     "sd": "Bei einem Konzert versuchen zwei junge Besucherinnen, über eine Absperrung zur Bühne und zu ihrem Idol zu gelangen.",
+     "sf": "در کنسرت دو بازدیدکننده جوان می‌خواهند از مانع عبور کنند و به صحنه و خواننده محبوب برسند.",
+     "td": "Beschreiben Sie fünf geeignete Verhaltensmaßnahmen gegenüber den beiden Besucherinnen.",
+     "tf": "پنج رفتار مناسب در برابر این دو بازدیدکننده را توضیح بده.",
+     "c": [
+      "abstand|eigenschutz",
+      "ruhig|freundlich",
+      "erklaeren|gefahr",
+      "hilfe|kollegen",
+      "dokumentieren|einsatzleiter"
+     ],
+     "simple": "Ich halte Abstand, spreche ruhig und erkläre die Gefahr. Ich fordere sie freundlich zum Zurücktreten auf, hole bei Bedarf Kollegen und dokumentiere den Vorfall.",
+     "pro": "Ich beachte den Eigenschutz, positioniere mich seitlich an der Absperrung und spreche die Besucherinnen ruhig und bestimmt an. Ich erkläre, dass der Bühnenbereich aus Sicherheitsgründen gesperrt ist, biete einen sicheren Standort an und fordere sie zum Zurücktreten auf. Bei Widerstand alarmiere ich Kollegen und den Einsatzleiter, vermeide unnötige Gewalt und dokumentiere den Vorfall.",
+     "mf": "حفاظت خود و فاصله، صحبت آرام و توضیح خطر، درخواست عقب‌رفتن، پیشنهاد جای امن، کمک همکار و ثبت.",
+     "trap": "Nicht ziehen, schubsen oder beleidigen; Eigenschutz und Verhältnismäßigkeit beachten.",
+     "terms": [
+      "Absperrung",
+      "Eigenschutz",
+      "Deeskalation",
+      "Einsatzleiter"
+     ]
+    },
+    {
+     "id": "s24k1b",
+     "label": "1b",
+     "points": 8,
+     "sd": "Die beiden Frauen werden gestoppt, reagieren frustriert und beleidigen die Sicherheitskräfte.",
+     "sf": "دو زن متوقف می‌شوند، ناامید و عصبانی‌اند و به نیروها توهین می‌کنند.",
+     "td": "Erläutern Sie den Unterschied zwischen Frustration und Aggression.",
+     "tf": "تفاوت ناکامی و پرخاشگری را توضیح بده.",
+     "c": [
+      "frustration|ziel|blockiert",
+      "enttaeuschung|gefuehl",
+      "aggression|verhalten",
+      "schaden|verletzen",
+      "beleidigung|angriff"
+     ],
+     "simple": "Frustration ist das Gefühl, wenn ein Ziel blockiert wird. Aggression ist Verhalten, das andere schädigen oder verletzen soll, zum Beispiel Beleidigen oder Schlagen.",
+     "pro": "Frustration entsteht, wenn ein wichtiges Ziel nicht erreicht wird; sie ist zunächst ein inneres Gefühl von Enttäuschung und Ärger. Aggression ist dagegen nach außen gerichtetes Verhalten, mit dem eine Person andere körperlich, verbal oder sachlich schädigen will. Frustration kann Aggression auslösen, führt aber nicht immer dazu.",
+     "mf": "ناکامی احساس رسیدن‌نکردن به هدف است؛ پرخاشگری رفتار بیرونی برای آسیب جسمی، کلامی یا مالی. ناکامی همیشه به پرخاشگری نمی‌رسد.",
+     "trap": "Frustration ist ein Gefühl, Aggression ein Verhalten. Nicht gleichsetzen.",
+     "terms": [
+      "Frustration",
+      "Aggression",
+      "Zielblockade"
+     ]
+    },
+    {
+     "id": "s24k2a",
+     "label": "2a",
+     "points": 6,
+     "sd": "Auf der Bühne entstehen plötzlich Nebel und Rauch. Licht und Musik enden, ein lauter Knall ist zu hören.",
+     "sf": "روی صحنه ناگهان مه و دود ایجاد می‌شود، نور و موسیقی قطع و صدای بلند شنیده می‌شود.",
+     "td": "Erläutern Sie zwei mögliche Erscheinungsformen von Panik.",
+     "tf": "دو شکل ممکن وحشت جمعی را توضیح بده.",
+     "c": [
+      "paniksturm|flucht|rennen",
+      "draengen|schieben",
+      "panikstarre|erstarren",
+      "nicht bewegen|blockieren",
+      "angst|kontrollverlust"
+     ],
+     "simple": "Bei Paniksturm rennen und drängen Menschen unkontrolliert zum Ausgang. Bei Panikstarre erstarren Menschen vor Angst und bewegen sich nicht.",
+     "pro": "Eine Erscheinungsform ist der Paniksturm: Viele Menschen fliehen gleichzeitig, drängen und schieben, wodurch Stürze und Verletzungen entstehen können. Eine andere Form ist die Panikstarre: Betroffene erstarren vor Angst, reagieren kaum auf Ansprache und blockieren möglicherweise Wege. Beide Formen entstehen durch Kontrollverlust und unklare Gefahr.",
+     "mf": "وحشت فرار: دویدن و فشار به خروجی؛ وحشت انجماد: خشک‌شدن از ترس و حرکت‌نکردن.",
+     "trap": "Panik ist nicht nur Rennen; auch Erstarren ist gefährlich.",
+     "terms": [
+      "Paniksturm",
+      "Panikstarre",
+      "Kontrollverlust"
+     ]
+    },
+    {
+     "id": "s24k2b",
+     "label": "2b",
+     "points": 4,
+     "sd": "Die Situation kann durch weitere Bedingungen gefährlicher werden.",
+     "sf": "شرایط دیگر می‌تواند وضعیت را خطرناک‌تر کند.",
+     "td": "Nennen Sie vier weitere panikfördernde Bedingungen.",
+     "tf": "چهار عامل دیگر تشدیدکننده وحشت را نام ببر.",
+     "c": [
+      "enge|gedraenge",
+      "dunkelheit|keine information",
+      "geschlossene|enge ausgaenge",
+      "alkohol|drogen",
+      "geruecht|schreie"
+     ],
+     "simple": "Panik fördern Enge und Gedränge, Dunkelheit, fehlende Information, enge oder geschlossene Ausgänge, Alkohol und Gerüchte.",
+     "pro": "Panikfördernd sind hohe Personendichte und Enge, Dunkelheit oder schlechte Sicht, fehlende oder widersprüchliche Informationen, zu wenige, enge oder blockierte Fluchtwege sowie Alkohol, Drogen, Schreie und Gerüchte. Entscheidend ist, dass Menschen die Gefahr nicht einschätzen und keine sichere Handlung erkennen.",
+     "mf": "تراکم و تنگی، تاریکی، نبود اطلاعات، خروجی بسته یا باریک، الکل و شایعه.",
+     "trap": "Nur Bedingungen nennen, keine Maßnahmen vermischen.",
+     "terms": [
+      "Personendichte",
+      "Fluchtweg",
+      "Information"
+     ]
+    },
+    {
+     "id": "s24k2c",
+     "label": "2c",
+     "points": 12,
+     "sd": "Das Sicherheitsteam soll auf eine mögliche Paniksituation vorbereitet sein.",
+     "sf": "تیم امنیت باید برای وحشت احتمالی آماده باشد.",
+     "td": "Beschreiben Sie vier Maßnahmen zur Vorbereitung des eigenen Personals.",
+     "tf": "چهار اقدام برای آماده‌کردن نیروها را توضیح بده.",
+     "c": [
+      "unterweisung|schulung",
+      "notfallplan|evakuierung",
+      "funk|kommunikation",
+      "positionen|ausgaenge",
+      "uebung|erstehilfe"
+     ],
+     "simple": "Das Personal wird geschult, kennt den Notfallplan und seine Positionen an Ausgängen. Funkgeräte und klare Meldungen werden geprüft. Evakuierung und Erste Hilfe werden geübt.",
+     "pro": "Zur Vorbereitung gehören eine konkrete Unterweisung in Notfall- und Evakuierungsplan, feste Positionen an Ausgängen und Engstellen, geprüfte Funkkommunikation mit kurzen Meldungen und eine praktische Übung zu Durchsagen, Räumung und Erste Hilfe. Zusätzlich müssen Rettungswege, Sammelplätze, Zuständigkeiten und die Zusammenarbeit mit Veranstalter, Polizei und Rettungsdienst bekannt sein.",
+     "mf": "آموزش برنامه اضطراری، جای ثابت کنار خروجی، بی‌سیم سالم، تمرین تخلیه و کمک اولیه.",
+     "trap": "Vorbereitung ist vor dem Ereignis; nicht erst bei Panik beginnen.",
+     "terms": [
+      "Notfallplan",
+      "Evakuierung",
+      "Sammelplatz"
+     ]
+    },
+    {
+     "id": "s24k3",
+     "label": "3",
+     "points": 10,
+     "sd": "Ein schwerer Scheinwerfer fällt neben der Bühne herunter. Mehrere Besucher sind verletzt, das Konzert wird beendet und die Halle geräumt.",
+     "sf": "پروژکتور سنگین کنار صحنه می‌افتد، چند نفر زخمی‌اند، کنسرت تمام و سالن تخلیه می‌شود.",
+     "td": "Beschreiben Sie fünf Verhaltensweisen der Kollegen an den Notausgängen bei der Räumung.",
+     "tf": "پنج رفتار همکاران کنار خروجی‌های اضطراری هنگام تخلیه را توضیح بده.",
+     "c": [
+      "ruhe|durchsage",
+      "ausgang|offen|frei",
+      "leiten|richtung",
+      "nicht draengen|abstand",
+      "hilfe|verletzte|meldung"
+     ],
+     "simple": "Die Kollegen bleiben ruhig, öffnen die Notausgänge und halten sie frei. Sie leiten die Besucher mit klaren Worten, verhindern Drängen, helfen Verletzten und melden Probleme an die Einsatzleitung.",
+     "pro": "An den Notausgängen bleiben die Kollegen sichtbar und ruhig, öffnen alle Türen vollständig und halten Fluchtwege frei. Mit kurzen, klaren Anweisungen leiten sie den Besucherfluss, verhindern Gegenverkehr und gefährliches Drängen, achten auf Kinder, ältere und verletzte Personen und melden Stau, Verletzte oder blockierte Wege sofort an die Einsatzleitung. Niemand wird zurück in die Gefahrenzone gelassen.",
+     "mf": "آرام و قابل‌دیدن، درها کامل باز و مسیر آزاد، هدایت روشن، جلوگیری از فشار و برگشت، کمک به زخمی و گزارش.",
+     "trap": "Notausgänge nie verschließen oder als Sammelpunkt blockieren.",
+     "terms": [
+      "Notausgang",
+      "Räumung",
+      "Besucherfluss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s24shop",
+   "exam": "Sommer 2024 · Teil 1 · Bereich 1 Verhalten · 60 Min. · 100 Punkte",
+   "title": "Fall 2: Einkaufszentrum",
+   "titleFa": "پرونده ۲: مرکز خرید",
+   "img": "assets/customer-greeting.webp",
+   "tasks": [
+    {
+     "id": "s24s1",
+     "label": "1",
+     "points": 10,
+     "sd": "Ein englischsprachiger Kunde sucht dringend eine Apotheke. Die Sicherheitskraft erklärt den Weg in den ersten Stock und bietet Begleitung an.",
+     "sf": "مشتری انگلیسی‌زبان فوری داروخانه می‌خواهد؛ نیرو مسیر طبقه اول را توضیح و همراهی پیشنهاد می‌کند.",
+     "td": "Übersetzen Sie die englische Erklärung sinngemäß ins Deutsche: pharmacy, first floor, five minutes, pharmacist speaks English, follow us.",
+     "tf": "توضیح انگلیسی را به آلمانی ترجمه کن: داروخانه، طبقه اول، پنج دقیقه، داروساز انگلیسی بلد است، دنبال ما بیایید.",
+     "c": [
+      "guten morgen|helfen",
+      "apotheke|ersten stock|erste etage",
+      "fuenf minuten|begleiten|folgen",
+      "pharmazeut|apotheker|englisch",
+      "los|gehen"
+     ],
+     "simple": "Guten Morgen, kann ich Ihnen helfen? Die Apotheke ist im ersten Stock. Bitte folgen Sie uns, wir begleiten Sie. Es dauert etwa fünf Minuten. Der Apotheker spricht auch Englisch.",
+     "pro": "Guten Morgen, mein Herr, kann ich Ihnen helfen? Die Apotheke, die Sie suchen, befindet sich im ersten Stock. Bitte folgen Sie uns, wir führen Sie dorthin. Der Weg dauert ungefähr fünf Minuten. Der Apotheker in der Apotheke spricht ebenfalls Englisch, sodass Sie dort keine weitere Hilfe benötigen. Gehen wir!",
+     "mf": "صبح بخیر، کمک کنم؟ داروخانه طبقه اول است، دنبال ما بیایید، حدود پنج دقیقه؛ داروساز انگلیسی هم بلد است.",
+     "trap": "Alle Informationen übersetzen, nicht nur einzelne Wörter.",
+     "terms": [
+      "Apotheke",
+      "erster Stock",
+      "begleiten"
+     ]
+    },
+    {
+     "id": "s24s2",
+     "label": "2",
+     "points": 5,
+     "sd": "Zwei ältere englischsprachige Kunden essen mitgebrachte Speisen auf einer Bank. Die Hausordnung verbietet das.",
+     "sf": "دو مشتری مسن انگلیسی‌زبان روی نیمکت غذای آورده می‌خورند؛ مقررات محل ممنوع کرده است.",
+     "td": "Formulieren Sie eine höfliche englische Aufforderung, das Essen zu beenden, die Regeln zu beachten, und wünschen Sie einen schönen Aufenthalt.",
+     "tf": "درخواست مؤدبانه انگلیسی بنویس: خوردن را تمام کنند، مقررات را رعایت کنند و اقامت خوبی داشته باشند.",
+     "c": [
+      "excuse me|please",
+      "stop eating|not allowed|house rules",
+      "brought food|food and drinks",
+      "thank you|understanding",
+      "enjoy|nice stay|pleasant"
+     ],
+     "simple": "Excuse me, please stop eating the food you brought with you. This is not allowed under our house rules. Thank you for your understanding. We wish you a pleasant stay.",
+     "pro": "Excuse me, ladies and gentlemen. As a member of the security service, I must kindly ask you to stop eating the food and drinks you brought with you, because this is not permitted under the house rules of this shopping centre. Thank you very much for your understanding and for following the rules. We wish you a pleasant stay.",
+     "mf": "ببخشید، لطفاً خوردن غذای همراه را تمام کنید؛ طبق مقررات ممنوع است. ممنون از درک شما، اقامت خوبی داشته باشید.",
+     "trap": "Höflich bleiben; ältere Kunden nicht laut oder drohend ansprechen.",
+     "terms": [
+      "house rules",
+      "not allowed",
+      "pleasant stay"
+     ]
+    },
+    {
+     "id": "s24s3",
+     "label": "3",
+     "points": 10,
+     "sd": "Vor einem Sportgeschäft streitet eine Gruppe Skateboarder aggressiv mit einem Shop-Guard, der den Zutritt verweigert.",
+     "sf": "جلوی فروشگاه ورزشی گروه اسکیت‌باز با نگهبان فروشگاه که ورود را ممنوع کرده پرخاشگرانه بحث می‌کنند.",
+     "td": "Beschreiben Sie fünf Punkte, wie Sie eine Eskalation verhindern.",
+     "tf": "پنج نکته برای جلوگیری از تشدید درگیری توضیح بده.",
+     "c": [
+      "abstand|eigenschutz",
+      "ruhig|zuhoeren",
+      "trennen|parteien",
+      "hausrecht|erklaeren|alternative",
+      "hilfe|polizei|dokumentieren"
+     ],
+     "simple": "Ich halte Abstand, bleibe ruhig und höre beide Seiten an. Ich trenne die Parteien räumlich, erkläre die Zutrittsregel, biete eine Alternative an und rufe bei Gefahr Kollegen oder Polizei.",
+     "pro": "Ich beachte den Eigenschutz, halte Abstand und spreche ruhig und bestimmt. Ich höre beide Seiten an, trenne die Gruppe räumlich vom Shop-Guard und erkläre sachlich die Haus- und Zutrittsregeln. Ich biete einen zulässigen Aufenthaltsbereich als Alternative an, vermeide Berührungen und Drohungen und alarmiere bei konkreter Gefahr Kollegen oder Polizei. Anschließend dokumentiere ich den Vorfall.",
+     "mf": "فاصله و آرامش، شنیدن هر دو طرف، جداکردن، توضیح قانون و جای جایگزین، کمک و ثبت.",
+     "trap": "Nicht Partei ergreifen und keine Gewalt wegen Beleidigung.",
+     "terms": [
+      "Eskalation",
+      "Hausrecht",
+      "Alternative"
+     ]
+    },
+    {
+     "id": "s24s4",
+     "label": "4",
+     "points": 15,
+     "sd": "Nach dem Eingreifen ziehen sich die Skater zurück, beleidigen aus etwa 30 Metern und einer wirft eine leere Kunststoffflasche.",
+     "sf": "اسکیت‌بازها عقب می‌روند، از حدود ۳۰ متر توهین می‌کنند و یکی بطری خالی پلاستیکی پرت می‌کند.",
+     "td": "Erläutern Sie fünf mögliche Motive für dieses Verhalten.",
+     "tf": "پنج انگیزه ممکن این رفتار را توضیح بده.",
+     "c": [
+      "frustration|ablehnung",
+      "gesicht|status|gruppe",
+      "imponieren|anerkennung",
+      "rache|macht",
+      "alkohol|gruppendynamik|grenztest"
+     ],
+     "simple": "Motive können Frustration über die Abweisung, Gesichtsverlust vor der Gruppe, Imponieren, Rache und Machtgefühl sein. Auch Gruppendynamik, Grenztest oder Alkohol können wirken.",
+     "pro": "Mögliche Motive sind Frustration über die Zutrittsverweigerung, Angst vor Gesichtsverlust und der Wunsch, vor der Gruppe stark zu wirken. Beleidigung und Flaschenwurf können Rache, ein Machtgefühl und das Testen von Grenzen ausdrücken. Gruppendynamik verstärkt das Verhalten, weil Anerkennung der Freunde wichtiger wird als Regeln; Alkohol oder Drogen können die Hemmschwelle zusätzlich senken.",
+     "mf": "ناکامی از ردشدن، حفظ آبرو و نمایش قدرت جلوی گروه، انتقام، تست مرز، فشار گروه یا الکل.",
+     "trap": "Motive sind Erklärungen, keine Entschuldigung; fünf getrennt erläutern.",
+     "terms": [
+      "Motiv",
+      "Gruppendynamik",
+      "Gesichtsverlust"
+     ]
+    },
+    {
+     "id": "s24s5",
+     "label": "5",
+     "points": 10,
+     "sd": "Nahe einer WC-Anlage fallen mehrere Jugendliche auf, die vermutlich der Drogenszene zuzuordnen sind.",
+     "sf": "نزدیک سرویس بهداشتی چند نوجوان دیده می‌شوند که احتمالاً با مواد مخدر ارتباط دارند.",
+     "td": "Beschreiben Sie fünf Reaktions- oder Verhaltensweisen im Umgang mit Personen unter Drogeneinfluss.",
+     "tf": "پنج واکنش در برخورد با افراد تحت تأثیر مواد را توضیح بده.",
+     "c": [
+      "abstand|eigenschutz",
+      "ruhig|nicht provozieren",
+      "beobachten|gefahr",
+      "hilfe|polizei|rettungsdienst",
+      "dokumentieren|hausrecht"
+     ],
+     "simple": "Ich halte Abstand, bleibe ruhig und provoziere nicht. Ich beobachte Gefahren, spreche kurz und klar, rufe bei Gefahr Polizei oder Rettungsdienst und dokumentiere Fakten.",
+     "pro": "Ich beachte den Eigenschutz, halte Abstand und vermeide plötzliche Bewegungen, Berührungen und Provokationen. Ich spreche ruhig, kurz und verständlich, beobachte Bewusstsein, Atmung und Aggression und sichere andere Besucher. Bei Straftaten oder Gefahr alarmiere ich die Polizei, bei medizinischen Problemen den Rettungsdienst. Hausrecht setze ich verhältnismäßig durch und dokumentiere nur beobachtete Tatsachen.",
+     "mf": "فاصله، آرام و بدون تحریک، مشاهده خطر و وضعیت پزشکی، پلیس یا اورژانس، ثبت واقعیت.",
+     "trap": "Keine Diagnose stellen und keine Durchsuchung; Verdacht ist kein Beweis.",
+     "terms": [
+      "Drogeneinfluss",
+      "Eigenschutz",
+      "Rettungsdienst"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hospital",
+   "exam": "Seite­nsatz Krankenhaus · Fall 2 · 50 Punkte · Deckblatt/Fall 1 fehlen in den gesendeten Seiten",
+   "title": "Krankenhaus: Recht und Sicherheit",
+   "titleFa": "بیمارستان: قانون و امنیت",
+   "img": "assets/reception-forced.webp",
+   "tasks": [
+    {
+     "id": "h1",
+     "label": "1",
+     "points": 10,
+     "sd": "Ein Patient wartet lange, wird laut und tritt aus Wut gegen einen Stuhl. Die Sitzfläche splittert und ist unbrauchbar.",
+     "sf": "بیمار بعد از انتظار طولانی عصبانی می‌شود و به صندلی لگد می‌زند؛ نشیمن می‌شکند.",
+     "td": "Erläutern Sie die strafbare Handlung des Patienten.",
+     "tf": "عمل مجرمانه بیمار را توضیح بده.",
+     "c": [
+      "sachbeschaedigung|303",
+      "fremde sache|stuhl",
+      "beschaedigt|zerstoert|unbrauchbar",
+      "vorsatz|wut",
+      "rechtswidrig|schuld"
+     ],
+     "simple": "Der Patient begeht Sachbeschädigung nach §303 StGB. Er beschädigt vorsätzlich und rechtswidrig einen fremden Stuhl, sodass dieser nicht mehr benutzt werden kann.",
+     "pro": "Sachbeschädigung nach §303 Abs. 1 StGB liegt vor, wenn jemand rechtswidrig eine fremde Sache beschädigt oder zerstört. Der Stuhl gehört dem Krankenhaus, die Sitzfläche ist durch den Tritt gesplittert und unbrauchbar. Der Patient handelte aus Wut und damit vorsätzlich; ein Rechtfertigungsgrund ist nicht erkennbar. Frustration über Wartezeit entschuldigt die Tat nicht.",
+     "mf": "تخریب مال دیگری §303: صندلی بیمارستان عمداً و بدون حق خراب و غیرقابل استفاده شد.",
+     "trap": "Wartezeit ist kein Rechtfertigungsgrund; Vorsatz von Fahrlässigkeit trennen.",
+     "terms": [
+      "§303 StGB",
+      "fremde Sache",
+      "Vorsatz"
+     ]
+    },
+    {
+     "id": "h2",
+     "label": "2",
+     "points": 10,
+     "sd": "Ein unbekannter Mann bedroht eine Krankenschwester mit einem Messer und nimmt zahlreiche betäubende Medikamente aus ihrem Rolltisch.",
+     "sf": "مرد ناشناس پرستار را با چاقو تهدید و داروهای مخدر زیادی از چرخی او برمی‌دارد.",
+     "td": "Erläutern Sie die strafrechtliche Bestimmung.",
+     "tf": "حکم کیفری را توضیح بده.",
+     "c": [
+      "raub|249",
+      "drohung|messer|gewalt",
+      "wegnahme|medikamente",
+      "zueignung|fremde sache",
+      "schwerer raub|250|waffe"
+     ],
+     "simple": "Es liegt Raub nach §249 StGB vor, wegen des Messers schwerer Raub nach §250 StGB. Mit Drohung gegen die Krankenschwester nimmt er fremde Medikamente weg, um sie zu behalten.",
+     "pro": "Raub nach §249 StGB ist Diebstahl mit Gewalt oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben. Der Mann bedroht die Krankenschwester mit vorgehaltenem Messer und nimmt fremde Medikamente in Zueignungsabsicht weg. Weil er eine Waffe verwendet beziehungsweise bei sich führt, kommt schwerer Raub nach §250 StGB in Betracht; zusätzlich sind Betäubungsmittelrecht und Hausfriedensbruch zu prüfen.",
+     "mf": "سرقت با تهدید چاقو §249 و به‌علت سلاح سرقت مشدد §250؛ دارو مال دیگری و قصد تصاحب.",
+     "trap": "Nicht nur Diebstahl: Drohung mit Messer macht Raub.",
+     "terms": [
+      "§249 StGB",
+      "§250 StGB",
+      "Drohung"
+     ]
+    },
+    {
+     "id": "h3",
+     "label": "3",
+     "points": 10,
+     "sd": "Zwei Angehörige stoßen einen Arzt an die Wand. Er erleidet eine schmerzhafte Kopfprellung.",
+     "sf": "دو همراه پزشک را به دیوار هل می‌دهند و سر او کوفته و دردناک می‌شود.",
+     "td": "Erläutern Sie die strafrechtliche Bewertung.",
+     "tf": "ارزیابی کیفری را توضیح بده.",
+     "c": [
+      "koerperverletzung|223",
+      "misshandlung|gesundheitsschaedigung",
+      "prellung|schmerz",
+      "vorsatz|gemeinsam|25",
+      "keine rechtfertigung"
+     ],
+     "simple": "Es liegt vorsätzliche Körperverletzung nach §223 StGB vor. Das Stoßen an die Wand ist eine körperliche Misshandlung und verursacht eine schmerzhafte Prellung.",
+     "pro": "Körperverletzung nach §223 StGB setzt eine körperliche Misshandlung oder Gesundheitsschädigung voraus. Die Angehörigen stoßen den Arzt vorsätzlich an die Wand und verursachen eine schmerzhafte Kopfprellung. Handeln sie gemeinsam, kommt Mittäterschaft nach §25 Abs. 2 StGB in Betracht. Ärger über die Untersuchung ist kein Rechtfertigungsgrund; Notwehr scheidet ohne gegenwärtigen rechtswidrigen Angriff des Arztes aus.",
+     "mf": "ضرب‌وجرح عمدی §223؛ هل‌دادن و کوفتگی سر، مشارکت هر دو و بدون دلیل موجه.",
+     "trap": "Kultureller Ärger rechtfertigt keine Gewalt.",
+     "terms": [
+      "§223 StGB",
+      "Mittäterschaft",
+      "Prellung"
+     ]
+    },
+    {
+     "id": "h4",
+     "label": "4",
+     "points": 10,
+     "sd": "Sicherheitskräfte beruhigen zwei Täter, stellen sich ihnen in den Weg, weil sie sich nicht ausweisen und fliehen wollen. Polizei wird sofort gerufen.",
+     "sf": "نیروها دو مرتکب را آرام و راه خروج را سد می‌کنند چون کارت ندارند و می‌خواهند فرار کنند؛ پلیس فوری خبر می‌شود.",
+     "td": "Erläutern Sie, inwieweit die Handlung rechtlich zulässig war.",
+     "tf": "توضیح بده اقدام تا چه حد قانونی بود.",
+     "c": [
+      "127|festnahme",
+      "frische tat",
+      "identitaet unbekannt|flucht",
+      "verhaeltnismaessig|weg versperren",
+      "polizei unverzueglich"
+     ],
+     "simple": "Das Festhalten ist nach §127 Abs. 1 StPO zulässig, wenn die Täter auf frischer Tat betroffen sind, ihre Identität unbekannt ist oder Fluchtverdacht besteht. Die Maßnahme muss verhältnismäßig sein und die Polizei unverzüglich übernehmen.",
+     "pro": "Nach §127 Abs. 1 StPO darf jedermann eine Person vorläufig festhalten, die auf frischer Tat betroffen oder verfolgt wird, wenn ihre Identität nicht sofort festgestellt werden kann oder Fluchtverdacht besteht. Hier wollen die unbekannten Täter die Station verlassen; das bloße Versperren des Weges mit Kollegen ist bei Verhältnismäßigkeit zulässig. Durchsuchung, Strafe und längeres Einsperren sind nicht erlaubt; die Polizei ist unverzüglich zu verständigen.",
+     "mf": "بازداشت موقت §127 با جرم تازه، هویت نامعلوم یا خطر فرار، متناسب و تحویل فوری پلیس.",
+     "trap": "§127 ist StPO, nicht StGB; kein allgemeines Festhalterecht bei Verdacht.",
+     "terms": [
+      "§127 StPO",
+      "frische Tat",
+      "Fluchtverdacht"
+     ]
+    },
+    {
+     "id": "h5",
+     "label": "5",
+     "points": 10,
+     "sd": "Ein Mann schlägt die Scheibe eines Brandmelders ein und löst aus Frust Alarm aus, obwohl es nicht brennt.",
+     "sf": "مردی شیشه اعلام حریق را می‌شکند و از عصبانیت بدون آتش آژیر را فعال می‌کند.",
+     "td": "Erläutern Sie die strafbare Handlung.",
+     "tf": "عمل مجرمانه را توضیح بده.",
+     "c": [
+      "145|notruf|alarm",
+      "missbrauch|beeintraechtigung",
+      "sachbeschaedigung|303|scheibe",
+      "vorsatz|frust",
+      "kein brand|fehlalarm"
+     ],
+     "simple": "Es liegt Missbrauch von Notrufen und Beeinträchtigung von Unfallverhütungsmitteln nach §145 StGB sowie Sachbeschädigung nach §303 StGB an der Scheibe vor.",
+     "pro": "Wer absichtlich oder wissentlich einen Notruf oder ein Warnzeichen missbraucht oder Unfallverhütungs- und Rettungsmittel beeinträchtigt, kann sich nach §145 StGB strafbar machen. Der Mann löst ohne Feuer aus Frust den Brandalarm aus und beschädigt zusätzlich die Glasscheibe, also Sachbeschädigung nach §303 StGB. Er handelt vorsätzlich; Frust ist kein Rechtfertigungsgrund.",
+     "mf": "سوءاستفاده از اعلام اضطراری §145 و تخریب شیشه §303؛ عمدی و بدون آتش.",
+     "trap": "Nicht Brandstiftung ohne Feuer; §145 und §303 prüfen.",
+     "terms": [
+      "§145 StGB",
+      "§303 StGB",
+      "Fehlalarm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrechtpark",
+   "exam": "Winter 2025/26 · Teil 1 · Bereich 2 Rechtsgrundlagen · 90 Min. · 100 Punkte · Fall 2 fehlt",
+   "title": "Fall 1: Freizeitpark",
+   "titleFa": "پرونده ۱: شهربازی",
+   "img": "assets/lost-child.webp",
+   "tasks": [
+    {
+     "id": "wp1",
+     "label": "1",
+     "points": 6,
+     "sd": "Ein etwa zehnjähriges Kind nimmt einen Schlüsselanhänger aus einem Souvenirladen und geht ohne Bezahlung hinaus.",
+     "sf": "کودک حدود ده‌ساله جاکلیدی از فروشگاه سوغات برمی‌دارد و بدون پرداخت بیرون می‌رود.",
+     "td": "Beurteilen Sie das Handeln strafrechtlich.",
+     "tf": "رفتار را از نظر کیفری ارزیابی کن.",
+     "c": [
+      "diebstahl|242|wegnahme",
+      "fremde sache|ohne bezahlung",
+      "19|schuldunfaehig|unter 14",
+      "keine strafe|nicht strafmuendig",
+      "eltern|zivil|herausgabe"
+     ],
+     "simple": "Äußerlich liegt eine Wegnahme wie bei Diebstahl §242 StGB vor. Das Kind ist aber unter 14 Jahre alt und nach §19 StGB schuldunfähig, also nicht strafbar.",
+     "pro": "Das Kind nimmt eine fremde bewegliche Sache ohne Bezahlung weg; der Tatbestand des Diebstahls nach §242 StGB wäre äußerlich erfüllt. Kinder unter 14 Jahren sind jedoch nach §19 StGB schuldunfähig und können nicht bestraft werden. Die Ware ist zurückzugeben, Eltern oder Sorgeberechtigte und gegebenenfalls Polizei oder Jugendamt sind einzubeziehen; zivilrechtliche Ansprüche bleiben möglich.",
+     "mf": "ظاهر سرقت §242 است ولی کودک زیر ۱۴ سال طبق §19 مسئول کیفری نیست؛ کالا برگردد و والدین خبر شوند.",
+     "trap": "Schuldunfähig heißt nicht, dass die Ware behalten werden darf.",
+     "terms": [
+      "§242 StGB",
+      "§19 StGB",
+      "schuldunfähig"
+     ]
+    },
+    {
+     "id": "wp2",
+     "label": "2",
+     "points": 12,
+     "sd": "Die Sicherheitskraft spricht das Kind vor dem Laden an. Es will mit dem Schlüsselanhänger weglaufen.",
+     "sf": "نیرو جلوی فروشگاه با کودک صحبت می‌کند؛ کودک می‌خواهد با جاکلیدی فرار کند.",
+     "td": "Erläutern Sie Rechte nach BGB zum Schutz des Ladenbesitzers.",
+     "tf": "حقوق طبق قانون مدنی برای حفاظت از صاحب فروشگاه را توضیح بده.",
+     "c": [
+      "besitzdiener|855",
+      "besitzwehr|859|verbotene eigenmacht|858",
+      "herausgabe|985|eigentuemer",
+      "selbsthilfe|229|anspruch",
+      "verhaeltnismaessig|kind|eltern|polizei"
+     ],
+     "simple": "Die Sicherheitskraft handelt als Besitzdiener nach §855 BGB. Sie darf Besitzwehr nach §859 BGB ausüben und die Sache verhältnismäßig zurückfordern. Gewalt gegen das Kind ist nur im engsten Rahmen zulässig; Eltern und Polizei sind zu informieren.",
+     "pro": "Der Ladenbesitzer ist Eigentümer und Besitzer; die Sicherheitskraft ist Besitzdiener nach §855 BGB und darf dessen Besitzrechte ausüben. Die Wegnahme ist verbotene Eigenmacht nach §858 BGB. Nach §859 BGB ist Besitzwehr und bei frischer Tat die Wiedererlangung der Sache möglich; der Eigentümer hat außerdem einen Herausgabeanspruch nach §985 BGB. Selbsthilfe nach §229 BGB kommt nur zur Sicherung eines Anspruchs in Betracht. Gegenüber einem Kind gilt besondere Verhältnismäßigkeit: ansprechen, Weg versperren, Ware zurückfordern, Eltern oder Polizei rufen, keine Durchsuchung und keine gefährliche Verfolgung.",
+     "mf": "نگهبان نماینده صاحب مال §855؛ دفاع از تصرف §859 و مطالبه بازگشت §985، فقط متناسب و با خبر والدین/پلیس.",
+     "trap": "BGB-Rechte nicht mit §127 StPO verwechseln; Kind besonders schützen.",
+     "terms": [
+      "§855 BGB",
+      "§859 BGB",
+      "§985 BGB"
+     ]
+    },
+    {
+     "id": "wp3",
+     "label": "3",
+     "points": 8,
+     "sd": "In einem vollen Souvenirgeschäft stößt ein junger Mann versehentlich eine Vase um. Sie zerbricht.",
+     "sf": "در فروشگاه شلوغ مرد جوان اتفاقی گلدان را می‌اندازد و می‌شکند.",
+     "td": "Erläutern Sie den Rechtsanspruch des Eigentümers.",
+     "tf": "حق قانونی مالک گلدان را توضیح بده.",
+     "c": [
+      "schadensersatz|823",
+      "eigentum|vase|schaden",
+      "fahrlaessigkeit|versehentlich",
+      "keine sachbeschaedigung|303|kein vorsatz",
+      "wert|reparatur|ersatz"
+     ],
+     "simple": "Der Eigentümer hat Schadensersatz nach §823 Abs. 1 BGB, wenn der Mann fahrlässig gehandelt hat. Strafbare Sachbeschädigung liegt ohne Vorsatz nicht vor.",
+     "pro": "Nach §823 Abs. 1 BGB muss Schadensersatz leisten, wer vorsätzlich oder fahrlässig das Eigentum eines anderen widerrechtlich verletzt. Stößt der Mann die Vase aus Unachtsamkeit um, ist Fahrlässigkeit zu prüfen; ersetzt wird der Wert beziehungsweise Reparaturkosten. Eine strafbare Sachbeschädigung nach §303 StGB scheidet aus, weil sie Vorsatz verlangt. Bei reinem Zufall ohne Fahrlässigkeit besteht kein Anspruch.",
+     "mf": "جبران خسارت §823 اگر بی‌احتیاطی بوده؛ تخریب کیفری §303 بدون عمد نیست.",
+     "trap": "Versehentlich ist nicht automatisch fahrlässig; Umstände prüfen.",
+     "terms": [
+      "§823 BGB",
+      "Fahrlässigkeit",
+      "Schadensersatz"
+     ]
+    },
+    {
+     "id": "wp4",
+     "label": "4",
+     "points": 8,
+     "sd": "Eine junge Frau schleicht an der abgelenkten Kassiererin einer Geisterbahn vorbei und fährt ohne Bezahlung mit.",
+     "sf": "زن جوان از کنار صندوق‌دار حواس‌پرت قطار وحشت رد می‌شود و بدون پرداخت سوار می‌شود.",
+     "td": "Prüfen Sie die strafrechtliche Bewertung.",
+     "tf": "ارزیابی کیفری را بررسی کن.",
+     "c": [
+      "265a|erschleichen|leistung",
+      "entgelt|nicht bezahlt|ticket",
+      "vorsatz|unbemerkt",
+      "betrug|263|keine taeuschung",
+      "diebstahl|keine sache"
+     ],
+     "simple": "Es liegt Erschleichen von Leistungen nach §265a StGB vor. Sie nutzt die Fahrt vorsätzlich, ohne das Entgelt zu bezahlen.",
+     "pro": "Nach §265a StGB macht sich strafbar, wer die Leistung eines Automaten, eines öffentlichen Zwecken dienenden Telekommunikationsnetzes, die Beförderung durch ein Verkehrsmittel oder den Zutritt zu einer Veranstaltung in der Absicht erschleicht, das Entgelt nicht zu entrichten. Die Frau umgeht bewusst die Kasse und nutzt die Geisterbahn ohne Zahlung. Diebstahl scheidet aus, weil keine Sache weggenommen wird; Betrug scheidet ohne Täuschung einer Person aus.",
+     "mf": "استفاده بدون پرداخت از خدمت §265a؛ سرقت نیست چون مالی برداشته نشده و کلاهبرداری بدون فریب شخص نیست.",
+     "trap": "Nicht jede unbezahlte Leistung ist Diebstahl oder Betrug.",
+     "terms": [
+      "§265a StGB",
+      "Entgelt",
+      "Erschleichen"
+     ]
+    },
+    {
+     "id": "wp5",
+     "label": "5",
+     "points": 10,
+     "sd": "Ein Mann stürzt in eine nicht abgesicherte Baugrube und verletzt sich am Bein. Arbeiter Lukas hatte trotz Weisung nicht vorschriftsmäßig abgesichert.",
+     "sf": "مردی در گودال بدون حفاظ می‌افتد و پایش زخمی می‌شود؛ کارگر لوکاس برخلاف دستور ایمن‌سازی نکرده بود.",
+     "td": "Prüfen Sie Lukas strafrechtlich.",
+     "tf": "لوکاس را از نظر کیفری بررسی کن.",
+     "c": [
+      "fahrlaessige koerperverletzung|229",
+      "pflichtverletzung|absicherung|weisung",
+      "verletzung|bein|kausal",
+      "fahrlaessigkeit|vorhersehbar",
+      "kein vorsatz|223"
+     ],
+     "simple": "Lukas kann fahrlässige Körperverletzung nach §229 StGB begangen haben. Er verletzte seine Sicherungspflicht, dadurch stürzte der Mann und wurde verletzt.",
+     "pro": "Fahrlässige Körperverletzung nach §229 StGB liegt vor, wenn jemand durch Fahrlässigkeit die Körperverletzung eines anderen verursacht. Lukas musste die Baugrube nach Weisung und Sicherheitsvorschriften absichern, tat dies aber nicht. Der Sturz und die Beinverletzung waren vorhersehbar und kausal auf die Pflichtverletzung zurückzuführen. Vorsätzliche Körperverletzung nach §223 StGB liegt ohne Verletzungsvorsatz nicht vor.",
+     "mf": "ضرب‌وجرح ناشی از بی‌احتیاطی §229: وظیفه حفاظ، تخلف، سقوط و آسیب قابل پیش‌بینی.",
+     "trap": "Fahrlässigkeit braucht Pflicht, Vorhersehbarkeit und Kausalität.",
+     "terms": [
+      "§229 StGB",
+      "Sicherungspflicht",
+      "Kausalität"
+     ]
+    },
+    {
+     "id": "wp6",
+     "label": "6",
+     "points": 6,
+     "sd": "Ein Jugendlicher beschimpft einen anderen laut mit stark abwertenden Worten.",
+     "sf": "نوجوانی دیگری را با کلمات بسیار تحقیرآمیز بلند فحش می‌دهد.",
+     "td": "Prüfen Sie die Äußerungen strafrechtlich.",
+     "tf": "گفته‌ها را از نظر کیفری بررسی کن.",
+     "c": [
+      "beleidigung|185",
+      "ehre|missachtung|abwertung",
+      "vorsatz|laut|oeffentlich",
+      "strafantrag|194",
+      "jugendlicher|jgg|alter"
+     ],
+     "simple": "Es liegt Beleidigung nach §185 StGB vor, weil die Worte die Ehre des anderen missachten. Beleidigung ist grundsätzlich ein Antragsdelikt.",
+     "pro": "Beleidigung nach §185 StGB ist die Kundgabe von Missachtung oder Nichtachtung gegenüber einer anderen Person. Die lauten, stark abwertenden Beschimpfungen greifen die Ehre des Jugendlichen an und erfolgen vorsätzlich. Die Tat wird nach §194 StGB grundsätzlich nur auf Strafantrag verfolgt; bei einem Jugendlichen ist außerdem das Jugendstrafrecht zu beachten.",
+     "mf": "توهین §185 و حمله به حیثیت؛ اصولاً با شکایت شاکی و برای نوجوان قانون جوانان.",
+     "trap": "Nicht jede Kritik ist Beleidigung; ehrverletzende Wertung entscheidend.",
+     "terms": [
+      "§185 StGB",
+      "Ehre",
+      "Strafantrag"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wverhaltenkonzert",
+   "exam": "Winter 2025/26 · Verhalten · Fall 1 · 50 Punkte",
+   "title": "Fall 1: Konzert, Eingang und Panik",
+   "titleFa": "پرونده ۱: کنسرت، ورود و وحشت",
+   "img": "assets/stadium-crowd.webp",
+   "tasks": [
+    {
+     "id": "wk1",
+     "label": "1",
+     "points": 12,
+     "sd": "Am Konzerteingang gelten Sicherheitsregeln für Besucher, Taschen, verbotene Gegenstände und Zutritt.",
+     "sf": "در ورودی کنسرت مقررات امنیت، کیف، اشیای ممنوع و ورود وجود دارد.",
+     "td": "Erläutern Sie die Eintrittsregeln und ihre Durchsetzung.",
+     "tf": "مقررات ورود و اجرای آن‌ها را توضیح بده.",
+     "c": [
+      "hausrecht|veranstalter",
+      "kontrolle|tasche|einwilligung",
+      "verbotene gegenstaende|waffen",
+      "zutritt verweigern|hausverbot",
+      "gleichbehandlung|dokumentieren"
+     ],
+     "simple": "Der Veranstalter hat das Hausrecht. Taschenkontrollen erfolgen mit Einwilligung, verbotene Gegenstände führen zur Zutrittsverweigerung. Alle Besucher werden gleich und höflich behandelt.",
+     "pro": "Der Veranstalter übt das Hausrecht aus und kann Zutrittsbedingungen festlegen. Sicherheitskräfte kontrollieren Tickets und mit Einwilligung Taschen auf Waffen, Glas, Pyrotechnik und andere verbotene Gegenstände. Wer die Kontrolle verweigert oder gefährliche Gegenstände mitführt, kann abgewiesen oder mit Hausverbot belegt werden; bei Straftaten ist die Polizei zu rufen. Kontrollen müssen verhältnismäßig, diskriminierungsfrei und dokumentiert erfolgen.",
+     "mf": "حق محل با برگزارکننده؛ کنترل کیف با رضایت، اشیای خطرناک ممنوع، رد ورود متناسب و بدون تبعیض.",
+     "trap": "Keine Durchsuchung gegen den Willen; dann Zutritt verweigern.",
+     "terms": [
+      "Hausrecht",
+      "Einwilligung",
+      "Zutrittskontrolle"
+     ]
+    },
+    {
+     "id": "wk2",
+     "label": "2",
+     "points": 12,
+     "sd": "Mehrere Besucher sind alkoholisiert, laut und möglicherweise aggressiv.",
+     "sf": "چند بازدیدکننده مست، پرسروصدا و احتمالاً پرخاشگرند.",
+     "td": "Beschreiben Sie den Umgang mit alkoholisierten Besuchern.",
+     "tf": "برخورد با بازدیدکنندگان مست را توضیح بده.",
+     "c": [
+      "abstand|eigenschutz",
+      "ruhig|kurz|klar",
+      "beobachten|gefahr|gesundheit",
+      "alternative|wasser|begleitung",
+      "hilfe|polizei|rettungsdienst|dokumentieren"
+     ],
+     "simple": "Ich halte Abstand, spreche ruhig und kurz und beobachte Aggression und Gesundheit. Ich biete Wasser oder Begleitung an und rufe bei Gefahr Polizei oder Rettungsdienst.",
+     "pro": "Ich beachte den Eigenschutz, halte Abstand und spreche alkoholisierte Besucher ruhig, kurz und verständlich an. Ich beobachte Aggression, Gleichgewicht, Bewusstsein und mögliche Verletzungen, trenne Streitparteien und biete Wasser, Sitzplatz oder Begleitung an. Bei konkreter Gefahr setze ich Hausrecht und Hausverbot verhältnismäßig durch, alarmiere Kollegen oder Polizei und bei medizinischen Problemen den Rettungsdienst. Der Vorfall wird dokumentiert.",
+     "mf": "فاصله، صحبت کوتاه آرام، مشاهده پرخاشگری و سلامت، آب/همراه، پلیس یا اورژانس و ثبت.",
+     "trap": "Alkohol ist keine Entschuldigung, aber erhöht Unfall- und Aggressionsgefahr.",
+     "terms": [
+      "Alkohol",
+      "Deeskalation",
+      "Rettungsdienst"
+     ]
+    },
+    {
+     "id": "wk3",
+     "label": "3",
+     "points": 8,
+     "sd": "Bei einer Störung reagieren Besucher unterschiedlich: Einige erstarren, andere drängen zum Ausgang.",
+     "sf": "هنگام اختلال بعضی خشک می‌شوند و بعضی به خروجی فشار می‌آورند.",
+     "td": "Erläutern Sie Panikstarre und Paniksturm.",
+     "tf": "وحشت انجماد و وحشت فرار را توضیح بده.",
+     "c": [
+      "panikstarre|erstarren",
+      "nicht reagieren|weg blockieren",
+      "paniksturm|rennen|draengen",
+      "sturz|verletzung",
+      "ansprache|leitung"
+     ],
+     "simple": "Bei Panikstarre erstarren Menschen und reagieren kaum. Bei Paniksturm rennen und drängen sie unkontrolliert, wodurch Stürze entstehen.",
+     "pro": "Panikstarre bedeutet, dass Betroffene vor Angst erstarren, Anweisungen kaum aufnehmen und Wege blockieren können; sie brauchen klare, ruhige Ansprache und Führung. Paniksturm bedeutet unkontrollierte Flucht mit Rennen, Drängen und Schieben; hier müssen Besucherströme gelenkt, Engstellen entlastet und Stürze verhindert werden. Beide Reaktionen sind Ausdruck von Angst und Kontrollverlust.",
+     "mf": "انجماد: خشک‌شدن و نیاز به هدایت؛ فرار: دویدن و فشار و خطر سقوط.",
+     "trap": "Beide Formen erkennen und unterschiedlich führen.",
+     "terms": [
+      "Panikstarre",
+      "Paniksturm"
+     ]
+    },
+    {
+     "id": "wk4",
+     "label": "4",
+     "points": 6,
+     "sd": "Besucher sind unruhig. Die Sicherheitskraft hat ein Megafon.",
+     "sf": "بازدیدکنندگان ناآرام‌اند و نیرو بلندگو دارد.",
+     "td": "Formulieren Sie eine beruhigende Megafon-Durchsage.",
+     "tf": "اعلام آرام‌کننده با بلندگو بنویس.",
+     "c": [
+      "ruhe|aufmerksamkeit",
+      "information|was passiert",
+      "anweisung|ausgang|richtung",
+      "nicht rennen|draengen",
+      "hilfe|verletzte|wiederholen"
+     ],
+     "simple": "Bitte bleiben Sie ruhig. Es besteht keine unmittelbare Gefahr. Gehen Sie langsam und ohne zu drängen zu den markierten Ausgängen. Helfen Sie Verletzten und folgen Sie den Anweisungen des Personals.",
+     "pro": "Meine Damen und Herren, bitte bleiben Sie ruhig und hören Sie mir zu. Die Lage wird geprüft, es besteht nach aktuellem Stand keine unmittelbare Gefahr. Gehen Sie bitte langsam, ohne zu rennen oder zu drängen, zu den grün markierten Ausgängen und folgen Sie den Anweisungen des Sicherheitspersonals. Achten Sie auf Kinder und verletzte Personen. Ich wiederhole die Durchsage.",
+     "mf": "آرام بمانید، خطر فوری نیست، آهسته و بدون فشار به خروجی‌های مشخص بروید و دستور نیروها را دنبال کنید.",
+     "trap": "Kurz, klar, ehrlich; keine falsche Entwarnung.",
+     "terms": [
+      "Durchsage",
+      "Megafon",
+      "Räumung"
+     ]
+    },
+    {
+     "id": "wk5",
+     "label": "5",
+     "points": 12,
+     "sd": "Während des Konzerts bricht eine Person zusammen.",
+     "sf": "در کنسرت فردی از حال می‌رود.",
+     "td": "Beschreiben Sie vier Erste-Hilfe-Maßnahmen.",
+     "tf": "چهار اقدام کمک اولیه را توضیح بده.",
+     "c": [
+      "eigenschutz|platz schaffen",
+      "bewusstsein|atmung|ansprechen",
+      "112|rettungsdienst|aed",
+      "seitenlage|herzdruckmassage",
+      "betreuen|uebergabe|dokumentieren"
+     ],
+     "simple": "Ich schaffe Platz, prüfe Bewusstsein und Atmung und rufe 112. Bei normaler Atmung bringe ich die Person in die Seitenlage, ohne Atmung beginne ich Herzdruckmassage und lasse einen AED holen.",
+     "pro": "Zuerst beachte ich den Eigenschutz, schaffe Platz und spreche die Person an. Ich prüfe Bewusstsein und normale Atmung und setze den Notruf 112 ab oder lasse ihn absetzen. Atmet die bewusstlose Person normal, bringe ich sie in die stabile Seitenlage und überwache sie. Atmet sie nicht normal, beginne ich sofort mit der Herzdruckmassage und lasse einen AED holen. Bis zur Übergabe betreue ich die Person und dokumentiere Zeiten und Maßnahmen.",
+     "mf": "جا باز کن، هوشیاری و تنفس، ۱۱۲؛ تنفس دارد پهلو، ندارد ماساژ قلبی و AED.",
+     "trap": "Atmung entscheidet Seitenlage oder Wiederbelebung.",
+     "terms": [
+      "Erste Hilfe",
+      "112",
+      "AED"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clubdisco",
+   "exam": "Winter 2025/26 · Verhalten · Fall 2 Club/Disco · 50 Punkte · Aufgabe 1 aus gesendeten Seiten",
+   "title": "Fall 2: Club, Fasching und Distanz",
+   "titleFa": "پرونده ۲: کلاب، فاشینگ و فاصله",
+   "img": "assets/disco-door.webp",
+   "tasks": [
+    {
+     "id": "cd1",
+     "label": "1",
+     "points": 10,
+     "sd": "An Fasching erscheinen Gäste verkleidet. Ein Gast will Alkohol mit in den Club nehmen, was verboten ist.",
+     "sf": "در فاشینگ مهمانان لباس مبدل دارند؛ یکی می‌خواهد الکل وارد کلاب کند که ممنوع است.",
+     "td": "Übersetzen Sie sinngemäß ins Deutsche und formulieren Sie eine höfliche englische Erklärung: costume is fine, alcohol must stay outside, entry only without it.",
+     "tf": "به آلمانی ترجمه و توضیح مؤدبانه انگلیسی بنویس: لباس مبدل اشکال ندارد، الکل بیرون بماند، ورود فقط بدون آن.",
+     "c": [
+      "costume|verkleidung|allowed",
+      "alcohol|outside|not allowed",
+      "house rules|entry",
+      "please|thank you|understanding",
+      "enjoy|evening"
+     ],
+     "simple": "Your costume is fine, but alcohol must stay outside. Entry is only possible without alcohol. Thank you for your understanding and enjoy your evening.",
+     "pro": "Your costume is welcome and you may enter in it. However, our house rules do not allow guests to bring alcohol into the club. Please leave the bottle outside or dispose of it before entering. Entry is only possible without the alcohol. Thank you for your understanding, and we wish you an enjoyable evening.",
+     "mf": "لباس مبدل مجاز است، الکل باید بیرون بماند و ورود فقط بدون الکل ممکن است.",
+     "trap": "Verkleidung und Alkohol getrennt bewerten; höflich und bestimmt.",
+     "terms": [
+      "Fasching",
+      "house rules",
+      "alcohol"
+     ]
+    },
+    {
+     "id": "cd2",
+     "label": "2",
+     "points": 12,
+     "sd": "Ein abgewiesener Mann mit auffälligem Schmuck und drei Begleiterinnen beleidigt die Türsteher und wirft Geldscheine vor ihre Füße.",
+     "sf": "مرد ردشده با زیور نمایشی و سه همراه به نگهبانان در توهین می‌کند و اسکناس جلوی پایشان می‌اندازد.",
+     "td": "Erläutern Sie vier mögliche Gründe für sein Verhalten.",
+     "tf": "چهار دلیل ممکن رفتار او را توضیح بده.",
+     "c": [
+      "frustration|ablehnung",
+      "gesicht|status|begleiterinnen",
+      "imponieren|macht|geld",
+      "rache|demuetigung",
+      "alkohol|gruppendynamik"
+     ],
+     "simple": "Gründe können Frustration, Gesichtsverlust vor den Begleiterinnen, Imponieren mit Geld und Status sowie Rache für die empfundene Demütigung sein.",
+     "pro": "Die Abweisung kann Frustration und das Gefühl von Demütigung auslösen. Vor den drei Begleiterinnen will der Mann möglicherweise Gesicht und Status wahren und mit Schmuck und Geld Macht und Überlegenheit zeigen. Beleidigungen und das Werfen der Scheine können Rache und Abwertung der Türsteher ausdrücken. Gruppendynamik oder Alkohol können die Hemmschwelle senken.",
+     "mf": "ناکامی و تحقیر، حفظ آبرو جلوی همراهان، نمایش پول و قدرت، انتقام و تحقیر نگهبان.",
+     "trap": "Aussehen nicht diskriminierend bewerten; Verhalten erklären.",
+     "terms": [
+      "Status",
+      "Gesichtsverlust",
+      "Frustration"
+     ]
+    },
+    {
+     "id": "cd3",
+     "label": "3",
+     "points": 8,
+     "sd": "Das Einlassteam bespricht Selbst- und Fremdbild anhand des Johari-Fensters.",
+     "sf": "تیم ورود تصویر خود و تصویر دیگران را با پنجره جوهری بررسی می‌کند.",
+     "td": "Beschreiben Sie zwei Bereiche des Johari-Fensters.",
+     "tf": "دو بخش پنجره جوهری را توضیح بده.",
+     "c": [
+      "oeffentlich|selbst|anderen bekannt",
+      "blinder fleck|anderen bekannt|selbst unbekannt",
+      "verborgen|selbst bekannt|anderen unbekannt",
+      "unbekannt|niemand kennt",
+      "feedback|selbstbild|fremdbild"
+     ],
+     "simple": "Der öffentliche Bereich ist mir und anderen bekannt. Der blinde Fleck ist anderen bekannt, mir aber nicht. Feedback hilft, ihn zu verkleinern.",
+     "pro": "Im Johari-Fenster ist der öffentliche Bereich sowohl der Person selbst als auch anderen bekannt, zum Beispiel Name, Rolle und sichtbares Verhalten. Der blinde Fleck enthält Eigenschaften oder Wirkungen, die andere wahrnehmen, die Person selbst aber nicht erkennt, etwa unfreundliche Körpersprache. Rückmeldung des Teams kann den blinden Fleck verkleinern und Selbst- und Fremdbild angleichen.",
+     "mf": "بخش عمومی برای خود و دیگران معلوم؛ نقطه کور برای دیگران معلوم ولی خود فرد نمی‌داند و بازخورد کمک می‌کند.",
+     "trap": "Selbstbild und Fremdbild nicht verwechseln.",
+     "terms": [
+      "Johari-Fenster",
+      "blinder Fleck",
+      "Feedback"
+     ]
+    },
+    {
+     "id": "cd4",
+     "label": "4",
+     "points": 8,
+     "sd": "Ein auffälliger Tänzer sagt auf Englisch sinngemäß: Er habe Spaß, bietet Alkohol an, warnt vor Berührung und droht mit Schlägen.",
+     "sf": "رقصنده پرحاشیه به انگلیسی می‌گوید خوش می‌گذراند، الکل تعارف می‌کند، از لمس هشدار و تهدید به کتک می‌دهد.",
+     "td": "Übersetzen Sie seine Worte ins Deutsche.",
+     "tf": "حرف‌های او را به آلمانی ترجمه کن.",
+     "c": [
+      "idioten|in ruhe lassen",
+      "spass|alkohol|trinken",
+      "anders sehen|wirkung",
+      "nicht anfassen|schlagen|drohung",
+      "mund halten|weggehen"
+     ],
+     "simple": "Lasst mich in Ruhe, ihr Idioten. Ich habe nur viel Spaß. Wollt ihr Alkohol? Dann seht ihr die Dinge anders. Fasst mich nicht an, sonst schlage ich euch beide. Haltet den Mund und lasst mich allein.",
+     "pro": "Hey, ihr Idioten, lasst mich in Ruhe. Ich habe einfach viel Spaß. Wollt ihr etwas Alkohol? Wenn ihr etwas trinkt, werdet ihr die Dinge anders sehen. Fasst mich also nicht an, oder ich schlage euch beide zusammen. Haltet den Mund und lasst mich allein!",
+     "mf": "ولم کنید احمق‌ها، دارم خوش می‌گذرانم؛ الکل می‌خواهید؟ دستم نزنید وگرنه هر دو را می‌زنم؛ ساکت شوید و تنهایم بگذارید.",
+     "trap": "Drohung vollständig übersetzen, weil sie die Gefahr zeigt.",
+     "terms": [
+      "Übersetzung",
+      "Drohung",
+      "Alkohol"
+     ]
+    },
+    {
+     "id": "cd5",
+     "label": "5",
+     "points": 12,
+     "sd": "Nach dem Vorfall erklärt die Sicherheitskraft einem Kollegen Distanzzonen.",
+     "sf": "بعد از حادثه نیرو نواحی فاصله را به همکار توضیح می‌دهد.",
+     "td": "Nennen und erläutern Sie die vier Distanzzonen.",
+     "tf": "چهار ناحیه فاصله را نام ببر و توضیح بده.",
+     "c": [
+      "intimzone|0|45|koerperkontakt",
+      "persoenliche zone|45|120|freunde",
+      "gesellschaftliche zone|120|360|gespraech",
+      "oeffentliche zone|360|publikum",
+      "abstand|sicherheit|kultur"
+     ],
+     "simple": "Intimzone bis etwa 45 cm, persönliche Zone etwa 45–120 cm, gesellschaftliche Zone etwa 1,2–3,6 m und öffentliche Zone ab etwa 3,6 m.",
+     "pro": "Die Intimzone reicht bis etwa 45 cm und ist für enge Beziehungen und Körperkontakt vorgesehen; Eindringen kann als Bedrohung wirken. Die persönliche Zone von etwa 45 bis 120 cm eignet sich für Freunde und vertraute Gespräche. Die gesellschaftliche Zone von etwa 1,2 bis 3,6 m ist für berufliche und fremde Personen geeignet und gibt Sicherheitsabstand. Die öffentliche Zone ab etwa 3,6 m gilt für Vorträge und Publikum. Im Sicherheitsdienst ist grundsätzlich die gesellschaftliche Distanz zu wählen, angepasst an Kultur und Situation.",
+     "mf": "صمیمی تا ۴۵ سانتی‌متر، شخصی ۴۵ تا ۱۲۰، اجتماعی ۱٫۲ تا ۳٫۶ متر، عمومی از ۳٫۶ متر؛ برای امنیت ناحیه اجتماعی.",
+     "trap": "Zahlen sind Richtwerte, keine starren Grenzen.",
+     "terms": [
+      "Intimzone",
+      "persönliche Zone",
+      "gesellschaftliche Zone",
+      "öffentliche Zone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s25werk",
+   "exam": "Sommer 2025 · Verhalten · 60 Min. · Werkschutz · gesendete Punkte 44/50, 6 Punkte Seite/Aufgabe unklar",
+   "title": "Fall 1: Werkschutz und Demonstranten",
+   "titleFa": "پرونده ۱: نگهبانی کارخانه و معترضان",
+   "img": "assets/reception-forced.webp",
+   "tasks": [
+    {
+     "id": "sw1",
+     "label": "1",
+     "points": 12,
+     "sd": "Demonstranten stehen vor einem Werkstor und wollen Aufmerksamkeit für ihr Anliegen.",
+     "sf": "معترضان جلوی دروازه کارخانه برای جلب توجه ایستاده‌اند.",
+     "td": "Formulieren Sie eine Hausrecht-Ansprache an die Demonstranten.",
+     "tf": "خطاب اجرای حق محل به معترضان بنویس.",
+     "c": [
+      "hausrecht|betreiber|grundstueck",
+      "ruhig|respekt|anliegen",
+      "grenze|tor|zufahrt frei",
+      "alternative|oeffentlicher bereich",
+      "polizei|dokumentieren"
+     ],
+     "simple": "Guten Tag, ich respektiere Ihr Anliegen. Das Werksgelände und die Zufahrt müssen frei bleiben. Bitte bleiben Sie im öffentlichen Bereich vor der markierten Grenze. Bei Gefahr rufe ich die Polizei.",
+     "pro": "Guten Tag, mein Name ist … vom Werkschutz. Ich respektiere Ihr Anliegen und Ihr Recht, friedlich zu demonstrieren. Im Auftrag des Betreibers übe ich hier das Hausrecht aus: Das Werksgelände darf nicht betreten werden und Tor sowie Zufahrt müssen für Mitarbeiter, Rettungsdienst und Feuerwehr frei bleiben. Bitte bleiben Sie hinter der markierten Grenze im öffentlichen Bereich. Ich informiere die Einsatzleitung und dokumentiere die Lage; bei Gefahr oder Blockade rufe ich die Polizei.",
+     "mf": "به اعتراض احترام می‌گذارم؛ محوطه و مسیر ورود باید آزاد بماند، پشت مرز در فضای عمومی بمانید.",
+     "trap": "Demonstrationsrecht respektieren, Hausrecht nur auf dem Gelände.",
+     "terms": [
+      "Hausrecht",
+      "Zufahrt",
+      "Demonstration"
+     ]
+    },
+    {
+     "id": "sw2",
+     "label": "2",
+     "points": 9,
+     "sd": "Pressevertreter fragen die Sicherheitskraft nach Informationen zum Vorfall.",
+     "sf": "خبرنگاران از نیرو درباره حادثه اطلاعات می‌خواهند.",
+     "td": "Beschreiben Sie den richtigen Umgang mit der Presse.",
+     "tf": "برخورد درست با مطبوعات را توضیح بده.",
+     "c": [
+      "freundlich|keine auskunft|verweis",
+      "pressesprecher|einsatzleitung",
+      "keine spekulation|datenschutz",
+      "sicherheit|abstand|bereich",
+      "dokumentieren|namen|zeit"
+     ],
+     "simple": "Ich bleibe freundlich, gebe keine eigenen Informationen und verweise an Pressesprecher oder Einsatzleitung. Ich spekuliere nicht und schütze personenbezogene Daten.",
+     "pro": "Ich begrüße die Presse freundlich, gebe aber keine eigenen Auskünfte zu Ursachen, Personen oder Maßnahmen. Ich verweise an den zuständigen Pressesprecher oder die Einsatzleitung und vermeide Spekulationen, Schuldzuweisungen und personenbezogene Daten. Gleichzeitig halte ich Rettungswege und Gefahrenbereiche frei und dokumentiere Zeit, Ansprechpartner und Anfragen.",
+     "mf": "مؤدبانه بدون اطلاعات شخصی یا حدس؛ ارجاع به سخنگوی مطبوعات و حفظ مسیر امداد.",
+     "trap": "Keine Gerüchte und keine Namen an Presse geben.",
+     "terms": [
+      "Pressesprecher",
+      "Datenschutz",
+      "keine Spekulation"
+     ]
+    },
+    {
+     "id": "sw3",
+     "label": "3",
+     "points": 15,
+     "sd": "Der Zaun wurde geschnitten und fremde Personen sind möglicherweise auf dem Gelände.",
+     "sf": "حصار بریده شده و احتمالاً افراد غریبه داخل محوطه‌اند.",
+     "td": "Beschreiben Sie Eigensicherung, Position und fünf Regeln beim Vorgehen.",
+     "tf": "حفاظت خود، موقعیت و پنج قانون اقدام را توضیح بده.",
+     "c": [
+      "eigenschutz|abstand|deckung",
+      "position|seitlich|fluchtweg",
+      "nicht allein|kollegen|funk",
+      "beobachten|meldung|polizei",
+      "keine verfolgung|gefahr|dokumentieren"
+     ],
+     "simple": "Ich bleibe in Deckung, halte Abstand und einen Fluchtweg frei. Ich gehe nicht allein vor, melde Beobachtungen per Funk, alarmiere Polizei und verfolge niemanden in eine Gefahr.",
+     "pro": "Ich beachte zuerst den Eigensicherung: Ich positioniere mich seitlich in Deckung, halte Abstand, beobachte aus sicherer Entfernung und lasse mir einen Fluchtweg offen. Ich betrete den Bereich nicht allein, halte Funkkontakt, melde Personen, Richtung, Kleidung und Gefahren an Leitstelle und Polizei und fordere Unterstützung an. Ich berühre keine Spuren, verfolge niemanden in unübersichtliche Bereiche und dokumentiere Zeiten und Beobachtungen.",
+     "mf": "در پوشش و فاصله، راه فرار باز، تنها نرو، بی‌سیم و پلیس، تعقیب خطرناک و دست‌کاری اثر ممنوع.",
+     "trap": "Geschnittener Zaun ist Spur und Gefahr; nicht anfassen.",
+     "terms": [
+      "Eigensicherung",
+      "Deckung",
+      "Spurensicherung"
+     ]
+    },
+    {
+     "id": "sw4",
+     "label": "4",
+     "points": 8,
+     "sd": "Die Eindringlinge fliehen vom Gelände.",
+     "sf": "نفوذی‌ها از محوطه فرار می‌کنند.",
+     "td": "Nennen Sie vier Maßnahmen zur Beweissicherung nach der Flucht.",
+     "tf": "چهار اقدام حفظ مدرک بعد از فرار را نام ببر.",
+     "c": [
+      "bereich absperren|spuren",
+      "video sichern|kamera",
+      "zeugen|beschreibung|richtung",
+      "polizei|bericht|zeit",
+      "fotos|dokumentieren|nichts anfassen"
+     ],
+     "simple": "Ich sperre den Bereich ab, sichere Video, notiere Zeugen, Beschreibung und Fluchtrichtung und informiere die Polizei. Spuren fasse ich nicht an.",
+     "pro": "Nach der Flucht sperre ich den betroffenen Bereich ab und verhindere, dass Spuren verändert werden. Ich sichere Videoaufzeichnungen, fotografiere Zaun und Spuren ohne sie anzufassen, notiere Zeugen, Personenbeschreibung, Kleidung, Fluchtrichtung und genaue Zeiten und übergebe alle Informationen der Polizei. Anschließend erstelle ich einen vollständigen Bericht.",
+     "mf": "محدوده را ببند، فیلم را حفظ کن، شاهد و مشخصات و مسیر فرار را بنویس، پلیس و گزارش.",
+     "trap": "Flucht nicht gefährlich verfolgen; Beweise sichern.",
+     "terms": [
+      "Beweissicherung",
+      "Video",
+      "Zeugen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s25festival",
+   "exam": "Sommer 2025 · Verhalten · 60 Min. · Festival Fall 2 · 50 Punkte",
+   "title": "Fall 2: Festival",
+   "titleFa": "پرونده ۲: جشنواره",
+   "img": "assets/stadium-crowd.webp",
+   "tasks": [
+    {
+     "id": "sf1",
+     "label": "1",
+     "points": 12,
+     "sd": "Ein Besucher will eine 1,5-Liter-PET-Flasche mit ins Festival nehmen. Regeln begrenzen Größe oder Inhalt.",
+     "sf": "بازدیدکننده می‌خواهد بطری PET یک‌ونیم لیتری وارد جشنواره کند؛ مقررات محدودیت دارد.",
+     "td": "Analysieren Sie die Kommunikation nach dem Vier-Seiten-Modell.",
+     "tf": "ارتباط را با مدل چهار وجه پیام تحلیل کن.",
+     "c": [
+      "sachinhalt|regel|flasche",
+      "selbstoffenbarung|unsicherheit|aerger",
+      "beziehung|respekt|misstrauen",
+      "appell|abgeben|alternative",
+      "ich botschaft|loesung"
+     ],
+     "simple": "Sachinhalt ist die Flaschenregel. Selbstoffenbarung kann Ärger oder Unsicherheit sein. Beziehung zeigt Respekt oder Misstrauen. Appell ist: Flasche abgeben oder draußen lassen.",
+     "pro": "Nach dem Vier-Seiten-Modell enthält die Nachricht einen Sachinhalt: Die 1,5-Liter-Flasche ist nach den Regeln nicht erlaubt. Die Selbstoffenbarung des Besuchers kann Ärger, Durst oder Unsicherheit zeigen. Auf der Beziehungsseite entscheidet der Ton, ob er sich respektiert oder kontrolliert fühlt. Der Appell lautet, die Flasche abzugeben, zu leeren oder draußen zu lassen. Mit Ich-Botschaft, Begründung und Alternative, etwa Wasserstation oder kleinere Flasche, bleibt die Kontrolle deeskalierend.",
+     "mf": "محتوا قانون بطری، خودافشایی عصبانیت، رابطه احترام یا بی‌اعتمادی، درخواست تحویل یا بیرون‌گذاشتن؛ راه جایگزین بده.",
+     "trap": "Vier Seiten getrennt nennen und auf den Fall anwenden.",
+     "terms": [
+      "Vier-Seiten-Modell",
+      "Sachinhalt",
+      "Appell"
+     ]
+    },
+    {
+     "id": "sf2",
+     "label": "2",
+     "points": 24,
+     "sd": "Ein Besucher wird laut und aggressiv. Verbale und nonverbale Deeskalation ist erforderlich.",
+     "sf": "بازدیدکننده بلند و پرخاشگر می‌شود؛ تنش‌زدایی کلامی و غیرکلامی لازم است.",
+     "td": "Beschreiben Sie verbale und nonverbale Deeskalation ausführlich.",
+     "tf": "تنش‌زدایی کلامی و غیرکلامی را کامل توضیح بده.",
+     "c": [
+      "abstand|eigenschutz|seitlich",
+      "ruhige stimme|kurze saetze|ich botschaft",
+      "zuhoeren|beduerfnis|alternative",
+      "offene haltung|haende sichtbar|blickkontakt",
+      "nicht anfassen|drohen|hilfe|dokumentieren"
+     ],
+     "simple": "Ich halte Abstand, stehe seitlich und zeige offene Hände. Ich spreche ruhig und kurz, höre zu, nutze Ich-Botschaften und biete eine Alternative an. Ich berühre und bedrohe niemanden und hole bei Gefahr Hilfe.",
+     "pro": "Verbal deeskaliere ich mit ruhiger Stimme, kurzen verständlichen Sätzen, aktivem Zuhören und Ich-Botschaften statt Vorwürfen. Ich erkenne das Bedürfnis an, erkläre die Regel und biete eine zulässige Alternative an. Nonverbal halte ich Sicherheitsabstand, stehe seitlich statt frontal, zeige offene Hände, vermeide starren Blick, hektische Bewegungen und Berührungen und bleibe sichtbar ruhig. Ich beachte Eigenschutz und Fluchtweg, alarmiere bei konkreter Gefahr Kollegen oder Polizei und dokumentiere den Vorfall.",
+     "mf": "کلامی: صدای آرام، جمله کوتاه، گوش‌دادن و جایگزین؛ غیرکلامی: فاصله، بدن جانبی، دست باز، بدون لمس و تهدید.",
+     "trap": "24 Punkte: verbal und nonverbal getrennt und ausführlich.",
+     "terms": [
+      "verbale Deeskalation",
+      "nonverbale Deeskalation",
+      "Ich-Botschaft"
+     ]
+    },
+    {
+     "id": "sf3a",
+     "label": "3a",
+     "points": 10,
+     "sd": "Der kleine Julian ist verloren und spricht Englisch. Er muss beruhigt und zu Eltern oder Infopunkt gebracht werden.",
+     "sf": "جولیان کوچک گم شده و انگلیسی صحبت می‌کند؛ باید آرام و نزد والدین یا اطلاعات برده شود.",
+     "td": "Formulieren Sie eine englische Ansprache an Julian.",
+     "tf": "خطاب انگلیسی به جولیان بنویس.",
+     "c": [
+      "hello julian|my name|security",
+      "safe|help|parents",
+      "stay with me|information point",
+      "drink|sit down|calm",
+      "call parents|announcement"
+     ],
+     "simple": "Hello Julian, my name is … and I work for security. You are safe. Stay with me, we will go to the information point and find your parents.",
+     "pro": "Hello Julian, my name is … and I am from the security team. Please do not be afraid, you are safe with me. Stay here with me and sit down for a moment. Would you like some water? We will go together to the information point, make an announcement and call your parents so they can come and pick you up.",
+     "mf": "سلام جولیان، من از امنیت هستم، در امانی؛ با من بمان، به اطلاعات می‌رویم و والدینت را پیدا می‌کنیم.",
+     "trap": "Kind nicht allein lassen und Identität der Abholer prüfen.",
+     "terms": [
+      "lost child",
+      "information point",
+      "parents"
+     ]
+    },
+    {
+     "id": "sf3b",
+     "label": "3b",
+     "points": 4,
+     "sd": "Die englische Ansprache soll einem Kollegen auf Deutsch erklärt werden.",
+     "sf": "خطاب انگلیسی باید به آلمانی برای همکار توضیح داده شود.",
+     "td": "Übersetzen Sie die Ansprache an Julian ins Deutsche.",
+     "tf": "خطاب به جولیان را به آلمانی ترجمه کن.",
+     "c": [
+      "hallo julian|name|sicherheit",
+      "sicher|keine angst",
+      "bei mir bleiben|infopunkt",
+      "wasser|sitzen",
+      "eltern|durchsage|anrufen"
+     ],
+     "simple": "Hallo Julian, ich bin von der Sicherheit. Du bist sicher. Bleib bei mir, wir gehen zum Infopunkt und finden deine Eltern.",
+     "pro": "Hallo Julian, mein Name ist … und ich gehöre zum Sicherheitsteam. Bitte hab keine Angst, du bist bei mir sicher. Bleib hier bei mir und setz dich einen Moment. Möchtest du Wasser? Wir gehen zusammen zum Infopunkt, machen eine Durchsage und rufen deine Eltern an, damit sie dich abholen können.",
+     "mf": "سلام جولیان، از تیم امنیتم، نترس و در امانی؛ با من بمان، آب می‌خواهی؟ به اطلاعات می‌رویم و والدین را صدا می‌کنیم.",
+     "trap": "Alle Kernaussagen übersetzen.",
+     "terms": [
+      "Übersetzung",
+      "Infopunkt",
+      "Eltern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s25rechtbar",
+   "exam": "Sommer 2025 · Recht · 90 Min. · 100 Punkte · Fall 1 Bar 50 Punkte",
+   "title": "Fall 1: Bar, Erpressung und Notstand",
+   "titleFa": "پرونده ۱: بار، اخاذی و اضطرار",
+   "img": "assets/disco-door.webp",
+   "tasks": [
+    {
+     "id": "rb1",
+     "label": "1",
+     "points": 12,
+     "sd": "Mehrere Männer verlangen von einem Barbesitzer Schutzgeld und drohen mit Schäden, wenn er nicht zahlt. Er zahlt noch nicht.",
+     "sf": "چند مرد از صاحب بار پول حمایت می‌خواهند و تهدید به خسارت می‌کنند؛ او هنوز پرداخت نکرده است.",
+     "td": "Prüfen Sie den Erpressungsversuch.",
+     "tf": "تلاش اخاذی را بررسی کن.",
+     "c": [
+      "erpressung|253|drohung",
+      "vermoegensvorteil|schutzgeld",
+      "noetigung|handlung|zahlung",
+      "versuch|22|nicht gezahlt",
+      "rechtswidrig|bereicherung"
+     ],
+     "simple": "Es liegt versuchte Erpressung nach §§253, 22 StGB vor. Mit Drohung soll der Besitzer zur Zahlung von Schutzgeld gezwungen werden, ist aber noch nicht gezahlt.",
+     "pro": "Erpressung nach §253 StGB setzt Gewalt oder Drohung mit einem empfindlichen Übel voraus, um einen anderen zu einer Handlung, Duldung oder Unterlassung zu nötigen und dadurch einen Vermögensnachteil zu verursachen. Die Männer drohen Schäden an und wollen Schutzgeld als rechtswidrigen Vermögensvorteil. Da der Besitzer noch nicht gezahlt hat, ist die Tat nicht vollendet; der Versuch ist nach §§253, 22, 23 StGB strafbar. Gemeinsames Handeln kann Mittäterschaft sein.",
+     "mf": "اخاذی §253 با تهدید برای پول حمایت؛ چون پرداخت نشده تلاش §22 است.",
+     "trap": "Versuch erkennen: Drohung ja, Zahlung/Vermögensnachteil noch nein.",
+     "terms": [
+      "§253 StGB",
+      "Versuch",
+      "Schutzgeld"
+     ]
+    },
+    {
+     "id": "rb2",
+     "label": "2",
+     "points": 6,
+     "sd": "Ein stark betrunkener Gast weigert sich nach Aufforderung, die Bar zu verlassen.",
+     "sf": "مهمان بسیار مست بعد از درخواست از بار بیرون نمی‌رود.",
+     "td": "Prüfen Sie Hausfriedensbruch.",
+     "tf": "ورود/ماندن غیرمجاز را بررسی کن.",
+     "c": [
+      "hausfriedensbruch|123",
+      "befugter|hausrecht|aufforderung",
+      "bleiben|nicht verlassen",
+      "vorsatz|alkohol|schuld",
+      "polizei|verhaeltnismaessig"
+     ],
+     "simple": "Es kommt Hausfriedensbruch nach §123 StGB in Betracht, wenn der Gast trotz Aufforderung des Berechtigten ohne Befugnis bleibt.",
+     "pro": "Hausfriedensbruch nach §123 StGB liegt vor, wenn jemand widerrechtlich in Geschäftsräume eindringt oder ohne Befugnis darin verweilt und sich auf Aufforderung des Berechtigten nicht entfernt. Nach Hausverbot und klarer Aufforderung bleibt der Gast ohne Recht in der Bar. Alkohol kann die Schuldfähigkeit beeinflussen, beseitigt sie aber nicht automatisch. Die Sicherheitskraft setzt das Hausrecht verhältnismäßig durch und ruft bei Widerstand die Polizei.",
+     "mf": "ماندن بدون اجازه بعد از درخواست صاحب حق §123؛ مستی خودکار مسئولیت را حذف نمی‌کند.",
+     "trap": "Erst Aufforderung/Hausverbot, dann §123 prüfen.",
+     "terms": [
+      "§123 StGB",
+      "Hausrecht",
+      "Aufforderung"
+     ]
+    },
+    {
+     "id": "rb3",
+     "label": "3",
+     "points": 12,
+     "sd": "Der betrunkene Gast soll aus der Bar entfernt werden.",
+     "sf": "مهمان مست باید از بار بیرون برده شود.",
+     "td": "Erläutern Sie zivilrechtliche Rechte zur Entfernung.",
+     "tf": "حقوق مدنی برای بیرون‌کردن را توضیح بده.",
+     "c": [
+      "hausrecht|besitzer|betreiber",
+      "besitzdiener|855|besitzwehr|859",
+      "verbotene eigenmacht|858",
+      "selbsthilfe|229|230|verhaeltnismaessig",
+      "polizei|keine gefaehrliche gewalt"
+     ],
+     "simple": "Der Betreiber hat das Hausrecht, die Sicherheitskraft ist Besitzdiener. Sie darf das Hausverbot verhältnismäßig durchsetzen, bei Widerstand aber Polizei rufen.",
+     "pro": "Der Barbetreiber ist Hausrechtsinhaber und Besitzer; die Sicherheitskraft handelt als Besitzdiener nach §855 BGB. Bleibt der Gast trotz Hausverbot, liegt verbotene Eigenmacht nach §858 BGB vor. Besitzwehr nach §859 BGB und Selbsthilfe nach §§229, 230 BGB erlauben nur erforderliche und verhältnismäßige Maßnahmen zur Beendigung der Störung. Gefährliche Gewalt, Schläge und Einsperren sind unzulässig; bei Widerstand, Alkoholvergiftung oder Gefahr sind Polizei beziehungsweise Rettungsdienst zu rufen.",
+     "mf": "حق محل با بهره‌بردار، نگهبان نماینده او؛ اقدام فقط لازم و متناسب، در مقاومت پلیس یا اورژانس.",
+     "trap": "BGB und StGB trennen: Entfernung zivilrechtlich begründen.",
+     "terms": [
+      "§855 BGB",
+      "§859 BGB",
+      "Selbsthilfe"
+     ]
+    },
+    {
+     "id": "rb4",
+     "label": "4",
+     "points": 10,
+     "sd": "Ein Baby sitzt bei Hitze allein in einem geschlossenen Auto und ist in Gefahr. Hilfe durch Öffnen oder Scheibe einschlagen wird erwogen.",
+     "sf": "نوزاد در گرما تنها داخل ماشین بسته و در خطر است؛ بازکردن یا شکستن شیشه مطرح است.",
+     "td": "Prüfen Sie die Rechtfertigung der Rettung.",
+     "tf": "موجه‌بودن نجات را بررسی کن.",
+     "c": [
+      "notstand|34|gefahr|leben",
+      "baby|hitze|gegenwaertig",
+      "112|polizei|feuerwehr",
+      "mildeste mittel|oeffnen|scheibe",
+      "abwaegung|leben|eigentum"
+     ],
+     "simple": "Die Rettung ist durch rechtfertigenden Notstand nach §34 StGB gerechtfertigt, wenn das Baby in gegenwärtiger Lebensgefahr ist und kein milderes Mittel rechtzeitig hilft.",
+     "pro": "Rechtfertigender Notstand nach §34 StGB erlaubt eine Tat zur Abwendung einer gegenwärtigen, nicht anders abwendbaren Gefahr für Leben oder Gesundheit, wenn das geschützte Interesse wesentlich überwiegt. Hitze im geschlossenen Auto kann für ein Baby lebensgefährlich sein. Zuerst sind 112, Polizei oder Feuerwehr und der Fahrzeughalter zu alarmieren und Türen zu prüfen. Ist keine rechtzeitige mildere Hilfe möglich, ist das Einschlagen einer Scheibe zur Rettung gerechtfertigt; das Leben des Kindes überwiegt den Sachschaden deutlich.",
+     "mf": "اضطرار موجه §34: خطر فعلی جان نوزاد، اول ۱۱۲ و راه ملایم‌تر؛ اگر نشد شکستن شیشه برای نجات مجاز است.",
+     "trap": "Erst Notruf und mildestes Mittel, dann Sachschaden.",
+     "terms": [
+      "§34 StGB",
+      "Notstand",
+      "Interessenabwägung"
+     ]
+    },
+    {
+     "id": "rb5",
+     "label": "5",
+     "points": 10,
+     "sd": "Ein Täter schlägt mit einer Flasche auf die Schulter eines Opfers und verletzt es.",
+     "sf": "مرتکب با بطری به شانه قربانی می‌زند و او را زخمی می‌کند.",
+     "td": "Prüfen Sie gefährliche Körperverletzung.",
+     "tf": "ضرب‌وجرح خطرناک را بررسی کن.",
+     "c": [
+      "223|koerperverletzung",
+      "224|gefaehrlich|flasche|werkzeug",
+      "schulter|verletzung|misshandlung",
+      "vorsatz",
+      "keine rechtfertigung"
+     ],
+     "simple": "Es liegt gefährliche Körperverletzung nach §§223, 224 StGB vor. Die Flasche wird als gefährliches Werkzeug eingesetzt.",
+     "pro": "Körperverletzung nach §223 StGB liegt durch die schmerzhafte Verletzung der Schulter vor. Gefährliche Körperverletzung nach §224 Abs. 1 Nr. 2 StGB kommt hinzu, wenn die Tat mittels einer Waffe oder eines anderen gefährlichen Werkzeugs begangen wird. Eine Glasflasche kann nach Art der Verwendung geeignet sein, erhebliche Verletzungen zu verursachen. Der Täter handelt vorsätzlich; ein Rechtfertigungsgrund ist nicht erkennbar.",
+     "mf": "ضرب‌وجرح §223 و خطرناک §224 چون بطری به‌عنوان ابزار خطرناک استفاده شده.",
+     "trap": "Flasche ist nicht automatisch Waffe, aber gefährliches Werkzeug nach Verwendung.",
+     "terms": [
+      "§223 StGB",
+      "§224 StGB",
+      "gefährliches Werkzeug"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s25rechtpark",
+   "exam": "Sommer 2025 · Recht · 90 Min. · 100 Punkte · Fall 2 Park 50 Punkte",
+   "title": "Fall 2: Park und Straftaten",
+   "titleFa": "پرونده ۲: پارک و جرم‌ها",
+   "img": "assets/train-drunk.webp",
+   "tasks": [
+    {
+     "id": "rp1",
+     "label": "1",
+     "points": 8,
+     "sd": "Eine Sicherheitskraft arbeitet im Park und muss Voraussetzungen und Pflichten kennen.",
+     "sf": "نیرو در پارک کار می‌کند و باید شرط‌ها و وظیفه‌ها را بداند.",
+     "td": "Erläutern Sie §34a GewO und BewachV.",
+     "tf": "ماده ۳۴a قانون صنفی و آیین‌نامه نگهبانی را توضیح بده.",
+     "c": [
+      "34a|gewo|erlaubnis|zuverlaessigkeit",
+      "unterrichtung|sachkunde",
+      "bewachv|dienstausweis|kleidung",
+      "pflichten|dokumentation|waffen",
+      "keine hoheitsrechte"
+     ],
+     "simple": "§34a GewO regelt Erlaubnis, Zuverlässigkeit, Unterrichtung oder Sachkunde. Die BewachV regelt Dienstausweis, Kleidung, Pflichten und Dokumentation. Private Sicherheit hat keine Hoheitsrechte.",
+     "pro": "Nach §34a GewO braucht das Bewachungsgewerbe eine Erlaubnis; Unternehmer und Personal müssen zuverlässig sein und je nach Tätigkeit eine Unterrichtung oder Sachkundeprüfung nachweisen. Die Bewachungsverordnung konkretisiert unter anderem Dienstausweis, Dienstkleidung, Buchführung, Aufbewahrung und Umgang mit Waffen. Sicherheitskräfte haben nur Jedermanns- und übertragene Rechte, keine polizeilichen Hoheitsrechte.",
+     "mf": "مجوز و صلاحیت §34a، کارت خدمت و وظیفه‌ها در BewachV؛ نیروی خصوصی اختیار پلیس ندارد.",
+     "trap": "GewO ist Gewerberecht, BewachV konkretisiert Pflichten.",
+     "terms": [
+      "§34a GewO",
+      "BewachV",
+      "Sachkunde"
+     ]
+    },
+    {
+     "id": "rp2",
+     "label": "2",
+     "points": 10,
+     "sd": "Ein Täter bricht ein Fahrradschloss auf und nimmt das Fahrrad mit.",
+     "sf": "مرتکب قفل دوچرخه را می‌شکند و دوچرخه را می‌برد.",
+     "td": "Prüfen Sie die Straftat.",
+     "tf": "جرم را بررسی کن.",
+     "c": [
+      "diebstahl|242|fremde sache",
+      "wegnahme|zueignung",
+      "besonders schwer|243|schutzvorrichtung|schloss",
+      "sachbeschaedigung|303|schloss",
+      "vorsatz"
+     ],
+     "simple": "Es liegt Diebstahl nach §242 StGB vor, wegen des aufgebrochenen Schlosses besonders schwerer Diebstahl nach §243 StGB. Das Schloss ist zusätzlich Sachbeschädigung.",
+     "pro": "Diebstahl nach §242 StGB ist die Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht. Das Fahrrad gehört einem anderen und wird nach Aufbrechen des Schlosses mitgenommen. Besonders schwerer Diebstahl nach §243 Abs. 1 Nr. 2 StGB kommt in Betracht, weil eine Schutzvorrichtung gegen Wegnahme überwunden wird. Die Beschädigung des Schlosses erfüllt zusätzlich §303 StGB.",
+     "mf": "سرقت §242 و مشدد §243 به‌علت شکستن قفل حفاظتی؛ تخریب قفل §303.",
+     "trap": "Schloss ist Schutzvorrichtung, nicht nur Sachschaden.",
+     "terms": [
+      "§242 StGB",
+      "§243 StGB",
+      "Schutzvorrichtung"
+     ]
+    },
+    {
+     "id": "rp3",
+     "label": "3",
+     "points": 6,
+     "sd": "Ein auf frischer Tat ertappter Täter mit unbekannter Identität will fliehen.",
+     "sf": "مرتکب هنگام جرم تازه با هویت نامعلوم می‌خواهد فرار کند.",
+     "td": "Prüfen Sie die vorläufige Festnahme.",
+     "tf": "بازداشت موقت را بررسی کن.",
+     "c": [
+      "127|stpo|frische tat",
+      "identitaet unbekannt|fluchtverdacht",
+      "verhaeltnismaessig|festhalten",
+      "polizei unverzueglich",
+      "keine durchsuchung"
+     ],
+     "simple": "Festhalten ist nach §127 Abs. 1 StPO zulässig: frische Tat, Identität unbekannt oder Fluchtverdacht. Polizei ist unverzüglich zu rufen.",
+     "pro": "Nach §127 Abs. 1 StPO darf jedermann eine Person vorläufig festhalten, die auf frischer Tat betroffen oder verfolgt wird, wenn ihre Identität nicht sofort festgestellt werden kann oder Fluchtverdacht besteht. Die Maßnahme muss verhältnismäßig sein, eine Durchsuchung ist nicht erlaubt und die Polizei ist unverzüglich zu verständigen.",
+     "mf": "بازداشت §127 با جرم تازه و هویت نامعلوم یا خطر فرار؛ متناسب و پلیس فوری.",
+     "trap": "Alle Voraussetzungen nennen.",
+     "terms": [
+      "§127 StPO",
+      "frische Tat"
+     ]
+    },
+    {
+     "id": "rp4",
+     "label": "4",
+     "points": 8,
+     "sd": "Eine Person wird angegriffen. Ein Helfer setzt einen Hebel zur Verteidigung des Opfers ein.",
+     "sf": "به فردی حمله می‌شود؛ کمک‌کننده برای دفاع از قربانی از اهرم استفاده می‌کند.",
+     "td": "Prüfen Sie Nothilfe und Grenzen.",
+     "tf": "کمک دفاعی و مرزهای آن را بررسی کن.",
+     "c": [
+      "nothilfe|32|notwehr",
+      "gegenwaertiger rechtswidriger angriff",
+      "verteidigung|erforderlich|hebel",
+      "verhaeltnismaessig|ende angriff",
+      "polizei|erstehilfe|dokumentieren"
+     ],
+     "simple": "Nothilfe ist Notwehr für einen anderen nach §32 StGB. Sie muss gegen einen gegenwärtigen rechtswidrigen Angriff erforderlich und verhältnismäßig sein.",
+     "pro": "Notwehr nach §32 StGB erlaubt die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff auf sich oder einen anderen; Verteidigung eines Dritten ist Nothilfe. Der Hebel darf nur eingesetzt werden, wenn er geeignet und erforderlich ist und kein milderes Mittel sicher hilft. Die Verteidigung endet mit dem Angriff und darf keine Strafe sein. Danach sind Polizei und Erste Hilfe zu alarmieren und der Vorfall zu dokumentieren.",
+     "mf": "دفاع از دیگری همان دفاع مشروع §32؛ فقط در حمله فعلی، لازم و متناسب و تا پایان حمله.",
+     "trap": "Hebel kann gefährliches Werkzeug sein; Erforderlichkeit begründen.",
+     "terms": [
+      "Nothilfe",
+      "§32 StGB",
+      "Erforderlichkeit"
+     ]
+    },
+    {
+     "id": "rp5",
+     "label": "5",
+     "points": 8,
+     "sd": "Ein Käufer erwirbt wissentlich ein gestohlenes Fahrrad zu auffällig niedrigem Preis.",
+     "sf": "خریدار آگاهانه دوچرخه دزدی را با قیمت بسیار پایین می‌خرد.",
+     "td": "Prüfen Sie Hehlerei.",
+     "tf": "مال‌خری را بررسی کن.",
+     "c": [
+      "hehlerei|259",
+      "gestohlen|rechtswidrige vortat",
+      "ankaufen|sich verschaffen",
+      "wissen|vorsatz|niedriger preis",
+      "bereicherung|vermoegensvorteil"
+     ],
+     "simple": "Es liegt Hehlerei nach §259 StGB vor. Der Käufer verschafft sich wissentlich eine gestohlene Sache, um einen Vorteil zu erlangen.",
+     "pro": "Hehlerei nach §259 StGB begeht, wer eine Sache, die ein anderer gestohlen oder durch eine gegen fremdes Vermögen gerichtete rechtswidrige Tat erlangt hat, ankauft oder sich sonst verschafft, um sich oder einen Dritten zu bereichern. Der auffällig niedrige Preis und die Umstände sprechen für Wissen oder zumindest bedingten Vorsatz. Der Käufer ist nicht Dieb, sondern Hehler.",
+     "mf": "مال‌خری §259: خرید آگاهانه مال دزدی برای سود؛ خریدار دزد اصلی نیست.",
+     "trap": "Hehler ist nicht Täter des Diebstahls.",
+     "terms": [
+      "§259 StGB",
+      "Hehlerei",
+      "Vortat"
+     ]
+    },
+    {
+     "id": "rp6",
+     "label": "6",
+     "points": 10,
+     "sd": "Ein Täter bedroht eine ältere Frau und zwingt sie, ihre Geldbörse herauszugeben.",
+     "sf": "مرتکب زن مسن را تهدید و مجبور می‌کند کیف پول را تحویل دهد.",
+     "td": "Prüfen Sie räuberische Erpressung und Abgrenzung zum Raub.",
+     "tf": "اخاذی همراه تهدید و تفاوت با سرقت خشونت‌آمیز را بررسی کن.",
+     "c": [
+      "raeuberische erpressung|255",
+      "drohung|gewaIt|herausgabe",
+      "vermoegensnachteil|geldborse",
+      "raub|249|wegnahme",
+      "opfer handelt|uebergibt"
+     ],
+     "simple": "Es liegt räuberische Erpressung nach §§253, 255 StGB vor, weil die Frau durch Drohung zur Herausgabe gezwungen wird. Beim Raub nimmt der Täter selbst weg.",
+     "pro": "Räuberische Erpressung nach §255 StGB liegt vor, wenn jemand mit Gewalt oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben einen anderen zu einer Handlung nötigt und dadurch einen Vermögensnachteil verursacht. Die ältere Frau gibt die Geldbörse wegen der Drohung selbst heraus. Beim Raub nach §249 StGB nimmt der Täter die Sache dagegen selbst weg. Entscheidend ist hier die erzwungene Herausgabe durch das Opfer.",
+     "mf": "اخاذی خشونت‌آمیز §255 چون قربانی با تهدید خودش کیف را می‌دهد؛ در سرقت §249 مرتکب خودش برمی‌دارد.",
+     "trap": "Herausgabe durch Opfer = Erpressung, Wegnahme durch Täter = Raub.",
+     "terms": [
+      "§255 StGB",
+      "§249 StGB",
+      "Herausgabe"
+     ]
+    }
+   ]
+  }
+ ],
+ "complete": [
+  [
+   "Sommer 2024 Verhalten Teil 1",
+   "Konzert 50 + Einkaufszentrum 50 = 100",
+   "کامل از صفحه‌های ارسالی؛ ۶۰ دقیقه"
+  ],
+  [
+   "Krankenhaus Recht",
+   "Fall 2: 5 × 10 = 50",
+   "ناقص: جلد و Fall 1 در صفحه‌های ارسالی نیست"
+  ],
+  [
+   "Winter 2025/26 Recht Teil 1",
+   "Freizeitpark Fall 1 = 50",
+   "ناقص: Fall 2 حقوق در صفحه‌های ارسالی نیست؛ دیسکو مربوط به رفتار است"
+  ],
+  [
+   "Winter 2025/26 Verhalten",
+   "Konzert 50 + Club/Disco 50 = 100",
+   "کامل از صفحه‌های ارسالی؛ تکراری‌ها حذف شدند"
+  ],
+  [
+   "Sommer 2025 Verhalten",
+   "Werkschutz sichtbar 44 + Festival 50 = 94",
+   "۶ امتیاز Werkschutz در صفحه/خوانش ارسالی نامشخص یا غایب است"
+  ],
+  [
+   "Sommer 2025 Recht",
+   "Bar 50 + Park 50 = 100",
+   "کامل از صفحه‌های ارسالی؛ ۹۰ دقیقه"
+  ],
+  [
+   "Teil 2",
+   "Konzept / WiSo / Kundengespräch",
+   "در هیچ دسته ارسالی نیست"
+  ],
+  [
+   "Wiederholungen",
+   "79 Fotos, 43 eindeutig",
+   "تکراری‌ها حذف شدند و هر سؤال یک بار آمده است"
+  ]
+ ]
+}
