@@ -35,7 +35,7 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .film{background:#241f10;border:2px solid #c9a227;border-radius:14px;padding:12px;margin:12px 0}.film img,.film video{width:100%;max-width:100%;height:auto;border-radius:10px;display:block;background:#000}.film video{margin-top:10px}.film .row a.btn,.film .row button{flex:1 1 160px;text-align:center;font-weight:700}
 @media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 13 · فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی زیر فیلم</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 14 · فیلم فارسی امتحان، فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
@@ -84,17 +84,25 @@ function moduleTasks(m){return m.caseIds?moduleCases(m).flatMap(c=>c.tasks):(m.t
 function moduleDone(m){const rec=m.id==='verhalten'||m.id==='recht'?S.done:(S.exam[m.id]||{});return moduleTasks(m).filter(t=>rec[t.id]).length}
 function counts(){const methodSteps=Object.values(S.method.steps).filter(Boolean).length,methodExamples=Object.values(S.method.examples).filter(Boolean).length,crimeLessons=Object.values(S.crime.lessons).filter(Boolean).length,crimeMcq=Object.values(S.crime.mcq).filter(x=>x.ok).length,crimeCases=Object.keys(S.crime.cases).length,exam={};EXAM.modules.forEach(m=>exam[m.id]={done:moduleDone(m),total:moduleTasks(m).length});return{done:Object.keys(S.done).length,exam,examDone:Object.values(exam).reduce((a,x)=>a+x.done,0),examTotal:Object.values(exam).reduce((a,x)=>a+x.total,0),mcq:Object.values(S.mcq).filter(x=>x.ok).length,mcqAll:Object.keys(S.mcq).length,flash:Object.values(S.flash).filter(Boolean).length,write:Object.keys(S.write).length,crimeLessons,crimeMcq,crimeMcqAll:Object.keys(S.crime.mcq).length,crimeCases,crime:crimeLessons+crimeMcq+crimeCases,crimeTotal:CRIME.lessons.length+CRIME.mcq.length+CRIME.cases.length,methodSteps,methodExamples,method:methodSteps+methodExamples,methodTotal:METHOD.steps.length+METHOD.examples.length}}
 const FILM='film/ihk-fachkraft-diebstahl-film.mp4',FILM_COVER='film/cover-iman-diebstahl.png',FILM_CACHE='ihk-film-v2';
+const EXAM_FILM='film/ihk-fachkraft-pruefung-fa-film.mp4',EXAM_FILM_COVER='film/cover-iman-pruefung-fa.png';
+function examFilmCard(){return `<div class="film"><p class="fa"><b>🎬 فیلم فارسی امتحان Fachkraft</b></p>
+${pair('Die Prüfung Fachkraft für Schutz und Sicherheit.','امتحان Fachkraft für Schutz und Sicherheit.')}
+<img src="${EXAM_FILM_COVER}" alt="جلد فیلم فارسی امتحان" loading="lazy">
+<video controls preload="none" playsinline poster="${EXAM_FILM_COVER}" src="${EXAM_FILM}"></video>
+<p class="fa">توضیح فارسی با اصطلاح‌های تخصصی آلمانی: ماژول‌ها، امتیازها، زمان، سؤال‌های مهم، روش یادگیری و تمرین. حجم فیلم حدود 9 مگابایت است؛ برای آفلاین اول دکمه ذخیره را بزن.</p>
+<div class="row"><a class="btn" href="${EXAM_FILM}" download>📥 دانلود فیلم فارسی امتحان</a><button onclick="saveFilmOffline(this,EXAM_FILM)">💾 ذخیره آفلاین در برنامه</button></div>
+<p class="fa small examFilmStatus">وضعیت آفلاین: هنوز بررسی نشده است.</p></div>`}
 function filmCard(){return `<div class="film"><p class="fa"><b>🎬 فیلم آموزشی سرقت</b></p>
 ${pair('Der Diebstahl und seine Arten.','سرقت و انواع آن.')}
 <img src="${FILM_COVER}" alt="جلد فیلم سرقت" loading="lazy">
 <video controls preload="none" playsinline poster="${FILM_COVER}" src="${FILM}"></video>
 <p class="fa">فیلم آلمانی حرف می‌زند و فارسی زیر هر جمله آلمانی است. حجم فیلم حدود 16 مگابایت است؛ برای آفلاین اول دکمه ذخیره را بزن.</p>
-<div class="row"><a class="btn" href="${FILM}" download>📥 دانلود فیلم سرقت</a><button onclick="saveFilmOffline(this)">💾 ذخیره آفلاین در برنامه</button></div>
+<div class="row"><a class="btn" href="${FILM}" download>📥 دانلود فیلم سرقت</a><button onclick="saveFilmOffline(this,FILM)">💾 ذخیره آفلاین در برنامه</button></div>
 <p class="fa small filmStatus">وضعیت آفلاین: هنوز بررسی نشده است.</p>${filmGuideHtml()}</div>`}
-async function updateFilmStatus(){let saved=false;try{saved=!!(await caches.match(FILM))}catch(e){}
-document.querySelectorAll('.filmStatus').forEach(el=>el.textContent=saved?'✅ فیلم در برنامه ذخیره شده و آفلاین باز می‌شود.':'وضعیت آفلاین: فیلم هنوز در برنامه ذخیره نشده است.')}
-async function saveFilmOffline(btn){btn.disabled=true;btn.textContent='⏳ در حال ذخیره فیلم…';
-try{const cache=await caches.open(FILM_CACHE);await cache.add(FILM);btn.textContent='✅ فیلم آفلاین ذخیره شد'}
+async function updateFilmStatus(){for(const [file,cls] of [[FILM,'filmStatus'],[EXAM_FILM,'examFilmStatus']]){let saved=false;try{saved=!!(await caches.match(file))}catch(e){}
+document.querySelectorAll('.'+cls).forEach(el=>el.textContent=saved?'✅ فیلم در برنامه ذخیره شده و آفلاین باز می‌شود.':'وضعیت آفلاین: فیلم هنوز در برنامه ذخیره نشده است.')}}
+async function saveFilmOffline(btn,file){btn.disabled=true;btn.textContent='⏳ در حال ذخیره فیلم…';
+try{const cache=await caches.open(FILM_CACHE);await cache.add(file||FILM);btn.textContent='✅ فیلم آفلاین ذخیره شد'}
 catch(e){btn.textContent='❌ ذخیره نشد؛ اینترنت را بررسی کن و دوباره بزن';btn.disabled=false}
 updateFilmStatus()}
 // v13: guide + descriptive practice questions directly under the theft film.
@@ -252,7 +260,7 @@ const h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر کا�
 <p class="fa"><b>جواب حرفه‌ای</b> — بررسی کامل‌تر؛ هر کادر آلمانی بالا، فارسی زیرش:</p>${pairRows(q.proPairs)}
 <p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(q.mf)}</p><p class="fa"><b>دام امتحانی:</b></p>${pairRows(q.trapPairs)}</div>`;
 if(keep)res.innerHTML+=h;else res.innerHTML=h}
-function renderHome(){const c=counts();home.innerHTML=`<div class="card">${filmCard()}
+function renderHome(){const c=counts();home.innerHTML=`<div class="card">${examFilmCard()}${filmCard()}
 <p class="fa"><b>آموزش به فارسی است.</b> آلمانی زبان مادری تو نیست؛ پس اول معنی را به فارسی می‌فهمی، بعد جمله آلمانی را یاد می‌گیری. کنار هر جمله آلمانی، ترجمه فارسی‌اش هست؛ در گوشی ترجمه دقیقاً زیر همان جمله می‌آید.</p>
 <div class="teach"><p class="fa"><b>هر ماژول امتحان جداست.</b> رفتار، حقوق، کانسپت، WiSo و گفت‌وگوی مشتری را با هم قاطی نکن. هر روز فقط یک ماژول را باز کن، نمونه‌سؤال را بخوان، خودت جواب بنویس و بعد جواب ساده و حرفه‌ای را با ترجمه فارسی بررسی کن.</p>
 ${pair('Jeder Prüfungsbereich ist ein eigenes Modul.','هر بخش امتحان یک ماژول جداست.')}
