@@ -1,5 +1,5 @@
-const CACHE='ihk-test-fachkraft-security-v12';
-const FILM_CACHE='ihk-film-v1';
+const CACHE='ihk-test-fachkraft-security-v13';
+const FILM_CACHE='ihk-film-v2';
 const FILM='film/ihk-fachkraft-diebstahl-film.mp4';
 // The 11 MB film is NOT precached on install; the user saves it explicitly
 // with the offline button (or downloads it), so first load stays light.
