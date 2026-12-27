@@ -33,12 +33,14 @@ details{margin:10px 0}summary{cursor:pointer;font-size:17px;line-height:1.8;colo
 .examgrid{display:grid;grid-template-columns:1fr;gap:10px}.examcard{border:1px solid #c9a227;background:#1b1b1b;border-radius:14px;padding:14px}.examcard button{width:100%}.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.facts div{background:#202020;border:1px solid #3a3a3a;border-radius:10px;padding:9px;line-height:1.7}@media(min-width:640px){.examgrid{grid-template-columns:1fr 1fr}}
 .taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.taskgrid button{text-align:left;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.45}
 .film{background:#241f10;border:2px solid #c9a227;border-radius:14px;padding:12px;margin:12px 0}.film img,.film video{width:100%;max-width:100%;height:auto;border-radius:10px;display:block;background:#000}.film video{margin-top:10px}.film .row a.btn,.film .row button{flex:1 1 160px;text-align:center;font-weight:700}
-@media(max-width:420px){.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
+.passgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.passgrid label{font-size:16px;line-height:1.7}.passgrid input{margin-top:4px;text-align:center;font-weight:800}table.pass{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}table.pass th,table.pass td{border:1px solid #555;padding:9px 7px;text-align:center;line-height:1.6}table.pass th{background:#3a2f0d;color:#ffe9a8}.result{font-size:20px;font-weight:800;text-align:center;padding:14px;border-radius:12px;margin:12px 0}.result.passed{background:#17351d;border:2px solid #7ee787}.result.failed{background:#3a1a1a;border:2px solid #ff9c9c}.cond{font-size:17px;line-height:2}
+@media(max-width:420px){.passgrid{grid-template-columns:1fr}{.taskgrid{grid-template-columns:1fr 1fr}button,a.btn{padding:10px 11px;font-size:15px}main{padding:10px;padding-bottom:50px}.card{padding:13px}}
 </style></head><body>
-<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 14 · فیلم فارسی امتحان، فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی</div>
+<header><h1>🛡️ IHK Test Fachkraft Security</h1><div class="sub">آموزش به فارسی برای آماده‌شدن در امتحان · هر کادر شماره‌دار: جمله آلمانی بالا و ترجمه فارسی همان جمله دقیقاً زیرش، داخل همان کادر · نسخه 15 · جدول و ماشین‌حساب قبولی، فیلم فارسی امتحان، فیلم سرقت، راهنمای امتحان کتبی و سؤال تشریحی تمرینی</div>
 <nav id="nav"></nav></header>
 <main>
 <section id="home"></section>
+<section id="pass" class="hide"><div id="passBox"></div></section>
 <section id="method" class="hide"><div id="methodBox"></div></section>
 <section id="exam-verhalten" class="hide"><div id="examBox-verhalten"></div><div id="examTask-verhalten"></div></section>
 <section id="exam-recht" class="hide"><div id="examBox-recht"></div><div id="examTask-recht"></div></section>
@@ -60,7 +62,7 @@ let S;try{S=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
 if(!S){let old={};try{old=JSON.parse(localStorage.getItem(K1)||'{}')}catch(e){}S={done:old.done||{},mcq:{},flash:{},write:{},drafts:{},mistakes:{},exam:{konzept:{},wiso:{},kunde:{}},crime:{lessons:{},mcq:{},cases:{}},method:{steps:{},examples:{}}}}
 S.done=S.done||{};S.mcq=S.mcq||{};S.flash=S.flash||{};S.write=S.write||{};S.drafts=S.drafts||{};S.mistakes=S.mistakes||{};S.exam=S.exam||{};S.exam.konzept=S.exam.konzept||{};S.exam.wiso=S.exam.wiso||{};S.exam.kunde=S.exam.kunde||{};S.crime=S.crime||{};S.crime.lessons=S.crime.lessons||{};S.crime.mcq=S.crime.mcq||{};S.crime.cases=S.crime.cases||{};S.method=S.method||{};S.method.steps=S.method.steps||{};S.method.examples=S.method.examples||{};
 let CASES=[],TERMS=[],MCQ=[],WRITE=[],CRIME={lessons:[],offenses:[],mcq:[],cases:[]},METHOD={steps:[],operators:[],pointsGuide:[],structures:[],examples:[],traps:[]},EXAM={modules:[]},TOPICS={topics:[]},curExam=null,curExamModule=null,FA={examFa:{},topicFa:{},termFa:{}},cur=null,curWrite=null,curCrime=null,mcqI=0,mcqOrder=[],crimeMcqI=0,crimeMcqOrder=[],flashI=0,flashOrder=[],flashFlip=false,flashUnknown=false;
-const MODULES=[['home','🏠 شروع'],['exam-verhalten','1 رفتار'],['exam-recht','2 حقوق'],['exam-konzept','3 کانسپت'],['exam-wiso','4 WiSo'],['exam-kunde','5 گفت‌وگوی مشتری'],['method','🧭 روش جواب'],['crime','⚖️ جرم و محکومیت'],['mcq','✅ چندگزینه‌ای'],['flash','🃏 فلش‌کارت'],['writing','✍️ نوشتاری مشابه'],['vocab','🔤 کلمات'],['prog','⭐ پیشرفت و PDF']];
+const MODULES=[['home','🏠 شروع'],['pass','🧮 حساب قبولی'],['exam-verhalten','1 رفتار'],['exam-recht','2 حقوق'],['exam-konzept','3 کانسپت'],['exam-wiso','4 WiSo'],['exam-kunde','5 گفت‌وگوی مشتری'],['method','🧭 روش جواب'],['crime','⚖️ جرم و محکومیت'],['mcq','✅ چندگزینه‌ای'],['flash','🃏 فلش‌کارت'],['writing','✍️ نوشتاری مشابه'],['vocab','🔤 کلمات'],['prog','⭐ پیشرفت و PDF']];
 const save=()=>localStorage.setItem(K,JSON.stringify(S)),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lat=s=>String(s||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
 const norm=s=>String(s||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
@@ -76,7 +78,7 @@ TERMS=(await(await fetch('data-vocab.json')).json()).terms;
 const sim=await(await fetch('data-similar.json')).json();MCQ=sim.mcq;WRITE=sim.writing;try{FA=await(await fetch('data-fa.json')).json()}catch(e){}
 CRIME=await(await fetch('data-crime.json')).json();METHOD=await(await fetch('data-method.json')).json();EXAM=await(await fetch('data-exam-modules.json')).json();TOPICS=await(await fetch('data-topic-analysis.json')).json();
 mcqOrder=MCQ.map((_,i)=>i);crimeMcqOrder=CRIME.mcq.map((_,i)=>i);flashOrder=TERMS.map((_,i)=>i);
-renderHome();renderMethod();renderExamModules();renderCrime();renderMcq();renderFlash();renderWriting();renderVocab();show('home');updateFilmStatus();
+renderHome();renderPass();renderMethod();renderExamModules();renderCrime();renderMcq();renderFlash();renderWriting();renderVocab();show('home');updateFilmStatus();
 }catch(e){home.innerHTML='<div class="card fa">داده‌ها بارگذاری نشد. یک بار با اینترنت باز کن تا آفلاین ذخیره شود.</div>'}}
 function examModule(id){return EXAM.modules.find(m=>m.id===id)}
 function moduleCases(m){return (m.caseIds||[]).map(id=>CASES.find(c=>c.id===id)).filter(Boolean)}
@@ -260,6 +262,55 @@ const h=`<div class="card"><p class="fa"><b>جواب ساده</b> — هر کا�
 <p class="fa"><b>جواب حرفه‌ای</b> — بررسی کامل‌تر؛ هر کادر آلمانی بالا، فارسی زیرش:</p>${pairRows(q.proPairs)}
 <p class="fa"><b>خلاصه نکته‌های مهم:</b> ${esc(q.mf)}</p><p class="fa"><b>دام امتحانی:</b></p>${pairRows(q.trapPairs)}</div>`;
 if(keep)res.innerHTML+=h;else res.innerHTML=h}
+
+// v15: official pass rules, weighted table and interactive calculator.
+const PASS_AREAS=[
+{id:'verhalten',de:'Situationsgerechtes Verhalten und Handeln',fa:'رفتار و اقدام درست در موقعیت',teil:1,weight:20},
+{id:'recht',de:'Anwendung von Rechtsgrundlagen für Sicherheitsdienste',fa:'کاربرد مبانی حقوقی خدمات امنیتی',teil:1,weight:20},
+{id:'wiso',de:'Wirtschafts- und Sozialkunde',fa:'اقتصاد و علوم اجتماعی',teil:2,weight:10},
+{id:'konzept',de:'Konzepte für Schutz und Sicherheit',fa:'کانسپت حفاظت و امنیت',teil:2,weight:30},
+{id:'kunde',de:'Sicherheitsorientiertes Kundengespräch',fa:'گفت‌وگوی مشتری با محور امنیت',teil:2,weight:20}];
+function passCalc(v){const total=v.verhalten*.20+v.recht*.20+v.wiso*.10+v.konzept*.30+v.kunde*.20;
+const teil1=(v.verhalten*20+v.recht*20)/40,teil2=(v.wiso*10+v.konzept*30+v.kunde*20)/60;
+const cond={total:total>=50,konzept:v.konzept>=50,teil2:teil2>=50,oneOther:v.wiso>=50||v.kunde>=50,noneUnder30:v.wiso>=30&&v.konzept>=30&&v.kunde>=30};
+return{total,teil1,teil2,cond,passed:Object.values(cond).every(Boolean)}}
+function renderPass(){const rows=PASS_AREAS.map(a=>`<tr><td>${a.teil}</td><td><span class="de" dir="ltr">${a.de}</span><br>${a.fa}</td><td>0–100</td><td><b>${a.weight}%</b></td></tr>`).join('');
+const inputs=PASS_AREAS.map(a=>`<label>${a.fa} · Teil ${a.teil} · ${a.weight}%<input id="pass-${a.id}" type="number" min="0" max="100" step="1" value="50" inputmode="numeric" oninput="calcPass()"></label>`).join('');
+passBox.innerHTML=`<div class="card"><p class="fa"><b>🧮 جدول حساب قبولی امتحان</b></p>
+${pair('Jeder Prüfungsbereich hat 0 bis 100 Punkte.','هر ماژول امتحان از 0 تا 100 امتیاز دارد.')}
+${pair('Die Bereiche haben verschiedene Gewichte.','ماژول‌ها وزن‌های متفاوت دارند.')}
+<table class="pass"><tr><th>Teil · بخش</th><th>Prüfungsbereich · ماژول</th><th>Punkte · امتیاز</th><th>Gewicht · وزن</th></tr>${rows}</table>
+${pair('Gesamt = Verhalten × 20% + Recht × 20% + WiSo × 10% + Konzept × 30% + Kundengespräch × 20%.','نمره کل = رفتار × 20٪ + حقوق × 20٪ + WiSo × 10٪ + کانسپت × 30٪ + گفت‌وگوی مشتری × 20٪.')}
+${pair('Teil 2 = (WiSo × 10 + Konzept × 30 + Kundengespräch × 20) ÷ 60.','نمره Teil 2 = (WiSo × 10 + کانسپت × 30 + گفت‌وگوی مشتری × 20) ÷ 60؛ یعنی وزن‌های Teil 2 دوباره به مقیاس 0 تا 100 تبدیل می‌شوند.')}
+<div class="teach"><p class="fa"><b>شرایط قبولی — همه باید با هم درست باشند:</b></p>
+${pair('Das Gesamtergebnis ist mindestens 50 Punkte.','نمره کل حداقل 50 امتیاز است.')}
+${pair('Konzepte für Schutz und Sicherheit ist mindestens 50 Punkte.','کانسپت حفاظت و امنیت حتماً حداقل 50 امتیاز است؛ این ماژول Sperrfach است.')}
+${pair('Das Ergebnis von Teil 2 ist mindestens 50 Punkte.','نمره Teil 2 حداقل 50 امتیاز است.')}
+${pair('WiSo oder das Kundengespräch ist mindestens 50 Punkte.','دست‌کم یکی از WiSo یا گفت‌وگوی مشتری حداقل 50 امتیاز است.')}
+${pair('Kein Bereich in Teil 2 ist unter 30 Punkten.','هیچ ماژول Teil 2 زیر 30 امتیاز نیست.')}
+<p class="fa">پس لازم نیست هر پنج ماژول 50 شوند؛ اما کانسپت حتماً 50 می‌خواهد و Teil 2 نباید ماژول زیر 30 داشته باشد.</p></div>
+<p class="fa"><b>ماشین‌حساب قبولی — نمره هر ماژول را بنویس:</b></p><div class="passgrid">${inputs}</div>
+<div id="passResult"></div>
+<div class="teach"><p class="fa"><b>امتحان شفاهی تکمیلی</b></p>
+${pair('Eine mündliche Ergänzungsprüfung ist nur in Konzept oder WiSo möglich.','امتحان شفاهی تکمیلی فقط در کانسپت یا WiSo ممکن است، اگر برای قبولی تعیین‌کننده باشد.')}
+${pair('Das schriftliche Ergebnis zählt doppelt und das mündliche Ergebnis einfach.','نمره کتبی دو برابر و نمره شفاهی یک برابر حساب می‌شود: (2 × کتبی + شفاهی) ÷ 3.')}
+<div class="passgrid"><label>نمره کتبی کانسپت یا WiSo<input id="sup-written" type="number" min="0" max="100" value="40" inputmode="numeric" oninput="calcSup()"></label>
+<label>نمره شفاهی تکمیلی<input id="sup-oral" type="number" min="0" max="100" value="70" inputmode="numeric" oninput="calcSup()"></label></div>
+<div id="supResult"></div></div>
+<p class="fa"><b>مثال‌ها:</b></p>
+<table class="pass"><tr><th>مثال</th><th>نمره‌ها</th><th>نتیجه</th></tr>
+<tr><td>1</td><td>همه ماژول‌ها 50</td><td class="ok">✅ قبول؛ کل 50 و Teil 2 هم 50</td></tr>
+<tr><td>2</td><td>کانسپت 49، بقیه 80</td><td class="bad">❌ رد؛ کانسپت زیر 50 است، حتی با نمره کل بالا</td></tr>
+<tr><td>3</td><td>رفتار 40، حقوق 40، WiSo 40، کانسپت 60، مشتری 60</td><td class="ok">✅ قبول؛ کل 50، Teil 2 حدود 56.7 و مشتری 60</td></tr>
+<tr><td>4</td><td>WiSo 80، کانسپت 80، مشتری 25</td><td class="bad">❌ رد؛ مشتری در Teil 2 زیر 30 است</td></tr></table>
+</div>`;calcPass();calcSup()}
+function clamp100(x){x=Number(x);return isNaN(x)?0:Math.max(0,Math.min(100,x))}
+function calcPass(){const v={};PASS_AREAS.forEach(a=>v[a.id]=clamp100(document.getElementById('pass-'+a.id).value));const r=passCalc(v),f=x=>x.toFixed(1);
+const c=(ok,txt)=>`<div class="${ok?'ok':'bad'}">${ok?'✅':'❌'} ${txt}</div>`;
+passResult.innerHTML=`<div class="result ${r.passed?'passed':'failed'}">${r.passed?'✅ قبول':'❌ هنوز قبول نیست'}<br>Gesamt · نمره کل: ${f(r.total)}<br>Teil 1: ${f(r.teil1)} · Teil 2: ${f(r.teil2)}</div><div class="cond">
+${c(r.cond.total,'نمره کل حداقل 50: '+f(r.total))}${c(r.cond.konzept,'کانسپت حداقل 50: '+v.konzept)}${c(r.cond.teil2,'Teil 2 حداقل 50: '+f(r.teil2))}${c(r.cond.oneOther,'WiSo یا گفت‌وگوی مشتری حداقل 50')}${c(r.cond.noneUnder30,'هیچ ماژول Teil 2 زیر 30 نیست')}</div>`}
+function calcSup(){const w=clamp100(document.getElementById('sup-written').value),o=clamp100(document.getElementById('sup-oral').value),r=(2*w+o)/3,need=Math.max(0,150-2*w);
+supResult.innerHTML=`<p class="fa">نتیجه جدید: (2 × ${w} + ${o}) ÷ 3 = <b>${r.toFixed(1)}</b> ${r>=50?'✅ حداقل 50 شد':'❌ هنوز زیر 50 است'}<br>برای رسیدن به 50، نمره شفاهی لازم: <b>${need>100?'ناممکن؛ حتی 100 هم کافی نیست':need}</b></p>`}
 function renderHome(){const c=counts();home.innerHTML=`<div class="card">${examFilmCard()}${filmCard()}
 <p class="fa"><b>آموزش به فارسی است.</b> آلمانی زبان مادری تو نیست؛ پس اول معنی را به فارسی می‌فهمی، بعد جمله آلمانی را یاد می‌گیری. کنار هر جمله آلمانی، ترجمه فارسی‌اش هست؛ در گوشی ترجمه دقیقاً زیر همان جمله می‌آید.</p>
 <div class="teach"><p class="fa"><b>هر ماژول امتحان جداست.</b> رفتار، حقوق، کانسپت، WiSo و گفت‌وگوی مشتری را با هم قاطی نکن. هر روز فقط یک ماژول را باز کن، نمونه‌سؤال را بخوان، خودت جواب بنویس و بعد جواب ساده و حرفه‌ای را با ترجمه فارسی بررسی کن.</p>
@@ -278,7 +329,7 @@ ${pair('Ich schreibe zuerst selbst. Danach prüfe ich die wichtigen Punkte.','ا
 ${pair('Ich teile die Punkte durch die geforderte Anzahl.','امتیاز را بر تعداد خواسته‌شده تقسیم می‌کنم.')}
 ${pair('Jeder Satz enthält eine Maßnahme oder einen Grund.','هر جمله یک اقدام یا یک دلیل دارد.')}</div>
 <p class="fa"><b>برنامه ساده هر روز، حدود 30 دقیقه:</b> فقط 1 ماژول امتحان + 3 سؤال از همان ماژول + 5 فلش‌کارت. فردا ماژول بعدی. سؤال اشتباه را در همان ماژول تکرار کن.</p>
-<div class="row"><button onclick="show('method')">🧭 روش جواب امتحان</button><button onclick="show('crime')">⚖️ جرم و محکومیت</button><button onclick="show('flash')">🃏 فلش‌کارت</button>
+<div class="row"><button onclick="show('pass')">🧮 جدول و ماشین‌حساب قبولی</button><button onclick="show('method')">🧭 روش جواب امتحان</button><button onclick="show('crime')">⚖️ جرم و محکومیت</button><button onclick="show('flash')">🃏 فلش‌کارت</button>
 <a class="btn" href="ihk-test-fachkraft-security.pdf" download>📥 دانلود PDF آفلاین</a></div>
 <p class="fa small">پیشرفت ماژول‌های امتحان: ${EXAM.modules.map(m=>esc(m.shortFa)+' '+((c.exam[m.id]||{}).done||0)+'/'+((c.exam[m.id]||{}).total||0)).join(' · ')}<br>روش جواب ${c.method}/${c.methodTotal} · جرم و محکومیت ${c.crime}/${c.crimeTotal} · چندگزینه‌ای درست ${c.mcq}/${MCQ.length} · فلش‌کارت بلد ${c.flash}/${TERMS.length}</p></div>`}
 function findSampleTask(id){for(let i=0;i<CASES.length;i++){const j=CASES[i].tasks.findIndex(t=>t.id===id);if(j>=0)return{caseData:CASES[i],task:CASES[i].tasks[j],caseIndex:i,taskIndex:j}}return null}

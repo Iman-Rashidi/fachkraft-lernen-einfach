@@ -1,4 +1,4 @@
-const CACHE='ihk-test-fachkraft-security-v14';
+const CACHE='ihk-test-fachkraft-security-v15';
 const FILM_CACHE='ihk-film-v2';
 const FILMS=['film/ihk-fachkraft-diebstahl-film.mp4','film/ihk-fachkraft-pruefung-fa-film.mp4'];
 // The films are NOT precached on install; the user saves it explicitly
